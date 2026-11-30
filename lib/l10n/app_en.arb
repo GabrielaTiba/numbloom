@@ -209,5 +209,27 @@
         "type": "String"
       }
     }
-  }
+  },
+  "titleGuest": "Play without an account",
+  "guestError": "Could not start a guest session. Check your connection and try again.",
+  "settingsGuestLabel": "Guest account",
+  "settingsGuestNotice": "You are playing as a guest. Your progress is tied to this device's session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.",
+  "settingsLinkEmail": "Save with email",
+  "settingsLinkGoogle": "Save with Google",
+  "settingsGuestSignOutTitle": "Sign out as a guest?",
+  "settingsGuestSignOutBody": "Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.",
+  "settingsSignOutAnyway": "Sign out anyway",
+  "linkEmailTitle": "Save your progress",
+  "linkEmailIntro": "Create an account with your email to keep everything you have done so far.",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Password",
+  "authConfirmPasswordLabel": "Confirm password",
+  "linkEmailSubmit": "Save account",
+  "linkSuccess": "Done! Your progress is now saved to your account.",
+  "linkErrorWeakPassword": "The password is too weak. Use at least 6 characters.",
+  "linkErrorEmailInUse": "That email already has an account. Sign out and sign in with it, or use another email.",
+  "linkErrorInvalidEmail": "That email address is not valid.",
+  "linkErrorMismatch": "The passwords do not match.",
+  "linkErrorGeneric": "Could not save your account. Check your connection and try again.",
+  "linkGoogleInUse": "That Google account already has its own progress. Sign out and sign in with it, or use another account."
 }

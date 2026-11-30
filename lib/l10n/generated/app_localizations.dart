@@ -943,6 +943,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A number is missing before {symbol}.'**
   String errMissingOperand(String symbol);
+
+  /// No description provided for @titleGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Play without an account'**
+  String get titleGuest;
+
+  /// No description provided for @guestError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not start a guest session. Check your connection and try again.'**
+  String get guestError;
+
+  /// No description provided for @settingsGuestLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest account'**
+  String get settingsGuestLabel;
+
+  /// No description provided for @settingsGuestNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.'**
+  String get settingsGuestNotice;
+
+  /// No description provided for @settingsLinkEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Save with email'**
+  String get settingsLinkEmail;
+
+  /// No description provided for @settingsLinkGoogle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save with Google'**
+  String get settingsLinkGoogle;
+
+  /// No description provided for @settingsGuestSignOutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out as a guest?'**
+  String get settingsGuestSignOutTitle;
+
+  /// No description provided for @settingsGuestSignOutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.'**
+  String get settingsGuestSignOutBody;
+
+  /// No description provided for @settingsSignOutAnyway.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out anyway'**
+  String get settingsSignOutAnyway;
+
+  /// No description provided for @linkEmailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save your progress'**
+  String get linkEmailTitle;
+
+  /// No description provided for @linkEmailIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account with your email to keep everything you have done so far.'**
+  String get linkEmailIntro;
+
+  /// No description provided for @authEmailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get authEmailLabel;
+
+  /// No description provided for @authPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get authPasswordLabel;
+
+  /// No description provided for @authConfirmPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm password'**
+  String get authConfirmPasswordLabel;
+
+  /// No description provided for @linkEmailSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Save account'**
+  String get linkEmailSubmit;
+
+  /// No description provided for @linkSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Done! Your progress is now saved to your account.'**
+  String get linkSuccess;
+
+  /// No description provided for @linkErrorWeakPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'The password is too weak. Use at least 6 characters.'**
+  String get linkErrorWeakPassword;
+
+  /// No description provided for @linkErrorEmailInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'That email already has an account. Sign out and sign in with it, or use another email.'**
+  String get linkErrorEmailInUse;
+
+  /// No description provided for @linkErrorInvalidEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'That email address is not valid.'**
+  String get linkErrorInvalidEmail;
+
+  /// No description provided for @linkErrorMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The passwords do not match.'**
+  String get linkErrorMismatch;
+
+  /// No description provided for @linkErrorGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save your account. Check your connection and try again.'**
+  String get linkErrorGeneric;
+
+  /// No description provided for @linkGoogleInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'That Google account already has its own progress. Sign out and sign in with it, or use another account.'**
+  String get linkGoogleInUse;
 }
 
 class _AppLocalizationsDelegate

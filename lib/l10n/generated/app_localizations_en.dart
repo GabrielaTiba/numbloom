@@ -479,4 +479,78 @@ class AppLocalizationsEn extends AppLocalizations {
   String errMissingOperand(String symbol) {
     return 'A number is missing before $symbol.';
   }
+
+  @override
+  String get titleGuest => 'Play without an account';
+
+  @override
+  String get guestError =>
+      'Could not start a guest session. Check your connection and try again.';
+
+  @override
+  String get settingsGuestLabel => 'Guest account';
+
+  @override
+  String get settingsGuestNotice =>
+      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+
+  @override
+  String get settingsLinkEmail => 'Save with email';
+
+  @override
+  String get settingsLinkGoogle => 'Save with Google';
+
+  @override
+  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+
+  @override
+  String get settingsGuestSignOutBody =>
+      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+
+  @override
+  String get settingsSignOutAnyway => 'Sign out anyway';
+
+  @override
+  String get linkEmailTitle => 'Save your progress';
+
+  @override
+  String get linkEmailIntro =>
+      'Create an account with your email to keep everything you have done so far.';
+
+  @override
+  String get authEmailLabel => 'Email';
+
+  @override
+  String get authPasswordLabel => 'Password';
+
+  @override
+  String get authConfirmPasswordLabel => 'Confirm password';
+
+  @override
+  String get linkEmailSubmit => 'Save account';
+
+  @override
+  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+
+  @override
+  String get linkErrorWeakPassword =>
+      'The password is too weak. Use at least 6 characters.';
+
+  @override
+  String get linkErrorEmailInUse =>
+      'That email already has an account. Sign out and sign in with it, or use another email.';
+
+  @override
+  String get linkErrorInvalidEmail => 'That email address is not valid.';
+
+  @override
+  String get linkErrorMismatch => 'The passwords do not match.';
+
+  @override
+  String get linkErrorGeneric =>
+      'Could not save your account. Check your connection and try again.';
+
+  @override
+  String get linkGoogleInUse =>
+      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
 }

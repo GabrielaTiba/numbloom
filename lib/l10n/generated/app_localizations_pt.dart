@@ -479,4 +479,79 @@ class AppLocalizationsPt extends AppLocalizations {
   String errMissingOperand(String symbol) {
     return 'Falta um número antes de $symbol.';
   }
+
+  @override
+  String get titleGuest => 'Jogar sem conta';
+
+  @override
+  String get guestError =>
+      'Não foi possível iniciar a sessão de visitante. Verifique a conexão e tente de novo.';
+
+  @override
+  String get settingsGuestLabel => 'Conta de visitante';
+
+  @override
+  String get settingsGuestNotice =>
+      'Você está jogando como visitante. Seu progresso fica ligado à sessão deste aparelho: se você sair ou limpar os dados do app, ele é perdido para sempre. Crie uma conta para guardá-lo e jogar em qualquer lugar.';
+
+  @override
+  String get settingsLinkEmail => 'Salvar com e-mail';
+
+  @override
+  String get settingsLinkGoogle => 'Salvar com Google';
+
+  @override
+  String get settingsGuestSignOutTitle => 'Sair como visitante?';
+
+  @override
+  String get settingsGuestSignOutBody =>
+      'O progresso de visitante será perdido e não poderá ser recuperado. Se quiser mantê-lo, salve com uma conta antes.';
+
+  @override
+  String get settingsSignOutAnyway => 'Sair mesmo assim';
+
+  @override
+  String get linkEmailTitle => 'Salvar seu progresso';
+
+  @override
+  String get linkEmailIntro =>
+      'Crie uma conta com seu e-mail para guardar tudo o que você já fez.';
+
+  @override
+  String get authEmailLabel => 'E-mail';
+
+  @override
+  String get authPasswordLabel => 'Senha';
+
+  @override
+  String get authConfirmPasswordLabel => 'Confirmar senha';
+
+  @override
+  String get linkEmailSubmit => 'Salvar conta';
+
+  @override
+  String get linkSuccess =>
+      'Pronto! Seu progresso agora está salvo na sua conta.';
+
+  @override
+  String get linkErrorWeakPassword =>
+      'A senha é fraca demais. Use pelo menos 6 caracteres.';
+
+  @override
+  String get linkErrorEmailInUse =>
+      'Esse e-mail já tem uma conta. Saia e entre com ela, ou use outro e-mail.';
+
+  @override
+  String get linkErrorInvalidEmail => 'Esse e-mail não é válido.';
+
+  @override
+  String get linkErrorMismatch => 'As senhas não coincidem.';
+
+  @override
+  String get linkErrorGeneric =>
+      'Não foi possível salvar a conta. Verifique a conexão e tente de novo.';
+
+  @override
+  String get linkGoogleInUse =>
+      'Essa conta Google já tem um progresso próprio. Saia e entre com ela, ou use outra conta.';
 }
