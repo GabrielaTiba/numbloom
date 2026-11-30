@@ -2,12 +2,11 @@ import 'package:firebase_auth/firebase_auth.dart' show FirebaseAuthException;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../core/localization/supported_languages.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../../providers/auth_provider.dart';
 import '../../../providers/settings_provider.dart';
 import '../../../providers/sound_provider.dart';
-import '../../../shared/widgets/language_flag_button.dart';
+import '../../../shared/widgets/language_selector.dart';
 import '../../../shared/widgets/pixel_button.dart';
 import '../../../shared/widgets/pixel_dialog.dart';
 import '../../../shared/widgets/wood_panel.dart';
@@ -95,7 +94,7 @@ class SettingsScreen extends ConsumerWidget {
     final n = ref.read(settingsProvider.notifier);
     final email = ref.watch(userChangesProvider).value?.email;
     final isGuest = ref.watch(isGuestProvider);
-    final currentLang = Localizations.localeOf(context).languageCode;
+    final currentLocale = Localizations.localeOf(context);
 
     final panels = <Widget>[
       WoodPanel(
@@ -149,16 +148,12 @@ class SettingsScreen extends ConsumerWidget {
       ),
       WoodPanel(
         title: l.settingsLanguage,
-        child: Wrap(
-          spacing: 10,
-          children: [
-            for (final lang in SupportedLanguages.all)
-              LanguageFlagButton(
-                language: lang,
-                selected: lang.locale.languageCode == currentLang,
-                onTap: () => n.setLocale(lang.locale),
-              ),
-          ],
+        child: Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: LanguageSelector(
+            locale: currentLocale,
+            onChanged: n.setLocale,
+          ),
         ),
       ),
       WoodPanel(

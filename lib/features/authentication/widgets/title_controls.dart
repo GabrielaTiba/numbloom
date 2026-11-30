@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 
-import '../../../core/localization/supported_languages.dart';
 import '../../../core/theme/sprites.dart';
 import '../../../l10n/generated/app_localizations.dart';
-import '../../../shared/widgets/language_flag_button.dart';
+import '../../../shared/widgets/language_selector.dart';
 import '../../../shared/widgets/mini_crate_button.dart';
 import '../../../shared/widgets/pixel_sprite.dart';
 import '../../../shared/widgets/sound_controls.dart';
@@ -48,12 +47,7 @@ class TitleControls extends StatelessWidget {
       spacing: 8,
       children: [
         if (showLanguage)
-          for (final lang in SupportedLanguages.all)
-            LanguageFlagButton(
-              language: lang,
-              selected: lang.locale.languageCode == locale.languageCode,
-              onTap: () => onLocaleChanged(lang.locale),
-            ),
+          LanguageSelector(locale: locale, onChanged: onLocaleChanged),
         // Mostra o ícone do modo para o qual o toque vai levar.
         MiniCrateButton(
           size: buttonSize,
