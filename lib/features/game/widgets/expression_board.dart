@@ -16,6 +16,12 @@ import 'operator_tooltip.dart';
 ///  * toque no ponto de inserção: coloca o operador selecionado;
 ///  * soltar uma peça arrastada: coloca ali (da paleta) ou MOVE (da expressão);
 ///  * tocar numa peça colocada a remove; arrastá-la para fora também.
+///
+/// Layout: todas as peças (dígitos, operadores e pontos de inserção) são
+/// filhas diretas de UM Wrap, então a expressão quebra de linha como um texto
+/// e nunca estoura a largura da tela, mesmo com muitos operadores no mesmo
+/// espaço. A expressão é sempre da esquerda para a direita, também nos
+/// idiomas escritos da direita para a esquerda (árabe, urdu, panjabi).
 class ExpressionBoard extends StatelessWidget {
   const ExpressionBoard({
     super.key,
@@ -44,92 +50,65 @@ class ExpressionBoard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Wrap(
-      alignment: WrapAlignment.center,
-      crossAxisAlignment: WrapCrossAlignment.center,
-      spacing: 2,
-      runSpacing: 10,
-      children: [
-        for (var g = 0; g < ExpressionModel.gapCount; g++) ...[
-          _GapSlot(
-            gap: g,
-            ops: expression.gaps[g],
-            selected: selected,
-            enabled: enabled,
-            tokenKey: tokenKey,
-            onSlotTap: (i) => onSlotTap(g, i),
-            onDrop: (i, d) => onDrop(g, i, d),
-            onRemove: (i) => onRemove(g, i),
-            onDragStart: onDragStart,
-            onDragEnd: onDragEnd,
-          ),
-          if (g < digits.length)
-            MathTile(label: digits[g], kind: TileKind.digit, size: 52),
-        ],
-      ],
-    );
-  }
-}
-
-class _GapSlot extends StatelessWidget {
-  const _GapSlot({
-    required this.gap,
-    required this.ops,
-    required this.selected,
-    required this.enabled,
-    required this.tokenKey,
-    required this.onSlotTap,
-    required this.onDrop,
-    required this.onRemove,
-    required this.onDragStart,
-    required this.onDragEnd,
-  });
-
-  final int gap;
-  final List<OperatorKind> ops;
-  final OperatorKind? selected;
-  final bool enabled;
-  final GlobalKey Function(int gap, int index) tokenKey;
-  final ValueChanged<int> onSlotTap;
-  final void Function(int index, OperatorDrag drag) onDrop;
-  final ValueChanged<int> onRemove;
-  final ValueChanged<OperatorKind> onDragStart;
-  final VoidCallback onDragEnd;
-
-  @override
-  Widget build(BuildContext context) {
     final l = AppLocalizations.of(context)!;
     final ready = enabled && selected != null;
+
     final children = <Widget>[];
-    for (var i = 0; i <= ops.length; i++) {
-      children.add(_InsertSlot(
-        compact: ops.isNotEmpty,
-        highlight: ready,
-        enabled: enabled,
-        label: l.gameSlotLabel(gap + 1),
-        onTap: ready ? () => onSlotTap(i) : null,
-        onDrop: (d) => onDrop(i, d),
-      ));
-      if (i < ops.length) {
-        children.add(_PlacedTile(
-          op: ops[i],
-          tileKey: tokenKey(gap, i),
-          gap: gap,
-          index: i,
+    for (var g = 0; g < ExpressionModel.gapCount; g++) {
+      final ops = expression.gaps[g];
+      // Pontos de inserção antes, entre e depois das peças deste espaço.
+      for (var i = 0; i <= ops.length; i++) {
+        children.add(_InsertSlot(
+          key: ValueKey('slot-$g-$i'),
+          compact: ops.isNotEmpty,
+          highlight: ready,
           enabled: enabled,
-          onRemove: () => onRemove(i),
-          onDragStart: onDragStart,
-          onDragEnd: onDragEnd,
+          label: l.gameSlotLabel(g + 1),
+          onTap: ready ? () => onSlotTap(g, i) : null,
+          onDrop: (d) => onDrop(g, i, d),
+        ));
+        if (i < ops.length) {
+          children.add(_PlacedTile(
+            key: ValueKey('tile-$g-$i'),
+            op: ops[i],
+            tileKey: tokenKey(g, i),
+            gap: g,
+            index: i,
+            enabled: enabled,
+            onRemove: () => onRemove(g, i),
+            onDragStart: onDragStart,
+            onDragEnd: onDragEnd,
+          ));
+        }
+      }
+      if (g < digits.length) {
+        children.add(MathTile(
+          key: ValueKey('digit-$g'),
+          label: digits[g],
+          kind: TileKind.digit,
+          size: 52,
         ));
       }
     }
-    return Row(mainAxisSize: MainAxisSize.min, children: children);
+
+    return Directionality(
+      // Matemática se lê sempre da esquerda para a direita.
+      textDirection: TextDirection.ltr,
+      child: Wrap(
+        alignment: WrapAlignment.center,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 2,
+        runSpacing: 12,
+        children: children,
+      ),
+    );
   }
 }
 
 /// Peça já colocada: tocar remove; arrastar move (ou remove, se soltar fora).
 class _PlacedTile extends StatelessWidget {
   const _PlacedTile({
+    super.key,
     required this.op,
     required this.tileKey,
     required this.gap,
@@ -175,6 +154,7 @@ class _PlacedTile extends StatelessWidget {
 
 class _InsertSlot extends StatelessWidget {
   const _InsertSlot({
+    super.key,
     required this.compact,
     required this.highlight,
     required this.enabled,
@@ -182,6 +162,11 @@ class _InsertSlot extends StatelessWidget {
     required this.onTap,
     required this.onDrop,
   });
+
+  /// Largura do ponto de inserção quando fechado (entre peças) e aberto
+  /// (vazio, ou quando há um operador selecionado/sendo arrastado).
+  static const double _closedWidth = 22;
+  static const double _openWidth = 36;
 
   final bool compact;
   final bool highlight;
@@ -209,7 +194,7 @@ class _InsertSlot extends StatelessWidget {
                 duration: const Duration(milliseconds: 150),
                 // Entre peças o espaço fica fino; ao selecionar/arrastar um
                 // operador, todos os pontos de inserção se abrem.
-                width: (compact && !active) ? 14 : 36,
+                width: (compact && !active) ? _closedWidth : _openWidth,
                 height: 44,
                 child: CustomPaint(
                   painter: PixelBoxPainter(
