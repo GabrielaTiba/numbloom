@@ -1117,6 +1117,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'That Google account already has its own progress. Sign out and sign in with it, or use another account.'**
   String get linkGoogleInUse;
+
+  /// No description provided for @propertyGardenName.
+  ///
+  /// In en, this message translates to:
+  /// **'Garden {number}'**
+  String propertyGardenName(int number);
+
+  /// No description provided for @propertyFarmName.
+  ///
+  /// In en, this message translates to:
+  /// **'Farm {number}'**
+  String propertyFarmName(int number);
+
+  /// No description provided for @propertyStatusInProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get propertyStatusInProgress;
+
+  /// No description provided for @propertyStatusCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete'**
+  String get propertyStatusCompleted;
+
+  /// No description provided for @propertyMenuTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My properties'**
+  String get propertyMenuTitle;
+
+  /// No description provided for @propertySpotsFilled.
+  ///
+  /// In en, this message translates to:
+  /// **'{filled} of {capacity} spots filled'**
+  String propertySpotsFilled(int filled, int capacity);
+
+  /// No description provided for @propertyVisitingNote.
+  ///
+  /// In en, this message translates to:
+  /// **'You are visiting {visited}. Your rewards keep going to {current}.'**
+  String propertyVisitingNote(String visited, String current);
+
+  /// No description provided for @propertyBackTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to {name}'**
+  String propertyBackTo(String name);
+
+  /// No description provided for @propertyAllDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All your spaces are complete!'**
+  String get propertyAllDoneTitle;
+
+  /// No description provided for @propertyAllDoneBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.'**
+  String get propertyAllDoneBody;
+
+  /// No description provided for @propertyExpandButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Expand my world'**
+  String get propertyExpandButton;
+
+  /// No description provided for @expansionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A new space!'**
+  String get expansionTitle;
+
+  /// No description provided for @expansionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your space is complete! Choose what to create next.'**
+  String get expansionBody;
+
+  /// No description provided for @expansionCreateGarden.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Garden {number}'**
+  String expansionCreateGarden(int number);
+
+  /// No description provided for @expansionCreateFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Farm {number}'**
+  String expansionCreateFarm(int number);
+
+  /// No description provided for @expansionError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not create the new space. Check your connection and try again.'**
+  String get expansionError;
 }
 
 class _AppLocalizationsDelegate

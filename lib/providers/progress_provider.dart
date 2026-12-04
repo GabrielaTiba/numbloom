@@ -1,9 +1,11 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/progress_model.dart';
+import '../models/property_model.dart';
 import '../services/firestore_service.dart';
 import '../services/progress_repository.dart';
 import 'auth_provider.dart';
+import 'properties_provider.dart';
 
 /// Repositório de dados (Firestore). A prévia visual sobrescreve este provider.
 final progressRepositoryProvider = Provider<ProgressRepository>(
@@ -47,9 +49,23 @@ class ProgressNotifier extends Notifier<ProgressModel> {
     }
   }
 
-  /// Grava a solução no Firestore e atualiza o cache local.
+    /// Grava a solução no Firestore e atualiza o cache local. A recompensa
+  /// (um elemento do jardim) vai SEMPRE para a propriedade em andamento,
+  /// seja qual for a que o jogador esteja visitando.
   Future<void> recordSolution(SolutionRecord record) async {
-    await ref.read(progressRepositoryProvider).saveSolution(_uid, record);
+    final properties = ref.read(propertiesProvider.notifier);
+    await properties.ensureLoaded();
+    final target = ref.read(propertiesProvider).progress;
+    final reward = target == null
+        ? null
+        : PropertyReward(
+            propertyId: target.id,
+            completes: target.filled + 1 >= target.capacity,
+          );
+    await ref
+        .read(progressRepositoryProvider)
+        .saveSolution(_uid, record, reward: reward);
     state = state.withSolution(record.level, record.number, record.points);
+    if (target != null) properties.applyReward(target.id);
   }
 }

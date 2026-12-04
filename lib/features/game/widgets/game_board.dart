@@ -13,8 +13,10 @@ import '../../../models/expression_model.dart';
 import '../../../models/progress_model.dart';
 import '../../../providers/game_provider.dart';
 import '../../../providers/progress_provider.dart';
+import '../../../providers/properties_provider.dart';
 import '../../../providers/sound_provider.dart';
 import '../../../services/sound_service.dart';
+import '../../progress/widgets/expansion_dialog.dart';
 import '../../../shared/animations/tile_flight.dart';
 import '../../../shared/widgets/bloom_loader.dart';
 import '../../../shared/widgets/pixel_button.dart';
@@ -118,6 +120,35 @@ class _GameBoardState extends ConsumerState<GameBoard>
     });
   }
 
+  /// Se todas as propriedades estão completas, o jogador escolhe a expansão
+  /// ANTES da recompensa: assim nenhuma recompensa se perde por falta de
+  /// espaço.
+  Future<void> _ensureProgressProperty() async {
+    final properties = ref.read(propertiesProvider.notifier);
+    try {
+      await properties.ensureLoaded();
+    } catch (_) {
+      return; // sem rede: o salvamento mostra o erro e permite tentar de novo
+    }
+    while (true) {
+      if (!mounted || ref.read(propertiesProvider).progress != null) return;
+      final type = await showExpansionDialog(
+        context,
+        state: ref.read(propertiesProvider),
+        dismissible: false,
+      );
+      if (type == null || !mounted) continue;
+      try {
+        await properties.expand(type);
+      } catch (_) {
+        if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+              content: Text(AppLocalizations.of(context)!.expansionError)));
+        }
+      }
+    }
+  }
+
   Future<void> _check() async {
     if (_busy) return;
     final game = ref.read(gameProvider);
@@ -158,6 +189,11 @@ class _GameBoardState extends ConsumerState<GameBoard>
     notifier.clearOperators();
     sound.play(SoundEffect.success);
     await playTileFlight(context, specs);
+    if (!mounted) return;
+
+    // Se todas as propriedades estão completas, o jogador escolhe a expansão
+    // ANTES da recompensa.
+    await _ensureProgressProperty();
     if (!mounted) return;
 
     _pending = SolutionRecord(

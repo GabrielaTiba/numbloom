@@ -162,5 +162,21 @@
   "linkErrorInvalidEmail": "Esse e-mail não é válido.",
   "linkErrorMismatch": "As senhas não coincidem.",
   "linkErrorGeneric": "Não foi possível salvar a conta. Verifique a conexão e tente de novo.",
-  "linkGoogleInUse": "Essa conta Google já tem um progresso próprio. Saia e entre com ela, ou use outra conta."
+  "linkGoogleInUse": "Essa conta Google já tem um progresso próprio. Saia e entre com ela, ou use outra conta.",
+    "propertyGardenName": "Jardim {number}",
+  "propertyFarmName": "Fazenda {number}",
+  "propertyStatusInProgress": "Em andamento",
+  "propertyStatusCompleted": "Concluído",
+  "propertyMenuTitle": "Minhas propriedades",
+  "propertySpotsFilled": "{filled} de {capacity} espaços preenchidos",
+  "propertyVisitingNote": "Você está visitando {visited}. Suas recompensas continuam indo para {current}.",
+  "propertyBackTo": "Voltar para {name}",
+  "propertyAllDoneTitle": "Todos os seus espaços estão completos!",
+  "propertyAllDoneBody": "Expanda seu mundo para continuar ganhando recompensas. Os espaços concluídos continuam aqui para você visitar.",
+  "propertyExpandButton": "Expandir meu mundo",
+  "expansionTitle": "Um novo espaço!",
+  "expansionBody": "Seu espaço está completo! Escolha o que criar agora.",
+  "expansionCreateGarden": "Criar Jardim {number}",
+  "expansionCreateFarm": "Criar Fazenda {number}",
+  "expansionError": "Não foi possível criar o novo espaço. Verifique a conexão e tente de novo."
 }

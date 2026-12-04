@@ -2,16 +2,18 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 
 import '../core/game/game_level.dart';
 import '../models/progress_model.dart';
+import '../models/property_model.dart';
 import 'progress_repository.dart';
 
 /// Persistência no Firestore (plano Spark).
 ///
 /// Estrutura:
 ///   users/{uid}                      -> { score, solved: { easy: [..], ... },
-///                                         updatedAt }
+///                                    progressPropertyId, updatedAt }
 ///   users/{uid}/solutions/{nível_número} -> histórico de soluções
-/// Os números resolvidos ficam num único documento (1 leitura por carga),
-/// o que poupa a cota diária gratuita de leituras.
+///   users/{uid}/properties/{tipo_número} -> jardins e fazendas
+///        { type, number, capacity, filled, order, seed, createdAt }
+/// `progressPropertyId` é a propriedade em andamento (null = todas completas).
 class FirestoreProgressRepository implements ProgressRepository {
   FirestoreProgressRepository([FirebaseFirestore? db])
       : _db = db ?? FirebaseFirestore.instance;
@@ -75,8 +77,100 @@ class FirestoreProgressRepository implements ProgressRepository {
     ];
   }
 
+    CollectionReference<Map<String, dynamic>> _properties(String uid) =>
+      _user(uid).collection('properties');
+
+  PropertyModel _propertyFrom(Map<String, dynamic> data) {
+    final type = PropertyType.fromId(data['type'] as String?);
+    final capacity = (data['capacity'] as num?)?.toInt() ?? type.capacity;
+    final filled = (data['filled'] as num?)?.toInt() ?? 0;
+    return PropertyModel(
+      type: type,
+      number: (data['number'] as num?)?.toInt() ?? 1,
+      capacity: capacity,
+      filled: filled < 0 ? 0 : (filled > capacity ? capacity : filled),
+      order: (data['order'] as num?)?.toInt() ?? 0,
+      seed: (data['seed'] as num?)?.toInt() ?? 0,
+    );
+  }
+
+  Map<String, dynamic> _propertyToMap(PropertyModel p) => {
+        'type': p.type.name,
+        'number': p.number,
+        'capacity': p.capacity,
+        'filled': p.filled,
+        'order': p.order,
+        'seed': p.seed,
+        'createdAt': FieldValue.serverTimestamp(),
+      };
+
   @override
-  Future<void> saveSolution(String uid, SolutionRecord r) async {
+  Future<PropertiesData> loadProperties(String uid,
+      {required int solvedCount}) async {
+    final userSnap = await _user(uid).get().timeout(_timeout);
+    final snap =
+        await _properties(uid).orderBy('order').get().timeout(_timeout);
+    if (snap.docs.isEmpty) return _createFirstGarden(uid, solvedCount);
+
+    final props = [for (final d in snap.docs) _propertyFrom(d.data())];
+    final data = userSnap.data();
+    String? progressId;
+    if (data != null && data.containsKey('progressPropertyId')) {
+      progressId = data['progressPropertyId'] as String?;
+    } else {
+      // Documento antigo, sem o campo: a propriedade em andamento é a
+      // primeira que ainda não está completa.
+      for (final p in props) {
+        if (!p.completed) {
+          progressId = p.id;
+          break;
+        }
+      }
+    }
+    return PropertiesData(props, progressId);
+  }
+
+  /// Migração do Trabalho 1: quem já tinha desafios resolvidos ganha o
+  /// Jardim 1 já plantado (até a capacidade); o excedente não se perde nos
+  /// pontos, só deixa o Jardim 1 completo e pronto para expandir.
+  Future<PropertiesData> _createFirstGarden(String uid, int solvedCount) async {
+    final capacity = PropertyType.garden.capacity;
+    final garden = PropertyModel(
+      type: PropertyType.garden,
+      number: 1,
+      capacity: capacity,
+      filled: solvedCount < capacity ? solvedCount : capacity,
+      order: 0,
+      seed: 0,
+    );
+    final batch = _db.batch();
+    batch.set(_properties(uid).doc(garden.id), _propertyToMap(garden));
+    batch.set(
+      _user(uid),
+      {'progressPropertyId': garden.completed ? null : garden.id},
+      SetOptions(merge: true),
+    );
+    await batch.commit().timeout(_timeout);
+    return PropertiesData([garden], garden.completed ? null : garden.id);
+  }
+
+  @override
+  Future<PropertyModel> createProperty(
+      String uid, PropertyModel property) async {
+    final batch = _db.batch();
+    batch.set(_properties(uid).doc(property.id), _propertyToMap(property));
+    batch.set(
+      _user(uid),
+      {'progressPropertyId': property.id},
+      SetOptions(merge: true),
+    );
+    await batch.commit().timeout(_timeout);
+    return property;
+  }
+
+  @override
+  Future<void> saveSolution(String uid, SolutionRecord r,
+      {PropertyReward? reward}) async {
     final userRef = _user(uid);
     final solutionRef =
         userRef.collection('solutions').doc('${r.level.name}_${r.number}');
@@ -88,10 +182,17 @@ class FirestoreProgressRepository implements ProgressRepository {
         'solved': {
           r.level.name: FieldValue.arrayUnion([r.number]),
         },
+        // Preencheu a última vaga: não sobra propriedade em andamento.
+        if (reward != null && reward.completes) 'progressPropertyId': null,
         'updatedAt': FieldValue.serverTimestamp(),
       },
       SetOptions(merge: true),
     );
+    if (reward != null) {
+      // Uma vaga a mais na propriedade em andamento, no mesmo lote.
+      batch.update(_properties(uid).doc(reward.propertyId),
+          {'filled': FieldValue.increment(1)});
+    }
     batch.set(solutionRef, {
       'number': r.number,
       'level': r.level.name,

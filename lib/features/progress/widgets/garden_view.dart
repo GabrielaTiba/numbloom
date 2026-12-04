@@ -16,17 +16,20 @@ class GardenView extends StatelessWidget {
     super.key,
     required this.solvedCount,
     this.plotCount = 24,
+    this.seed = 0,
     this.semanticLabel,
   });
 
   final int solvedCount;
   final int plotCount;
+  /// Varia a distribuição entre jardins (0 = o jardim do Trabalho 1).
+  final int seed;
   final String? semanticLabel;
 
   /// order[k] = posição (0..plotCount-1) onde nasce a k-ésima planta.
-  static List<int> plantingOrder(int count) {
+    static List<int> plantingOrder(int count, [int seed = 0]) {
     final idx = List<int>.generate(count, (i) => i);
-    int key(int i) => (i * 2654435761 + 97) % 4294967296;
+    int key(int i) => (i * 2654435761 + 97 + seed * 104729) % 4294967296;
     idx.sort((a, b) => key(a).compareTo(key(b)));
     return idx;
   }
@@ -53,7 +56,7 @@ class GardenView extends StatelessWidget {
       final cols = columnsFor(width, plotCount);
       final rows = plotCount ~/ cols; // divisão exata: nenhuma célula sobra
       final cell = width / cols;
-      final order = plantingOrder(plotCount);
+      final order = plantingOrder(plotCount, seed);
       final plantAt = List<int>.filled(plotCount, 0);
       for (var k = 0; k < plotCount; k++) {
         plantAt[order[k]] = k;
@@ -82,6 +85,7 @@ class GardenView extends StatelessWidget {
                     child: _Plot(
                       cell: cell,
                       plotIndex: plantAt[p],
+                      seed: seed,
                       age: solvedCount - plantAt[p],
                     ),
                   ),
@@ -102,15 +106,21 @@ class GardenView extends StatelessWidget {
 }
 
 class _Plot extends StatelessWidget {
-  const _Plot({required this.cell, required this.plotIndex, required this.age});
+  const _Plot({
+    required this.cell,
+    required this.plotIndex,
+    required this.seed,
+    required this.age,
+  });
 
   final double cell;
   final int plotIndex;
+  final int seed;
   final int age;
 
   @override
   Widget build(BuildContext context) {
-    final visual = age > 0 ? PlantSprites.forPlot(plotIndex, age) : null;
+    final visual = age > 0 ? PlantSprites.forPlot(plotIndex + seed, age) : null;
     final sprite = visual?.sprite ?? Sprites.soil;
     final scale = visual?.scale ?? 0.6;
     final stage = visual?.stage ?? 0;

@@ -553,4 +553,69 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get linkGoogleInUse =>
       'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+
+  @override
+  String propertyGardenName(int number) {
+    return 'Garden $number';
+  }
+
+  @override
+  String propertyFarmName(int number) {
+    return 'Farm $number';
+  }
+
+  @override
+  String get propertyStatusInProgress => 'In progress';
+
+  @override
+  String get propertyStatusCompleted => 'Complete';
+
+  @override
+  String get propertyMenuTitle => 'My properties';
+
+  @override
+  String propertySpotsFilled(int filled, int capacity) {
+    return '$filled of $capacity spots filled';
+  }
+
+  @override
+  String propertyVisitingNote(String visited, String current) {
+    return 'You are visiting $visited. Your rewards keep going to $current.';
+  }
+
+  @override
+  String propertyBackTo(String name) {
+    return 'Back to $name';
+  }
+
+  @override
+  String get propertyAllDoneTitle => 'All your spaces are complete!';
+
+  @override
+  String get propertyAllDoneBody =>
+      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+
+  @override
+  String get propertyExpandButton => 'Expand my world';
+
+  @override
+  String get expansionTitle => 'A new space!';
+
+  @override
+  String get expansionBody =>
+      'Your space is complete! Choose what to create next.';
+
+  @override
+  String expansionCreateGarden(int number) {
+    return 'Create Garden $number';
+  }
+
+  @override
+  String expansionCreateFarm(int number) {
+    return 'Create Farm $number';
+  }
+
+  @override
+  String get expansionError =>
+      'Could not create the new space. Check your connection and try again.';
 }
