@@ -618,4 +618,72 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get expansionError =>
       'Could not create the new space. Check your connection and try again.';
+
+  @override
+  String get animalChicken => 'Chicken';
+
+  @override
+  String get animalDuck => 'Duck';
+
+  @override
+  String get animalRabbit => 'Rabbit';
+
+  @override
+  String get animalCat => 'Cat';
+
+  @override
+  String get animalSheep => 'Sheep';
+
+  @override
+  String get animalPig => 'Pig';
+
+  @override
+  String get animalCow => 'Cow';
+
+  @override
+  String get animalPickerTitle => 'Choose your new animal!';
+
+  @override
+  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+
+  @override
+  String get animalSurprise => 'Surprise!';
+
+  @override
+  String animalLocked(int count) {
+    return 'Unlocks with $count animals';
+  }
+
+  @override
+  String animalNameTitle(String species) {
+    return 'New friend: $species';
+  }
+
+  @override
+  String get animalNameLabel => 'Name';
+
+  @override
+  String get animalNewName => 'Another name';
+
+  @override
+  String get animalBack => 'Back';
+
+  @override
+  String get animalConfirm => 'Add to my farm';
+
+  @override
+  String farmViewLabel(int count) {
+    return 'Farm with $count animals';
+  }
+
+  @override
+  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+
+  @override
+  String rewardAnimalJoined(String name) {
+    return 'Correct! $name joined your farm.';
+  }
+
+  @override
+  String get gameSeeFarm => 'See my farm';
 }

@@ -69,7 +69,15 @@ class InMemoryProgressRepository implements ProgressRepository {
       final props = _properties[uid] ?? [];
       _properties[uid] = [
         for (final p in props)
-          p.id == reward.propertyId ? p.copyWith(filled: p.filled + 1) : p,
+          p.id == reward.propertyId
+              ? p.copyWith(
+                  filled: p.filled + 1,
+                  animals: [
+                    ...p.animals,
+                    if (reward.animal != null) reward.animal!,
+                  ],
+                )
+              : p,
       ];
       if (reward.completes) _progressId[uid] = null;
     }

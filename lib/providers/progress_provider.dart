@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../models/animal_model.dart';
 import '../models/progress_model.dart';
 import '../models/property_model.dart';
 import '../services/firestore_service.dart';
@@ -49,23 +50,32 @@ class ProgressNotifier extends Notifier<ProgressModel> {
     }
   }
 
-    /// Grava a solução no Firestore e atualiza o cache local. A recompensa
-  /// (um elemento do jardim) vai SEMPRE para a propriedade em andamento,
-  /// seja qual for a que o jogador esteja visitando.
-  Future<void> recordSolution(SolutionRecord record) async {
+  /// Grava a solução no Firestore e atualiza o cache local. A recompensa
+  /// (uma planta do jardim, ou o [animal] escolhido numa fazenda) vai SEMPRE
+  /// para a propriedade em andamento, seja qual for a que o jogador esteja
+  /// visitando.
+  Future<void> recordSolution(SolutionRecord record,
+      {AnimalModel? animal}) async {
     final properties = ref.read(propertiesProvider.notifier);
     await properties.ensureLoaded();
     final target = ref.read(propertiesProvider).progress;
+    if (target != null && target.type == PropertyType.farm && animal == null) {
+      throw StateError('A recompensa da fazenda precisa de um animal');
+    }
     final reward = target == null
         ? null
         : PropertyReward(
             propertyId: target.id,
             completes: target.filled + 1 >= target.capacity,
+            animal: target.type == PropertyType.farm ? animal : null,
           );
     await ref
         .read(progressRepositoryProvider)
         .saveSolution(_uid, record, reward: reward);
     state = state.withSolution(record.level, record.number, record.points);
-    if (target != null) properties.applyReward(target.id);
+    if (target != null) {
+      properties.applyReward(target.id,
+          animal: target.type == PropertyType.farm ? animal : null);
+    }
   }
 }

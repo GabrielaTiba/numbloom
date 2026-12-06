@@ -2,6 +2,8 @@ import 'dart:math' as math;
 import 'dart:typed_data';
 
 import 'package:audioplayers/audioplayers.dart';
+import '../models/animal_model.dart';
+import 'animal_sounds.dart';
 
 enum SoundEffect { tap, toggleOn, success, error, bloom }
 
@@ -27,6 +29,7 @@ class SoundService {
   AudioPlayer? _sfx;
   AudioPlayer? _music;
   final Map<SoundEffect, Uint8List> _cache = {};
+  final Map<AnimalSpecies, Uint8List> _animalCache = {};
 
   Uint8List? _musicBytes;
   Future<Uint8List>? _musicFuture;
@@ -71,6 +74,20 @@ class SoundService {
     try {
       // Sem "await" antes: o play() acontece no instante do toque.
       await _sfxPlayer.play(BytesSource(_cache[effect]!, mimeType: 'audio/wav'));
+    } catch (_) {
+      // Som é opcional: qualquer falha de áudio é ignorada em silêncio.
+    }
+  }
+
+  /// Som do animal (ao tocar nele na fazenda). Respeita "efeitos sonoros".
+  /// É sintetizado na primeira vez (milissegundos) e guardado; nenhum "await"
+  /// antes do play(), para o navegador do celular aceitar o som.
+  Future<void> playAnimal(AnimalSpecies species) async {
+    if (!sfxEnabled) return;
+    try {
+      final bytes =
+          _animalCache[species] ??= AnimalSounds.synthesize(species);
+      await _sfxPlayer.play(BytesSource(bytes, mimeType: 'audio/wav'));
     } catch (_) {
       // Som é opcional: qualquer falha de áudio é ignorada em silêncio.
     }

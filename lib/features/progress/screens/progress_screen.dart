@@ -5,9 +5,11 @@ import '../../../l10n/generated/app_localizations.dart';
 import '../../../models/property_model.dart';
 import '../../../providers/progress_provider.dart';
 import '../../../providers/properties_provider.dart';
+import '../../../providers/sound_provider.dart';
 import '../../../shared/widgets/bloom_loader.dart';
 import '../../../shared/widgets/pixel_button.dart';
 import '../../../shared/widgets/wood_panel.dart';
+import '../../farm/widgets/farm_view.dart';
 import '../widgets/expansion_dialog.dart';
 import '../widgets/garden_view.dart';
 import '../widgets/property_labels.dart';
@@ -176,12 +178,21 @@ class _PropertyPanel extends ConsumerWidget {
             ),
           ],
           const SizedBox(height: 12),
-          GardenView(
-            solvedCount: viewed.filled,
-            plotCount: viewed.capacity,
-            seed: viewed.seed,
-            semanticLabel: l.progressGardenLabel(viewed.filled),
-          ),
+          if (viewed.type == PropertyType.farm)
+            FarmView(
+              animals: viewed.animals,
+              semanticLabel: l.farmViewLabel(viewed.animals.length),
+              // Cada bicho faz o seu som (se os efeitos sonoros estiverem ligados).
+              onAnimalTap: (a) =>
+                  ref.read(soundServiceProvider).playAnimal(a.species),
+            )
+          else
+            GardenView(
+              solvedCount: viewed.filled,
+              plotCount: viewed.capacity,
+              seed: viewed.seed,
+              semanticLabel: l.progressGardenLabel(viewed.filled),
+            ),
           if (inProgress == null) ...[
             const SizedBox(height: 12),
             Text(l.propertyAllDoneTitle,

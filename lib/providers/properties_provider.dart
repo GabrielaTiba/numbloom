@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../models/property_model.dart';
 import 'auth_provider.dart';
 import 'progress_provider.dart';
+import '../models/animal_model.dart';
 
 /// Jardins e fazendas do usuário logado (cache compartilhado entre Jogo e
 /// Progresso). Guarda DUAS coisas separadas:
@@ -94,10 +95,15 @@ class PropertiesNotifier extends Notifier<PropertiesState> {
   /// Atualiza o cache depois que o Firestore confirmou a recompensa. A
   /// recompensa sempre vai para a propriedade em andamento, e a tela volta
   /// para ela (ou para a que acabou de ser completada).
-  void applyReward(String id) {
+    void applyReward(String id, {AnimalModel? animal}) {
     final list = [
       for (final p in state.properties)
-        p.id == id ? p.copyWith(filled: min(p.filled + 1, p.capacity)) : p,
+        p.id == id
+            ? p.copyWith(
+                filled: min(p.filled + 1, p.capacity),
+                animals: [...p.animals, if (animal != null) animal],
+              )
+            : p,
     ];
     final updated = list.firstWhere((p) => p.id == id);
     state = PropertiesState(

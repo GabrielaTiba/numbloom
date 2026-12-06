@@ -619,4 +619,73 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get expansionError =>
       'Não foi possível criar o novo espaço. Verifique a conexão e tente de novo.';
+
+  @override
+  String get animalChicken => 'Galinha';
+
+  @override
+  String get animalDuck => 'Pato';
+
+  @override
+  String get animalRabbit => 'Coelho';
+
+  @override
+  String get animalCat => 'Gato';
+
+  @override
+  String get animalSheep => 'Ovelha';
+
+  @override
+  String get animalPig => 'Porco';
+
+  @override
+  String get animalCow => 'Vaca';
+
+  @override
+  String get animalPickerTitle => 'Escolha seu novo animal!';
+
+  @override
+  String get animalPickerBody =>
+      'Você acertou! Escolha quem vai morar na sua fazenda.';
+
+  @override
+  String get animalSurprise => 'Surpresa!';
+
+  @override
+  String animalLocked(int count) {
+    return 'Libera com $count animais';
+  }
+
+  @override
+  String animalNameTitle(String species) {
+    return 'Novo amigo: $species';
+  }
+
+  @override
+  String get animalNameLabel => 'Nome';
+
+  @override
+  String get animalNewName => 'Outro nome';
+
+  @override
+  String get animalBack => 'Voltar';
+
+  @override
+  String get animalConfirm => 'Adicionar à fazenda';
+
+  @override
+  String farmViewLabel(int count) {
+    return 'Fazenda com $count animais';
+  }
+
+  @override
+  String get farmEmptyHint => 'Sua fazenda espera o primeiro animal!';
+
+  @override
+  String rewardAnimalJoined(String name) {
+    return 'Correto! $name agora mora na sua fazenda.';
+  }
+
+  @override
+  String get gameSeeFarm => 'Ver minha fazenda';
 }

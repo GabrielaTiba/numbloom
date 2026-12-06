@@ -1,6 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 import '../core/game/game_level.dart';
+import '../models/animal_model.dart';
 import '../models/progress_model.dart';
 import '../models/property_model.dart';
 import 'progress_repository.dart';
@@ -91,6 +92,10 @@ class FirestoreProgressRepository implements ProgressRepository {
       filled: filled < 0 ? 0 : (filled > capacity ? capacity : filled),
       order: (data['order'] as num?)?.toInt() ?? 0,
       seed: (data['seed'] as num?)?.toInt() ?? 0,
+      animals: [
+        for (final a in (data['animals'] as List<dynamic>? ?? const []))
+          if (a is Map) AnimalModel.fromMap(a),
+      ],
     );
   }
 
@@ -101,6 +106,7 @@ class FirestoreProgressRepository implements ProgressRepository {
         'filled': p.filled,
         'order': p.order,
         'seed': p.seed,
+        'animals': [for (final a in p.animals) a.toMap()],
         'createdAt': FieldValue.serverTimestamp(),
       };
 
@@ -188,10 +194,14 @@ class FirestoreProgressRepository implements ProgressRepository {
       },
       SetOptions(merge: true),
     );
-    if (reward != null) {
-      // Uma vaga a mais na propriedade em andamento, no mesmo lote.
-      batch.update(_properties(uid).doc(reward.propertyId),
-          {'filled': FieldValue.increment(1)});
+        if (reward != null) {
+      // Uma vaga a mais (e o animal escolhido, se for fazenda) na propriedade
+      // em andamento, no mesmo lote.
+      batch.update(_properties(uid).doc(reward.propertyId), {
+        'filled': FieldValue.increment(1),
+        if (reward.animal != null)
+          'animals': FieldValue.arrayUnion([reward.animal!.toMap()]),
+      });
     }
     batch.set(solutionRef, {
       'number': r.number,

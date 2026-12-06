@@ -22,7 +22,15 @@ class SuccessDialog extends ConsumerWidget {
     required this.onNext,
     required this.onSeeGarden,
     required this.onRetrySave,
+    this.rewardMessage,
+    this.seeLabel,
   });
+
+  /// Texto da recompensa (se nulo, usa a mensagem do jardim).
+  final String? rewardMessage;
+
+  /// Texto do botão que abre a propriedade (se nulo, "Ver meu jardim").
+  final String? seeLabel;
 
   final VoidCallback onNext;
   final VoidCallback onSeeGarden;
@@ -51,7 +59,7 @@ class SuccessDialog extends ConsumerWidget {
     } else {
       actions = [
         PixelButton(
-          label: l.gameSeeGarden,
+          label: seeLabel ?? l.gameSeeGarden,
           variant: PixelButtonVariant.secondary,
           onPressed: () {
             Navigator.of(context).pop();
@@ -80,7 +88,7 @@ class SuccessDialog extends ConsumerWidget {
           const _Bloom(),
           const SizedBox(height: 8),
           Text(
-            l.resultCorrect,
+            rewardMessage ?? l.resultCorrect,
             textAlign: TextAlign.center,
             style: theme.textTheme.titleMedium?.copyWith(color: px.ink),
           ),

@@ -2,10 +2,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:numbloom/features/progress/widgets/garden_view.dart';
 import 'package:numbloom/models/property_model.dart';
 
+final cap = PropertyType.garden.capacity;
+
 PropertyModel garden(int number, int filled, {int order = 0}) => PropertyModel(
       type: PropertyType.garden,
       number: number,
-      capacity: 24,
+      capacity: cap,
       filled: filled,
       order: order,
       seed: 0,
@@ -23,13 +25,13 @@ void main() {
   });
 
   test('a propriedade completa quando enche a última vaga', () {
-    expect(garden(1, 23).completed, isFalse);
-    expect(garden(1, 24).completed, isTrue);
+    expect(garden(1, cap - 1).completed, isFalse);
+    expect(garden(1, cap).completed, isTrue);
   });
 
   test('propriedade em andamento e visitada são independentes', () {
     final s = PropertiesState(
-      properties: [garden(1, 24), garden(2, 5, order: 1)],
+      properties: [garden(1, cap), garden(2, 5, order: 1)],
       progressId: 'garden_2',
       viewedId: 'garden_1',
     );
@@ -39,7 +41,7 @@ void main() {
 
   test('tudo completo: sem propriedade em andamento', () {
     final s = PropertiesState(
-      properties: [garden(1, 24), garden(2, 24, order: 1)],
+      properties: [garden(1, cap), garden(2, cap, order: 1)],
       progressId: null,
     );
     expect(s.progress, isNull);
@@ -48,18 +50,20 @@ void main() {
 
   test('numeração por tipo', () {
     final s = PropertiesState(
-      properties: [garden(1, 24), garden(2, 24, order: 1)],
+      properties: [garden(1, cap), garden(2, cap, order: 1)],
     );
     expect(s.nextNumber(PropertyType.garden), 3);
     expect(s.nextNumber(PropertyType.farm), 1);
   });
 
-  test('plantingOrder é uma permutação para qualquer seed', () {
-    for (final seed in [0, 1, 7, 99999]) {
-      final order = GardenView.plantingOrder(24, seed);
-      expect(order.length, 24);
-      expect(order.toSet().length, 24);
-      expect(order.every((i) => i >= 0 && i < 24), isTrue);
+  test('plantingOrder é uma permutação para qualquer seed e tamanho', () {
+    for (final count in [12, 24]) {
+      for (final seed in [0, 1, 7, 99999]) {
+        final order = GardenView.plantingOrder(count, seed);
+        expect(order.length, count);
+        expect(order.toSet().length, count);
+        expect(order.every((i) => i >= 0 && i < count), isTrue);
+      }
     }
   });
 }

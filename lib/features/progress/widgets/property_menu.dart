@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../core/theme/animal_sprites.dart';
 import '../../../core/theme/pixel_theme.dart';
 import '../../../core/theme/sprites.dart';
 import '../../../l10n/generated/app_localizations.dart';
@@ -103,7 +104,10 @@ class _PropertyChip extends StatelessWidget {
                           pixelSize: 3,
                           alignment: Alignment.center)
                     else
-                      Icon(Icons.pets, color: px.ink, size: 24),
+                      PixelSpriteWidget(
+                          sprite: AnimalSprites.chicken,
+                          pixelSize: 2,
+                          alignment: Alignment.center),
                     const SizedBox(width: 8),
                     Column(
                       mainAxisSize: MainAxisSize.min,

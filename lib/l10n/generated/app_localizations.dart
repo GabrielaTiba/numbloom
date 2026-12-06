@@ -1213,6 +1213,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Could not create the new space. Check your connection and try again.'**
   String get expansionError;
+
+  /// No description provided for @animalChicken.
+  ///
+  /// In en, this message translates to:
+  /// **'Chicken'**
+  String get animalChicken;
+
+  /// No description provided for @animalDuck.
+  ///
+  /// In en, this message translates to:
+  /// **'Duck'**
+  String get animalDuck;
+
+  /// No description provided for @animalRabbit.
+  ///
+  /// In en, this message translates to:
+  /// **'Rabbit'**
+  String get animalRabbit;
+
+  /// No description provided for @animalCat.
+  ///
+  /// In en, this message translates to:
+  /// **'Cat'**
+  String get animalCat;
+
+  /// No description provided for @animalSheep.
+  ///
+  /// In en, this message translates to:
+  /// **'Sheep'**
+  String get animalSheep;
+
+  /// No description provided for @animalPig.
+  ///
+  /// In en, this message translates to:
+  /// **'Pig'**
+  String get animalPig;
+
+  /// No description provided for @animalCow.
+  ///
+  /// In en, this message translates to:
+  /// **'Cow'**
+  String get animalCow;
+
+  /// No description provided for @animalPickerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your new animal!'**
+  String get animalPickerTitle;
+
+  /// No description provided for @animalPickerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You solved it! Pick who joins your farm.'**
+  String get animalPickerBody;
+
+  /// No description provided for @animalSurprise.
+  ///
+  /// In en, this message translates to:
+  /// **'Surprise!'**
+  String get animalSurprise;
+
+  /// No description provided for @animalLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlocks with {count} animals'**
+  String animalLocked(int count);
+
+  /// No description provided for @animalNameTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New friend: {species}'**
+  String animalNameTitle(String species);
+
+  /// No description provided for @animalNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get animalNameLabel;
+
+  /// No description provided for @animalNewName.
+  ///
+  /// In en, this message translates to:
+  /// **'Another name'**
+  String get animalNewName;
+
+  /// No description provided for @animalBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get animalBack;
+
+  /// No description provided for @animalConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to my farm'**
+  String get animalConfirm;
+
+  /// No description provided for @farmViewLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Farm with {count} animals'**
+  String farmViewLabel(int count);
+
+  /// No description provided for @farmEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Your farm is waiting for its first animal!'**
+  String get farmEmptyHint;
+
+  /// No description provided for @rewardAnimalJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct! {name} joined your farm.'**
+  String rewardAnimalJoined(String name);
+
+  /// No description provided for @gameSeeFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'See my farm'**
+  String get gameSeeFarm;
 }
 
 class _AppLocalizationsDelegate
