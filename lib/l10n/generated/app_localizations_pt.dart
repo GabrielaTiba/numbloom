@@ -688,4 +688,84 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get gameSeeFarm => 'Ver minha fazenda';
+
+  @override
+  String get profileTitle => 'Meu perfil';
+
+  @override
+  String get profileNameLabel => 'Nome do jogador';
+
+  @override
+  String get profileNameEmpty => 'Escolha um nome.';
+
+  @override
+  String get profileSave => 'Salvar';
+
+  @override
+  String get profileSaved => 'Perfil salvo!';
+
+  @override
+  String get profileSaveError =>
+      'Não foi possível salvar o perfil. Verifique a conexão e tente de novo.';
+
+  @override
+  String get profileRandom => 'Me surpreenda';
+
+  @override
+  String get profileTabSkin => 'Pele';
+
+  @override
+  String get profileTabHair => 'Cabelo';
+
+  @override
+  String get profileTabEyes => 'Olhos';
+
+  @override
+  String get profileTabMouth => 'Boca';
+
+  @override
+  String get profileTabClothes => 'Roupa';
+
+  @override
+  String get profileTabExtras => 'Extras';
+
+  @override
+  String get profileStyle => 'Estilo';
+
+  @override
+  String get profileColor => 'Cor';
+
+  @override
+  String get profileFace => 'Formato do rosto';
+
+  @override
+  String get profileGlasses => 'Óculos';
+
+  @override
+  String get profileHat => 'Acessório de cabeça';
+
+  @override
+  String get profileEarrings => 'Brincos dourados';
+
+  @override
+  String get profileNecklace => 'Colar dourado';
+
+  @override
+  String get profilePromptTitle => 'Crie seu personagem!';
+
+  @override
+  String get profilePromptBody =>
+      'Escolha como seu jogador é. Ele vai aparecer no ranking e no seu perfil.';
+
+  @override
+  String get profilePromptCreate => 'Criar agora';
+
+  @override
+  String get profilePromptLater => 'Depois';
+
+  @override
+  String get profileBeard => 'Barba e bigode';
+
+  @override
+  String get profileBlush => 'Bochechas rosadas';
 }

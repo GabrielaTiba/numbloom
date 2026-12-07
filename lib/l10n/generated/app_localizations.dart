@@ -1333,6 +1333,162 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'See my farm'**
   String get gameSeeFarm;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileTitle;
+
+  /// No description provided for @profileNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Player name'**
+  String get profileNameLabel;
+
+  /// No description provided for @profileNameEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a name.'**
+  String get profileNameEmpty;
+
+  /// No description provided for @profileSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get profileSave;
+
+  /// No description provided for @profileSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile saved!'**
+  String get profileSaved;
+
+  /// No description provided for @profileSaveError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save your profile. Check your connection and try again.'**
+  String get profileSaveError;
+
+  /// No description provided for @profileRandom.
+  ///
+  /// In en, this message translates to:
+  /// **'Surprise me'**
+  String get profileRandom;
+
+  /// No description provided for @profileTabSkin.
+  ///
+  /// In en, this message translates to:
+  /// **'Skin'**
+  String get profileTabSkin;
+
+  /// No description provided for @profileTabHair.
+  ///
+  /// In en, this message translates to:
+  /// **'Hair'**
+  String get profileTabHair;
+
+  /// No description provided for @profileTabEyes.
+  ///
+  /// In en, this message translates to:
+  /// **'Eyes'**
+  String get profileTabEyes;
+
+  /// No description provided for @profileTabMouth.
+  ///
+  /// In en, this message translates to:
+  /// **'Mouth'**
+  String get profileTabMouth;
+
+  /// No description provided for @profileTabClothes.
+  ///
+  /// In en, this message translates to:
+  /// **'Clothes'**
+  String get profileTabClothes;
+
+  /// No description provided for @profileTabExtras.
+  ///
+  /// In en, this message translates to:
+  /// **'Extras'**
+  String get profileTabExtras;
+
+  /// No description provided for @profileStyle.
+  ///
+  /// In en, this message translates to:
+  /// **'Style'**
+  String get profileStyle;
+
+  /// No description provided for @profileColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Color'**
+  String get profileColor;
+
+  /// No description provided for @profileFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Face shape'**
+  String get profileFace;
+
+  /// No description provided for @profileGlasses.
+  ///
+  /// In en, this message translates to:
+  /// **'Glasses'**
+  String get profileGlasses;
+
+  /// No description provided for @profileHat.
+  ///
+  /// In en, this message translates to:
+  /// **'Head accessory'**
+  String get profileHat;
+
+  /// No description provided for @profileEarrings.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold earrings'**
+  String get profileEarrings;
+
+  /// No description provided for @profileNecklace.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold necklace'**
+  String get profileNecklace;
+
+  /// No description provided for @profilePromptTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your character!'**
+  String get profilePromptTitle;
+
+  /// No description provided for @profilePromptBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose how your player looks. It will appear in the ranking and on your profile.'**
+  String get profilePromptBody;
+
+  /// No description provided for @profilePromptCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create now'**
+  String get profilePromptCreate;
+
+  /// No description provided for @profilePromptLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get profilePromptLater;
+
+  /// No description provided for @profileBeard.
+  ///
+  /// In en, this message translates to:
+  /// **'Facial hair'**
+  String get profileBeard;
+
+  /// No description provided for @profileBlush.
+  ///
+  /// In en, this message translates to:
+  /// **'Rosy cheeks'**
+  String get profileBlush;
 }
 
 class _AppLocalizationsDelegate

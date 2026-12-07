@@ -686,4 +686,84 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get gameSeeFarm => 'See my farm';
+
+  @override
+  String get profileTitle => 'My profile';
+
+  @override
+  String get profileNameLabel => 'Player name';
+
+  @override
+  String get profileNameEmpty => 'Choose a name.';
+
+  @override
+  String get profileSave => 'Save';
+
+  @override
+  String get profileSaved => 'Profile saved!';
+
+  @override
+  String get profileSaveError =>
+      'Could not save your profile. Check your connection and try again.';
+
+  @override
+  String get profileRandom => 'Surprise me';
+
+  @override
+  String get profileTabSkin => 'Skin';
+
+  @override
+  String get profileTabHair => 'Hair';
+
+  @override
+  String get profileTabEyes => 'Eyes';
+
+  @override
+  String get profileTabMouth => 'Mouth';
+
+  @override
+  String get profileTabClothes => 'Clothes';
+
+  @override
+  String get profileTabExtras => 'Extras';
+
+  @override
+  String get profileStyle => 'Style';
+
+  @override
+  String get profileColor => 'Color';
+
+  @override
+  String get profileFace => 'Face shape';
+
+  @override
+  String get profileGlasses => 'Glasses';
+
+  @override
+  String get profileHat => 'Head accessory';
+
+  @override
+  String get profileEarrings => 'Gold earrings';
+
+  @override
+  String get profileNecklace => 'Gold necklace';
+
+  @override
+  String get profilePromptTitle => 'Create your character!';
+
+  @override
+  String get profilePromptBody =>
+      'Choose how your player looks. It will appear in the ranking and on your profile.';
+
+  @override
+  String get profilePromptCreate => 'Create now';
+
+  @override
+  String get profilePromptLater => 'Later';
+
+  @override
+  String get profileBeard => 'Facial hair';
+
+  @override
+  String get profileBlush => 'Rosy cheeks';
 }
