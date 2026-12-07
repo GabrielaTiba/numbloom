@@ -2,6 +2,8 @@ import 'package:firebase_auth/firebase_auth.dart' show FirebaseAuthException;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:go_router/go_router.dart';
+import '../../../core/routing/app_routes.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../../providers/auth_provider.dart';
 import '../../../providers/settings_provider.dart';
@@ -210,6 +212,17 @@ class SettingsScreen extends ConsumerWidget {
             ] else if (email != null)
               Text(l.settingsSignedInAs(email)),
             const SizedBox(height: 12),
+            // Perfil: nome e personagem.
+            Align(
+              alignment: Alignment.centerLeft,
+              child: PixelButton(
+                label: l.profileTitle,
+                icon: const Icon(Icons.face),
+                variant: PixelButtonVariant.secondary,
+                onPressed: () => context.push(AppRoutes.profile),
+              ),
+            ),
+            const SizedBox(height: 8),
             Align(
               alignment: Alignment.centerLeft,
               child: PixelButton(

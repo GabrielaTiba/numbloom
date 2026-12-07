@@ -13,6 +13,9 @@ class AppRoutes {
   static const progress = '/progress';
   static const settings = '/settings';
 
+  // Fora das abas (abre por cima, com botão de voltar)
+  static const profile = '/profile';
+
   static const authRoutes = {
     title,
     signIn,
