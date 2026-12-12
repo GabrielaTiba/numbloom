@@ -16,6 +16,7 @@ import '../../shared/widgets/pixel_dialog.dart';
 import '../../shared/widgets/pixel_sprite.dart';
 import '../help/widgets/help_dialog.dart';
 import 'widgets/shell_top_bar.dart';
+import '../help/widgets/whats_new_dialog.dart';
 
 /// Casca das páginas logadas: fundo de gramado + barra curva SEMPRE visível
 /// (Jogar, Progresso, Configurações e Ajuda), cada aba com o NOME escrito
@@ -32,7 +33,7 @@ class AppShell extends ConsumerStatefulWidget {
 class _AppShellState extends ConsumerState<AppShell> {
   final _navKey = GlobalKey<CurvedNavigationBarState>();
 
-  static const _helpIndex = 3;
+  static const _helpIndex = 4;
 
   @override
   void initState() {
@@ -46,11 +47,19 @@ class _AppShellState extends ConsumerState<AppShell> {
     if (!mounted) return;
     final prefs = ref.read(preferencesServiceProvider);
     if (!prefs.helpSeen) {
+      // Jogador novo: vê a ajuda (que já mostra tudo) e não precisa do aviso.
       prefs.setHelpSeen();
+      prefs.setWhatsNewSeen();
       await HelpDialog.show(context);
+      if (!mounted) return;
+    } else if (!prefs.whatsNewSeen) {
+      // Jogador antigo: aviso das novidades, uma vez só.
+      prefs.setWhatsNewSeen();
+      await WhatsNewDialog.show(context);
       if (!mounted) return;
     }
     await _inviteToCreateAvatar();
+    ref.read(profileProvider.notifier).syncPublic();
   }
 
   Future<void> _inviteToCreateAvatar() async {
@@ -100,7 +109,7 @@ class _AppShellState extends ConsumerState<AppShell> {
     final l = AppLocalizations.of(context)!;
     final px = context.pixel;
     final index = widget.navigationShell.currentIndex;
-    final labels = [l.navGame, l.navProgress, l.navSettings, l.navHelp];
+    final labels = [l.navGame, l.navProgress, l.navRanking, l.navSettings, l.navHelp];
 
     // Lembra a última aba para restaurar ao reabrir o app.
     ref.read(preferencesServiceProvider).setLastRoute(AppRoutes.tabPaths[index]);
@@ -131,12 +140,9 @@ class _AppShellState extends ConsumerState<AppShell> {
             items: [
               _NavIcon(label: labels[0], sprite: Sprites.sprout),
               _NavIcon(label: labels[1], sprite: Sprites.flowerRed),
-              _NavIcon(
-                  label: labels[2],
-                  sprite: Sprites.gear.recolor({'#': px.ink})),
-              _NavIcon(
-                  label: labels[3],
-                  sprite: Sprites.question.recolor({'#': px.ink})),
+              _NavIcon(label: labels[2], sprite: Sprites.trophy.recolor({'#': px.ink})),
+              _NavIcon(label: labels[3], sprite: Sprites.gear.recolor({'#': px.ink})),
+              _NavIcon(label: labels[4], sprite: Sprites.question.recolor({'#': px.ink})),
             ],
           ),
           // Nomes das abas, sempre visíveis (a ativa em destaque).

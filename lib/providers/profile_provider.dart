@@ -62,4 +62,17 @@ class ProfileNotifier extends Notifier<PlayerProfile?> {
         );
     state = saved;
   }
+
+  Future<void> syncPublic() async {
+    try {
+      final profile = await ensureLoaded();
+      final progress = await ref.read(progressProvider.notifier).ensureLoaded();
+      await ref.read(profileRepositoryProvider).syncPublic(
+            _uid,
+            profile,
+            score: progress.score,
+            isGuest: ref.read(isGuestProvider),
+          );
+    } catch (_) {}
+  }
 }

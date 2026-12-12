@@ -69,9 +69,13 @@ class ProgressNotifier extends Notifier<ProgressModel> {
             completes: target.filled + 1 >= target.capacity,
             animal: target.type == PropertyType.farm ? animal : null,
           );
-    await ref
-        .read(progressRepositoryProvider)
-        .saveSolution(_uid, record, reward: reward);
+    await ref.read(progressRepositoryProvider).saveSolution(
+          _uid,
+          record,
+          reward: reward,
+          publicScore: state.score + record.points,
+          isGuest: ref.read(isGuestProvider),
+        );
     state = state.withSolution(record.level, record.number, record.points);
     if (target != null) {
       properties.applyReward(target.id,

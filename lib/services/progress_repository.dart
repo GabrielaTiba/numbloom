@@ -10,10 +10,8 @@ abstract class ProgressRepository {
 
   Future<List<SolutionRecord>> loadRecentSolutions(String uid, {int limit = 10});
 
-  /// Grava a solução e, se houver [reward], preenche UMA vaga da propriedade
-  /// em andamento, tudo na mesma operação atômica.
   Future<void> saveSolution(String uid, SolutionRecord record,
-      {PropertyReward? reward});
+      {PropertyReward? reward, int? publicScore, bool isGuest = false});
 
   /// Carrega as propriedades. Se o jogador ainda não tem nenhuma, cria o
   /// Jardim 1 (migrando o progresso do Trabalho 1: [solvedCount] desafios
@@ -48,7 +46,7 @@ class InMemoryProgressRepository implements ProgressRepository {
 
   @override
   Future<void> saveSolution(String uid, SolutionRecord record,
-      {PropertyReward? reward}) async {
+      {PropertyReward? reward, int? publicScore, bool isGuest = false}) async {
     await _latency();
     final current = _progress[uid] ?? ProgressModel.empty;
     _progress[uid] =

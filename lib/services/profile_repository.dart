@@ -15,6 +15,13 @@ abstract class ProfileRepository {
     required int score,
     required bool isGuest,
   });
+
+  Future<void> syncPublic(
+    String uid,
+    PlayerProfile profile, {
+    required int score,
+    required bool isGuest,
+  });
 }
 
 class FirestoreProfileRepository implements ProfileRepository {
@@ -70,6 +77,25 @@ class FirestoreProfileRepository implements ProfileRepository {
     );
     await batch.commit().timeout(_timeout);
   }
+
+  @override
+  Future<void> syncPublic(
+    String uid,
+    PlayerProfile profile, {
+    required int score,
+    required bool isGuest,
+  }) async {
+    await _db.collection('publicProfiles').doc(uid).set(
+      {
+        'displayName': profile.displayName,
+        'avatar': profile.avatar.toMap(),
+        'score': score,
+        'isGuest': isGuest,
+        'updatedAt': FieldValue.serverTimestamp(),
+      },
+      SetOptions(merge: true),
+    ).timeout(_timeout);
+  }
 }
 
 /// Versão em memória (só para a prévia sem Firebase).
@@ -94,4 +120,12 @@ class InMemoryProfileRepository implements ProfileRepository {
   }) async {
     _profiles[uid] = profile.copyWith(avatarCreated: true);
   }
+
+  @override
+  Future<void> syncPublic(
+    String uid,
+    PlayerProfile profile, {
+    required int score,
+    required bool isGuest,
+  }) async {}
 }

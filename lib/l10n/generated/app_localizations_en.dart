@@ -766,4 +766,116 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profileBlush => 'Rosy cheeks';
+
+  @override
+  String get navRanking => 'Ranking';
+
+  @override
+  String get rankingTitle => 'Top players';
+
+  @override
+  String get rankingRefresh => 'Refresh';
+
+  @override
+  String get rankingEmpty => 'Nobody has points yet. Be the first!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points points';
+  }
+
+  @override
+  String get rankingYou => 'you';
+
+  @override
+  String get rankingGuest => 'Guest';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Your position: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Solve a number to join the ranking!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, $points points';
+  }
+
+  @override
+  String get aboutTitle => 'About the developer';
+
+  @override
+  String get aboutIntro =>
+      'Hi! My name is Gabriela Aya Tiba and I am a Computer Science student at the Federal University of São Carlos (UFSCar), Sorocaba campus.';
+
+  @override
+  String get aboutProject =>
+      'This project was developed for the Mobile Device Development course, taught by Professor José de Oliveira Guimarães.';
+
+  @override
+  String get aboutEmplake =>
+      'The Emplake app was originally created by Professor Walter Alexandre Carnielli, and his work was the basis for this project.';
+
+  @override
+  String get aboutHope => 'I hope you like it! 💜';
+
+  @override
+  String get aboutFindMe => 'Where to find me:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'E-mail';
+
+  @override
+  String get helpFarmTitle => 'Your farm';
+
+  @override
+  String get helpFarmBody =>
+      'When a garden is full, you can create a new garden or a farm. On a farm, every solved number lets you choose an animal to join it.';
+
+  @override
+  String get helpProfileTitle => 'Your profile';
+
+  @override
+  String get helpProfileBody =>
+      'Tap your character at the top of the screen to choose a name and design how your player looks.';
+
+  @override
+  String get helpRankingTitle => 'Ranking';
+
+  @override
+  String get helpRankingBody =>
+      'The Ranking tab shows the players with the most points. Every correct answer adds points, and players with the same points share the same position. Only name, character and points are shown to others.';
+
+  @override
+  String get whatsNewTitle => 'What\'s new!';
+
+  @override
+  String get whatsNewIntro => 'NumBloom just got bigger. Here is what changed:';
+
+  @override
+  String get whatsNewFarm =>
+      'Farms: when a garden is full, create a new garden or a farm and collect animals.';
+
+  @override
+  String get whatsNewRanking =>
+      'Ranking: see the top players in the new Ranking tab.';
+
+  @override
+  String get whatsNewProfile =>
+      'Profile: choose a name and create your character. Tap it at the top of the screen.';
+
+  @override
+  String get whatsNewLanguages => '23 languages to choose from in Settings.';
+
+  @override
+  String get whatsNewAbout =>
+      'About the developer: meet the person behind the game in Help.';
+
+  @override
+  String get whatsNewButton => 'Let\'s play!';
 }

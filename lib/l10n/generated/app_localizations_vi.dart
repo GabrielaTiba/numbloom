@@ -12,758 +12,872 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appName => 'NumBloom';
 
   @override
-  String get slogan => 'Let Numbers Bloom.';
+  String get slogan => 'Để những con số nở hoa.';
 
   @override
-  String get levelEasy => 'Easy';
+  String get levelEasy => 'Dễ';
 
   @override
-  String get levelIntermediate => 'Intermediate';
+  String get levelIntermediate => 'Trung bình';
 
   @override
-  String get levelAdvanced => 'Advanced';
+  String get levelAdvanced => 'Nâng cao';
 
   @override
-  String get levelHard => 'Hard';
+  String get levelHard => 'Khó';
 
   @override
-  String get resultCorrect => 'Correct! Your garden grows.';
+  String get resultCorrect => 'Chính xác! Khu vườn của bạn lớn lên.';
 
   @override
   String resultWrong(String left, String right) {
-    return 'Not quite: $left ≠ $right';
+    return 'Chưa đúng: $left ≠ $right';
   }
 
   @override
-  String get errEmpty => 'Build an expression first.';
+  String get errEmpty => 'Hãy tạo biểu thức trước đã.';
 
   @override
-  String get errMissingEquals => 'The expression needs an equals sign (=).';
+  String get errMissingEquals => 'Biểu thức cần có dấu bằng (=).';
 
   @override
-  String get errMultipleEquals => 'Use only one equals sign (=).';
+  String get errMultipleEquals => 'Chỉ dùng một dấu bằng (=).';
 
   @override
-  String get errUnexpectedToken =>
-      'Something is out of place in the expression.';
+  String get errUnexpectedToken => 'Có chỗ đặt sai trong biểu thức.';
 
   @override
-  String get errUnexpectedEnd => 'The expression is incomplete.';
+  String get errUnexpectedEnd => 'Biểu thức chưa hoàn chỉnh.';
 
   @override
-  String get errUnbalanced => 'Parentheses or brackets are not balanced.';
+  String get errUnbalanced => 'Dấu ngoặc chưa khớp nhau.';
 
   @override
   String get errOperatorNotAllowed =>
-      'That operator is not available at this level.';
+      'Phép toán này chưa dùng được ở cấp độ này.';
 
   @override
-  String get errDivisionByZero => 'Division by zero is not allowed.';
+  String get errDivisionByZero => 'Không được chia cho 0.';
 
   @override
   String get errNonIntegerDivision =>
-      'Only exact (integer) divisions are allowed at this level.';
+      'Ở cấp độ này chỉ được chia hết (kết quả là số nguyên).';
 
   @override
-  String get errNegativeSqrt => 'Square root of a negative number.';
+  String get errNegativeSqrt => 'Căn bậc hai của một số âm.';
 
   @override
-  String get errNonIntegerRoot => 'Roots must be exact at this level.';
+  String get errNonIntegerRoot =>
+      'Ở cấp độ này, căn phải cho kết quả chính xác.';
 
   @override
-  String get errInvalidFactorial => 'Factorial needs a non-negative integer.';
+  String get errInvalidFactorial => 'Giai thừa cần một số nguyên không âm.';
 
   @override
   String get errNonIntegerResult =>
-      'Intermediate results must be integers at this level.';
+      'Ở cấp độ này, kết quả trung gian phải là số nguyên.';
 
   @override
-  String get errOverflow => 'That number got too big.';
+  String get errOverflow => 'Số này lớn quá rồi.';
 
   @override
-  String get errInvalidPower => 'Invalid power.';
+  String get errInvalidPower => 'Lũy thừa không hợp lệ.';
 
   @override
-  String get titleSignIn => 'Sign in';
+  String get titleSignIn => 'Đăng nhập';
 
   @override
-  String get titleSignUp => 'Sign up';
+  String get titleSignUp => 'Đăng ký';
 
   @override
   String get titleGoogle => 'Google';
 
   @override
   String groupCredits(String members) {
-    return 'Made by $members';
+    return 'Thực hiện bởi $members';
   }
 
   @override
-  String get languagePortuguese => 'Portuguese';
+  String get languagePortuguese => 'Tiếng Bồ Đào Nha';
 
   @override
-  String get languageEnglish => 'English';
+  String get languageEnglish => 'Tiếng Anh';
 
   @override
-  String get chooseLanguage => 'Choose language';
+  String get chooseLanguage => 'Chọn ngôn ngữ';
 
   @override
-  String get navGame => 'Play';
+  String get navGame => 'Chơi';
 
   @override
-  String get navProgress => 'Progress';
+  String get navProgress => 'Tiến độ';
 
   @override
-  String get navSettings => 'Settings';
+  String get navSettings => 'Cài đặt';
 
   @override
-  String get navHelp => 'Help';
+  String get navHelp => 'Trợ giúp';
 
   @override
-  String get comingSoon => 'Coming in the next step.';
+  String get comingSoon => 'Sẽ có ở bước tiếp theo.';
 
   @override
-  String get back => 'Back';
+  String get back => 'Quay lại';
 
   @override
-  String get close => 'Close';
+  String get close => 'Đóng';
 
   @override
-  String get settingsTheme => 'Theme';
+  String get settingsTheme => 'Giao diện';
 
   @override
-  String get themeSystem => 'Device';
+  String get themeSystem => 'Theo thiết bị';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Sáng';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Tối';
 
   @override
-  String get settingsFontSize => 'Font size';
+  String get settingsFontSize => 'Cỡ chữ';
 
   @override
-  String get settingsFontPreview => 'A garden grows with every sum: 2 + 3 = 5.';
+  String get settingsFontPreview =>
+      'Mỗi phép tính đúng làm khu vườn lớn thêm: 2 + 3 = 5.';
 
   @override
-  String get settingsFontFamily => 'Font';
+  String get settingsFontFamily => 'Phông chữ';
 
   @override
-  String get settingsSeedColor => 'Theme color';
+  String get settingsSeedColor => 'Màu giao diện';
 
   @override
-  String get settingsCustomColor => 'Custom color';
+  String get settingsCustomColor => 'Màu tùy chọn';
 
   @override
-  String get settingsLanguage => 'Language';
+  String get settingsLanguage => 'Ngôn ngữ';
 
   @override
-  String get settingsSound => 'Sound';
+  String get settingsSound => 'Âm thanh';
 
   @override
-  String get settingsAccount => 'Account';
+  String get settingsAccount => 'Tài khoản';
 
   @override
   String settingsSignedInAs(String email) {
-    return 'Signed in as $email';
+    return 'Đăng nhập với $email';
   }
 
   @override
-  String get settingsSignOut => 'Sign out';
+  String get settingsSignOut => 'Đăng xuất';
 
   @override
-  String get helpTitle => 'How to play';
+  String get helpTitle => 'Cách chơi';
 
   @override
-  String get helpGoalTitle => 'Goal';
+  String get helpGoalTitle => 'Mục tiêu';
 
   @override
-  String get helpHowTitle => 'Playing';
+  String get helpHowTitle => 'Chơi thế nào';
 
   @override
-  String get helpLevelsTitle => 'Levels and operators';
+  String get helpLevelsTitle => 'Cấp độ và phép toán';
 
   @override
-  String get helpRulesTitle => 'Rules';
+  String get helpRulesTitle => 'Luật chơi';
 
   @override
-  String get helpGardenTitle => 'Your garden';
+  String get helpGardenTitle => 'Khu vườn của bạn';
 
   @override
   String get helpGardenBody =>
-      'Every solved number plants something new in your garden, and plants grow as you keep solving. Skipped numbers do not count.';
+      'Mỗi con số giải đúng sẽ trồng thêm một thứ mới trong khu vườn, và cây lớn dần khi bạn tiếp tục giải. Những số bị bỏ qua không được tính.';
 
   @override
-  String get themeSwitchToDark => 'Switch to dark mode';
+  String get themeSwitchToDark => 'Chuyển sang chế độ tối';
 
   @override
-  String get themeSwitchToLight => 'Switch to light mode';
+  String get themeSwitchToLight => 'Chuyển sang chế độ sáng';
 
   @override
-  String get soundTurnOn => 'Turn sound effects on';
+  String get soundTurnOn => 'Bật hiệu ứng âm thanh';
 
   @override
-  String get soundTurnOff => 'Turn sound effects off';
+  String get soundTurnOff => 'Tắt hiệu ứng âm thanh';
 
   @override
-  String get loading => 'Loading…';
+  String get loading => 'Đang tải…';
 
   @override
-  String get loadError => 'Could not load your data.';
+  String get loadError => 'Không tải được dữ liệu của bạn.';
 
   @override
-  String get retry => 'Try again';
+  String get retry => 'Thử lại';
 
   @override
-  String get gameNumberLabel => 'Number';
+  String get gameNumberLabel => 'Số';
 
   @override
-  String get gameLevelLabel => 'Level';
+  String get gameLevelLabel => 'Cấp độ';
 
   @override
-  String get gameScore => 'Score';
+  String get gameScore => 'Điểm';
 
   @override
-  String get gameFormulaTitle => 'Your formula';
+  String get gameFormulaTitle => 'Công thức của bạn';
 
   @override
   String get gameFormulaEmpty =>
-      'Place operators between the digits to build your formula.';
+      'Đặt các phép toán vào giữa các chữ số để tạo công thức.';
 
   @override
-  String get gameOperators => 'Operators';
+  String get gameOperators => 'Phép toán';
 
   @override
-  String get gameCheck => 'Check';
+  String get gameCheck => 'Kiểm tra';
 
   @override
-  String get gameClear => 'Clear';
+  String get gameClear => 'Xóa hết';
 
   @override
-  String get gameUndo => 'Remove last';
+  String get gameUndo => 'Xóa cuối';
 
   @override
-  String get gameSkip => 'Skip';
+  String get gameSkip => 'Bỏ qua';
 
   @override
-  String get gameNext => 'Next number';
+  String get gameNext => 'Số tiếp theo';
 
   @override
   String gameSlotLabel(int index) {
-    return 'Gap $index';
+    return 'Chỗ trống $index';
   }
 
   @override
   String get gameTapGapHint =>
-      'Now tap a gap in the number, or drag the piece there.';
+      'Giờ hãy chạm vào một chỗ trống trong số, hoặc kéo mảnh ghép tới đó.';
 
   @override
   String gameCorrectPoints(int points) {
-    return '+$points points';
+    return '+$points điểm';
   }
 
   @override
-  String get gameSaving => 'Saving your progress…';
+  String get gameSaving => 'Đang lưu tiến độ…';
 
   @override
   String get gameSaveError =>
-      'Could not save your progress. Check your connection.';
+      'Không lưu được tiến độ. Hãy kiểm tra kết nối mạng.';
 
   @override
   String get gameAllSolved =>
-      'You solved every number at this level! Try another level.';
+      'Bạn đã giải hết các số ở cấp độ này! Hãy thử cấp độ khác.';
 
   @override
-  String get progressSolved => 'Solved';
+  String get progressSolved => 'Đã giải';
 
   @override
-  String get progressCompletion => 'Completion';
+  String get progressCompletion => 'Hoàn thành';
 
   @override
-  String get progressByLevel => 'By level';
+  String get progressByLevel => 'Theo cấp độ';
 
   @override
-  String get progressGardenTitle => 'Your garden';
+  String get progressGardenTitle => 'Khu vườn của bạn';
 
   @override
   String progressGardenLabel(int count) {
-    return 'Garden with $count plants';
+    return 'Khu vườn có $count cây';
   }
 
   @override
-  String get progressRecent => 'Recent solutions';
+  String get progressRecent => 'Các bài giải gần đây';
 
   @override
   String get progressNoSolutions =>
-      'Solve your first number to plant your first seed!';
+      'Giải số đầu tiên để trồng hạt giống đầu tiên nhé!';
 
   @override
   String progressLevelCount(int solved, int total) {
-    return '$solved of $total';
+    return '$solved trên $total';
   }
 
   @override
-  String get musicTurnOn => 'Turn music on';
+  String get musicTurnOn => 'Bật nhạc';
 
   @override
-  String get musicTurnOff => 'Turn music off';
+  String get musicTurnOff => 'Tắt nhạc';
 
   @override
-  String get settingsMusic => 'Music';
+  String get settingsMusic => 'Nhạc';
 
   @override
-  String get settingsMusicSubtitle =>
-      'Gentle background music. Off by default.';
+  String get settingsMusicSubtitle => 'Nhạc nền nhẹ nhàng. Mặc định là tắt.';
 
   @override
-  String get settingsEffects => 'Sound effects';
+  String get settingsEffects => 'Hiệu ứng âm thanh';
 
   @override
   String get settingsEffectsSubtitle =>
-      'Clicks and answer sounds. Off by default.';
+      'Tiếng bấm và tiếng báo đáp án. Mặc định là tắt.';
 
   @override
   String get helpGoalBody =>
-      'You get a four-digit number. Place operators between its digits, in order, so that both sides of the equals sign give the same result.';
+      'Bạn nhận được một số có bốn chữ số. Hãy đặt các phép toán vào giữa các chữ số, theo đúng thứ tự, sao cho hai vế của dấu bằng cho cùng một kết quả.';
 
   @override
-  String get helpExample => 'Example';
+  String get helpExample => 'Ví dụ';
 
   @override
-  String get helpExampleCaption =>
-      'The number 8131 becomes √(8+1) = 3**1, because 3 = 3.';
+  String get helpExampleCaption => 'Số 8131 trở thành √(8+1) = 3**1, vì 3 = 3.';
 
   @override
   String get helpStep1 =>
-      'Pick a level. Harder levels have fewer operators and give more points.';
+      'Chọn một cấp độ. Cấp độ càng khó thì càng ít phép toán và càng nhiều điểm.';
 
   @override
   String get helpStep2 =>
-      'Tap an operator, then tap a gap in the number. You can also hold and drag it there.';
+      'Chạm vào một phép toán, rồi chạm vào một chỗ trống trong số. Bạn cũng có thể giữ và kéo nó tới đó.';
 
   @override
   String get helpStep3 =>
-      'Tap a placed piece to remove it. “Remove last” and “Clear” help too.';
+      'Chạm vào mảnh đã đặt để gỡ nó ra. Nút “Xóa cuối” và “Xóa hết” cũng giúp được bạn.';
 
   @override
   String get helpStep4 =>
-      'Press Check. The pieces fly back to their buttons and your answer is tested.';
+      'Bấm Kiểm tra. Các mảnh sẽ bay về nút của mình và đáp án của bạn được kiểm tra.';
 
   @override
   String get helpStep5 =>
-      'Correct answers earn points and make your garden grow. Stuck? Press Skip.';
+      'Đáp án đúng được cộng điểm và làm khu vườn lớn lên. Bí rồi à? Bấm Bỏ qua.';
 
   @override
   String get helpRule1 =>
-      'Digits side by side form one number: 1 and 4 become 14.';
+      'Các chữ số đứng cạnh nhau tạo thành một số: 1 và 4 thành 14.';
 
   @override
   String get helpRule2 =>
-      'Use exactly one equals sign. It starts between the 2nd and 3rd digits and can be moved.';
+      'Dùng đúng một dấu bằng. Nó bắt đầu ở giữa chữ số thứ 2 và thứ 3 và có thể di chuyển được.';
 
   @override
   String get helpRule3 =>
-      'Only Easy accepts non-integer results, like 5/2. In other levels every division and root must be exact.';
+      'Chỉ cấp Dễ chấp nhận kết quả không nguyên, như 5/2. Ở các cấp khác, mọi phép chia và phép căn phải chính xác.';
 
   @override
   String get helpRule4 =>
-      'Factorial (!) needs a whole number that is zero or more.';
+      'Giai thừa (!) cần một số nguyên lớn hơn hoặc bằng không.';
 
   @override
   String helpLevelPoints(int points) {
-    return '$points points per number';
+    return '$points điểm mỗi số';
   }
 
   @override
   String get authEmail => 'Email';
 
   @override
-  String get authPassword => 'Password';
+  String get authPassword => 'Mật khẩu';
 
   @override
-  String get authConfirmPassword => 'Confirm password';
+  String get authConfirmPassword => 'Xác nhận mật khẩu';
 
   @override
-  String get authForgotPassword => 'Forgot password?';
+  String get authForgotPassword => 'Quên mật khẩu?';
 
   @override
-  String get authGoogleButton => 'Sign in with Google';
+  String get authGoogleButton => 'Đăng nhập bằng Google';
 
   @override
-  String get authResetTitle => 'Reset password';
+  String get authResetTitle => 'Đặt lại mật khẩu';
 
   @override
-  String get authResetSend => 'Send reset link';
+  String get authResetSend => 'Gửi liên kết đặt lại';
 
   @override
-  String get opTipAdd => 'Addition: 2 + 3 = 5';
+  String get opTipAdd => 'Phép cộng: 2 + 3 = 5';
 
   @override
-  String get opTipSubtract => 'Subtraction: 5 − 2 = 3';
+  String get opTipSubtract => 'Phép trừ: 5 − 2 = 3';
 
   @override
-  String get opTipMultiply => 'Multiplication: 2 × 3 = 6';
+  String get opTipMultiply => 'Phép nhân: 2 × 3 = 6';
 
   @override
-  String get opTipDivide => 'Division: 6 ÷ 3 = 2';
+  String get opTipDivide => 'Phép chia: 6 ÷ 3 = 2';
 
   @override
-  String get opTipParenOpen => 'Open parenthesis: groups what comes next';
+  String get opTipParenOpen => 'Mở ngoặc: gom phần đứng sau thành một nhóm';
 
   @override
-  String get opTipParenClose => 'Close parenthesis: ends the group';
+  String get opTipParenClose => 'Đóng ngoặc: kết thúc nhóm';
 
   @override
-  String get opTipSqrt => 'Square root: √9 = 3';
+  String get opTipSqrt => 'Căn bậc hai: √9 = 3';
 
   @override
-  String get opTipCbrt => 'Cube root: ∛8 = 2';
+  String get opTipCbrt => 'Căn bậc ba: ∛8 = 2';
 
   @override
-  String get opTipFactorial => 'Factorial: 4! = 4 × 3 × 2 × 1 = 24';
+  String get opTipFactorial => 'Giai thừa: 4! = 4 × 3 × 2 × 1 = 24';
 
   @override
-  String get opTipPower => 'Power (exponent): 2 ** 3 = 8';
+  String get opTipPower => 'Lũy thừa: 2 ** 3 = 8';
 
   @override
   String get opTipAbs =>
-      'Absolute value (modulus): |−5| = 5. One bar opens, the next closes';
+      'Giá trị tuyệt đối: |−5| = 5. Một gạch để mở, gạch tiếp theo để đóng';
 
   @override
   String get opTipFloorOpen =>
-      'Floor, opening: ⌊x⌋ is the largest integer not above x';
+      'Phần nguyên (làm tròn xuống), mở: ⌊x⌋ là số nguyên lớn nhất không vượt quá x';
 
   @override
-  String get opTipFloorClose => 'Floor, closing';
+  String get opTipFloorClose => 'Phần nguyên (làm tròn xuống), đóng';
 
   @override
   String get opTipCeilOpen =>
-      'Ceiling, opening: ⌈x⌉ is the smallest integer not below x';
+      'Làm tròn lên, mở: ⌈x⌉ là số nguyên nhỏ nhất không nhỏ hơn x';
 
   @override
-  String get opTipCeilClose => 'Ceiling, closing';
+  String get opTipCeilClose => 'Làm tròn lên, đóng';
 
   @override
-  String get opTipEquals => 'Equals sign: both sides must give the same result';
+  String get opTipEquals => 'Dấu bằng: hai vế phải cho cùng một kết quả';
 
   @override
-  String get gameTileHint => 'Drag to move · tap to remove';
+  String get gameTileHint => 'Kéo để di chuyển · chạm để gỡ';
 
   @override
   String get firebaseInitError =>
-      'Could not connect to Firebase. Check the project configuration (flutterfire configure) and your internet connection.';
+      'Không kết nối được với Firebase. Hãy kiểm tra cấu hình dự án (flutterfire configure) và kết nối Internet.';
 
   @override
   String get gameStartHint =>
-      'Tap an operator below, then tap a gap between the digits (or drag the piece there).';
+      'Chạm vào một phép toán bên dưới, rồi chạm vào một chỗ trống giữa các chữ số (hoặc kéo mảnh ghép tới đó).';
 
   @override
   String get gameWrongKeep =>
-      'Your pieces are still there. Adjust them and check again.';
+      'Các mảnh của bạn vẫn còn đó. Hãy chỉnh lại rồi kiểm tra lần nữa.';
 
   @override
-  String get gameSeeGarden => 'See my garden';
+  String get gameSeeGarden => 'Xem khu vườn của tôi';
 
   @override
-  String get gameCorrectTitle => 'Well done!';
+  String get gameCorrectTitle => 'Giỏi lắm!';
 
   @override
   String get helpRule5 =>
-      '× and ÷ come before + and −. √, ∛ and ! apply only to the number next to them, and a minus sign only to what follows it, unless there are parentheses.';
+      '× và ÷ được tính trước + và −. √, ∛ và ! chỉ áp dụng cho số đứng cạnh nó, còn dấu trừ chỉ áp dụng cho phần đứng sau nó, trừ khi có dấu ngoặc.';
 
   @override
   String get errMisplacedFactorial =>
-      'The factorial (!) goes right after a number or a closing parenthesis, like 3!.';
+      'Dấu giai thừa (!) phải đứng ngay sau một số hoặc dấu ngoặc đóng, như 3!.';
 
   @override
   String errMissingOperand(String symbol) {
-    return 'A number is missing before $symbol.';
+    return 'Thiếu một số trước $symbol.';
   }
 
   @override
-  String get titleGuest => 'Play without an account';
+  String get titleGuest => 'Chơi không cần tài khoản';
 
   @override
   String get guestError =>
-      'Could not start a guest session. Check your connection and try again.';
+      'Không bắt đầu được phiên khách. Hãy kiểm tra kết nối mạng và thử lại.';
 
   @override
-  String get settingsGuestLabel => 'Guest account';
+  String get settingsGuestLabel => 'Tài khoản khách';
 
   @override
   String get settingsGuestNotice =>
-      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+      'Bạn đang chơi với tư cách khách. Tiến độ của bạn gắn với phiên trên thiết bị này: nếu đăng xuất hoặc xóa dữ liệu ứng dụng, tiến độ sẽ mất vĩnh viễn. Hãy tạo tài khoản để giữ lại và chơi ở bất cứ đâu.';
 
   @override
-  String get settingsLinkEmail => 'Save with email';
+  String get settingsLinkEmail => 'Lưu bằng email';
 
   @override
-  String get settingsLinkGoogle => 'Save with Google';
+  String get settingsLinkGoogle => 'Lưu bằng Google';
 
   @override
-  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+  String get settingsGuestSignOutTitle => 'Đăng xuất khỏi tài khoản khách?';
 
   @override
   String get settingsGuestSignOutBody =>
-      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+      'Tiến độ của tài khoản khách sẽ bị mất và không thể khôi phục. Hãy lưu vào một tài khoản trước nếu bạn muốn giữ lại.';
 
   @override
-  String get settingsSignOutAnyway => 'Sign out anyway';
+  String get settingsSignOutAnyway => 'Vẫn đăng xuất';
 
   @override
-  String get linkEmailTitle => 'Save your progress';
+  String get linkEmailTitle => 'Lưu tiến độ của bạn';
 
   @override
   String get linkEmailIntro =>
-      'Create an account with your email to keep everything you have done so far.';
+      'Tạo tài khoản bằng email để giữ lại mọi thứ bạn đã làm cho đến giờ.';
 
   @override
   String get authEmailLabel => 'Email';
 
   @override
-  String get authPasswordLabel => 'Password';
+  String get authPasswordLabel => 'Mật khẩu';
 
   @override
-  String get authConfirmPasswordLabel => 'Confirm password';
+  String get authConfirmPasswordLabel => 'Xác nhận mật khẩu';
 
   @override
-  String get linkEmailSubmit => 'Save account';
+  String get linkEmailSubmit => 'Lưu tài khoản';
 
   @override
-  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+  String get linkSuccess =>
+      'Xong rồi! Tiến độ của bạn đã được lưu vào tài khoản.';
 
   @override
   String get linkErrorWeakPassword =>
-      'The password is too weak. Use at least 6 characters.';
+      'Mật khẩu quá yếu. Hãy dùng ít nhất 6 ký tự.';
 
   @override
   String get linkErrorEmailInUse =>
-      'That email already has an account. Sign out and sign in with it, or use another email.';
+      'Email này đã có tài khoản. Hãy đăng xuất rồi đăng nhập bằng email đó, hoặc dùng email khác.';
 
   @override
-  String get linkErrorInvalidEmail => 'That email address is not valid.';
+  String get linkErrorInvalidEmail => 'Địa chỉ email này không hợp lệ.';
 
   @override
-  String get linkErrorMismatch => 'The passwords do not match.';
+  String get linkErrorMismatch => 'Hai mật khẩu không khớp nhau.';
 
   @override
   String get linkErrorGeneric =>
-      'Could not save your account. Check your connection and try again.';
+      'Không lưu được tài khoản. Hãy kiểm tra kết nối mạng và thử lại.';
 
   @override
   String get linkGoogleInUse =>
-      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+      'Tài khoản Google này đã có tiến độ riêng. Hãy đăng xuất rồi đăng nhập bằng tài khoản đó, hoặc dùng tài khoản khác.';
 
   @override
   String propertyGardenName(int number) {
-    return 'Garden $number';
+    return 'Khu vườn $number';
   }
 
   @override
   String propertyFarmName(int number) {
-    return 'Farm $number';
+    return 'Trang trại $number';
   }
 
   @override
-  String get propertyStatusInProgress => 'In progress';
+  String get propertyStatusInProgress => 'Đang thực hiện';
 
   @override
-  String get propertyStatusCompleted => 'Complete';
+  String get propertyStatusCompleted => 'Đã hoàn thành';
 
   @override
-  String get propertyMenuTitle => 'My properties';
+  String get propertyMenuTitle => 'Khu của tôi';
 
   @override
   String propertySpotsFilled(int filled, int capacity) {
-    return '$filled of $capacity spots filled';
+    return 'Đã có $filled trên $capacity chỗ';
   }
 
   @override
   String propertyVisitingNote(String visited, String current) {
-    return 'You are visiting $visited. Your rewards keep going to $current.';
+    return 'Bạn đang ghé thăm $visited. Phần thưởng của bạn vẫn được thêm vào $current.';
   }
 
   @override
   String propertyBackTo(String name) {
-    return 'Back to $name';
+    return 'Quay lại $name';
   }
 
   @override
-  String get propertyAllDoneTitle => 'All your spaces are complete!';
+  String get propertyAllDoneTitle => 'Tất cả khu của bạn đã hoàn thành!';
 
   @override
   String get propertyAllDoneBody =>
-      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+      'Hãy mở rộng thế giới của bạn để tiếp tục nhận phần thưởng. Các khu đã hoàn thành vẫn ở đây để bạn ghé thăm.';
 
   @override
-  String get propertyExpandButton => 'Expand my world';
+  String get propertyExpandButton => 'Mở rộng thế giới';
 
   @override
-  String get expansionTitle => 'A new space!';
+  String get expansionTitle => 'Một khu mới!';
 
   @override
   String get expansionBody =>
-      'Your space is complete! Choose what to create next.';
+      'Khu của bạn đã hoàn thành! Hãy chọn thứ tiếp theo để tạo.';
 
   @override
   String expansionCreateGarden(int number) {
-    return 'Create Garden $number';
+    return 'Tạo Khu vườn $number';
   }
 
   @override
   String expansionCreateFarm(int number) {
-    return 'Create Farm $number';
+    return 'Tạo Trang trại $number';
   }
 
   @override
   String get expansionError =>
-      'Could not create the new space. Check your connection and try again.';
+      'Không tạo được khu mới. Hãy kiểm tra kết nối mạng và thử lại.';
 
   @override
-  String get animalChicken => 'Chicken';
+  String get animalChicken => 'Gà';
 
   @override
-  String get animalDuck => 'Duck';
+  String get animalDuck => 'Vịt';
 
   @override
-  String get animalRabbit => 'Rabbit';
+  String get animalRabbit => 'Thỏ';
 
   @override
-  String get animalCat => 'Cat';
+  String get animalCat => 'Mèo';
 
   @override
-  String get animalSheep => 'Sheep';
+  String get animalSheep => 'Cừu';
 
   @override
-  String get animalPig => 'Pig';
+  String get animalPig => 'Heo';
 
   @override
-  String get animalCow => 'Cow';
+  String get animalCow => 'Bò';
 
   @override
-  String get animalPickerTitle => 'Choose your new animal!';
+  String get animalPickerTitle => 'Chọn bạn động vật mới!';
 
   @override
-  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+  String get animalPickerBody =>
+      'Bạn giải đúng rồi! Hãy chọn bạn sẽ vào trang trại.';
 
   @override
-  String get animalSurprise => 'Surprise!';
+  String get animalSurprise => 'Bất ngờ!';
 
   @override
   String animalLocked(int count) {
-    return 'Unlocks with $count animals';
+    return 'Mở khóa khi có $count con vật';
   }
 
   @override
   String animalNameTitle(String species) {
-    return 'New friend: $species';
+    return 'Bạn mới: $species';
   }
 
   @override
-  String get animalNameLabel => 'Name';
+  String get animalNameLabel => 'Tên';
 
   @override
-  String get animalNewName => 'Another name';
+  String get animalNewName => 'Tên khác';
 
   @override
-  String get animalBack => 'Back';
+  String get animalBack => 'Quay lại';
 
   @override
-  String get animalConfirm => 'Add to my farm';
+  String get animalConfirm => 'Thêm vào trang trại';
 
   @override
   String farmViewLabel(int count) {
-    return 'Farm with $count animals';
+    return 'Trang trại có $count con vật';
   }
 
   @override
-  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+  String get farmEmptyHint => 'Trang trại của bạn đang chờ con vật đầu tiên!';
 
   @override
   String rewardAnimalJoined(String name) {
-    return 'Correct! $name joined your farm.';
+    return 'Chính xác! $name đã vào trang trại của bạn.';
   }
 
   @override
-  String get gameSeeFarm => 'See my farm';
+  String get gameSeeFarm => 'Xem trang trại của tôi';
 
   @override
-  String get profileTitle => 'My profile';
+  String get profileTitle => 'Hồ sơ của tôi';
 
   @override
-  String get profileNameLabel => 'Player name';
+  String get profileNameLabel => 'Tên người chơi';
 
   @override
-  String get profileNameEmpty => 'Choose a name.';
+  String get profileNameEmpty => 'Hãy chọn một cái tên.';
 
   @override
-  String get profileSave => 'Save';
+  String get profileSave => 'Lưu';
 
   @override
-  String get profileSaved => 'Profile saved!';
+  String get profileSaved => 'Đã lưu hồ sơ!';
 
   @override
   String get profileSaveError =>
-      'Could not save your profile. Check your connection and try again.';
+      'Không lưu được hồ sơ. Hãy kiểm tra kết nối mạng và thử lại.';
 
   @override
-  String get profileRandom => 'Surprise me';
+  String get profileRandom => 'Ngẫu nhiên';
 
   @override
-  String get profileTabSkin => 'Skin';
+  String get profileTabSkin => 'Da';
 
   @override
-  String get profileTabHair => 'Hair';
+  String get profileTabHair => 'Tóc';
 
   @override
-  String get profileTabEyes => 'Eyes';
+  String get profileTabEyes => 'Mắt';
 
   @override
-  String get profileTabMouth => 'Mouth';
+  String get profileTabMouth => 'Miệng';
 
   @override
-  String get profileTabClothes => 'Clothes';
+  String get profileTabClothes => 'Quần áo';
 
   @override
-  String get profileTabExtras => 'Extras';
+  String get profileTabExtras => 'Phụ kiện';
 
   @override
-  String get profileStyle => 'Style';
+  String get profileStyle => 'Kiểu';
 
   @override
-  String get profileColor => 'Color';
+  String get profileColor => 'Màu';
 
   @override
-  String get profileFace => 'Face shape';
+  String get profileFace => 'Khuôn mặt';
 
   @override
-  String get profileGlasses => 'Glasses';
+  String get profileGlasses => 'Kính';
 
   @override
-  String get profileHat => 'Head accessory';
+  String get profileHat => 'Phụ kiện đầu';
 
   @override
-  String get profileEarrings => 'Gold earrings';
+  String get profileEarrings => 'Khuyên tai vàng';
 
   @override
-  String get profileNecklace => 'Gold necklace';
+  String get profileNecklace => 'Dây chuyền vàng';
 
   @override
-  String get profilePromptTitle => 'Create your character!';
+  String get profilePromptTitle => 'Tạo nhân vật của bạn!';
 
   @override
   String get profilePromptBody =>
-      'Choose how your player looks. It will appear in the ranking and on your profile.';
+      'Hãy chọn diện mạo cho người chơi của bạn. Nhân vật sẽ xuất hiện trong bảng xếp hạng và trên hồ sơ của bạn.';
 
   @override
-  String get profilePromptCreate => 'Create now';
+  String get profilePromptCreate => 'Tạo ngay';
 
   @override
-  String get profilePromptLater => 'Later';
+  String get profilePromptLater => 'Để sau';
 
   @override
-  String get profileBeard => 'Facial hair';
+  String get profileBeard => 'Râu';
 
   @override
-  String get profileBlush => 'Rosy cheeks';
+  String get profileBlush => 'Má hồng';
+
+  @override
+  String get navRanking => 'Xếp hạng';
+
+  @override
+  String get rankingTitle => 'Người chơi hàng đầu';
+
+  @override
+  String get rankingRefresh => 'Làm mới';
+
+  @override
+  String get rankingEmpty => 'Chưa ai có điểm. Hãy là người đầu tiên!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points điểm';
+  }
+
+  @override
+  String get rankingYou => 'bạn';
+
+  @override
+  String get rankingGuest => 'Khách';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Thứ hạng của bạn: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Giải một số để vào bảng xếp hạng nhé!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, $points điểm';
+  }
+
+  @override
+  String get aboutTitle => 'Về nhà phát triển';
+
+  @override
+  String get aboutIntro =>
+      'Xin chào! Mình là Gabriela Aya Tiba, sinh viên ngành Khoa học Máy tính tại Universidade Federal de São Carlos (UFSCar), cơ sở Sorocaba.';
+
+  @override
+  String get aboutProject =>
+      'Dự án này được thực hiện cho môn Phát triển Thiết bị Di động, do Giáo sư José de Oliveira Guimarães giảng dạy.';
+
+  @override
+  String get aboutEmplake =>
+      'Ứng dụng Emplake ban đầu do Giáo sư Walter Alexandre Carnielli tạo ra, và công trình của ông là nền tảng cho dự án này.';
+
+  @override
+  String get aboutHope => 'Mình hy vọng bạn thích nó! 💜';
+
+  @override
+  String get aboutFindMe => 'Tìm mình ở đây:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'Email';
+
+  @override
+  String get helpFarmTitle => 'Trang trại của bạn';
+
+  @override
+  String get helpFarmBody =>
+      'Khi khu vườn đầy, bạn có thể tạo một khu vườn mới hoặc một trang trại. Ở trang trại, mỗi số giải đúng cho phép bạn chọn một con vật vào trang trại.';
+
+  @override
+  String get helpProfileTitle => 'Hồ sơ của bạn';
+
+  @override
+  String get helpProfileBody =>
+      'Chạm vào nhân vật ở đầu màn hình để chọn tên và thiết kế diện mạo cho người chơi của bạn.';
+
+  @override
+  String get helpRankingTitle => 'Xếp hạng';
+
+  @override
+  String get helpRankingBody =>
+      'Thẻ Xếp hạng hiển thị những người chơi có nhiều điểm nhất. Mỗi đáp án đúng đều được cộng điểm, và những người có điểm bằng nhau cùng một thứ hạng. Người khác chỉ thấy tên, nhân vật và điểm của bạn.';
+
+  @override
+  String get whatsNewTitle => 'Có gì mới nè!';
+
+  @override
+  String get whatsNewIntro =>
+      'NumBloom vừa lớn thêm rồi. Đây là những điều đã thay đổi:';
+
+  @override
+  String get whatsNewFarm =>
+      'Trang trại: khi một khu vườn đầy, hãy tạo khu vườn mới hoặc một trang trại và sưu tầm các con vật.';
+
+  @override
+  String get whatsNewRanking =>
+      'Xếp hạng: xem những người chơi giỏi nhất trong tab Xếp hạng mới.';
+
+  @override
+  String get whatsNewProfile =>
+      'Hồ sơ: chọn một cái tên và tạo nhân vật của bạn. Chạm vào nhân vật ở đầu màn hình nhé.';
+
+  @override
+  String get whatsNewLanguages => 'Có 23 ngôn ngữ để bạn chọn trong Cài đặt.';
+
+  @override
+  String get whatsNewAbout =>
+      'Về nhà phát triển: làm quen với người đứng sau trò chơi trong phần Trợ giúp.';
+
+  @override
+  String get whatsNewButton => 'Chơi thôi!';
 }

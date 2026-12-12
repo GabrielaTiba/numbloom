@@ -12,758 +12,866 @@ class AppLocalizationsTr extends AppLocalizations {
   String get appName => 'NumBloom';
 
   @override
-  String get slogan => 'Let Numbers Bloom.';
+  String get slogan => 'Sayılar çiçek açsın.';
 
   @override
-  String get levelEasy => 'Easy';
+  String get levelEasy => 'Kolay';
 
   @override
-  String get levelIntermediate => 'Intermediate';
+  String get levelIntermediate => 'Orta';
 
   @override
-  String get levelAdvanced => 'Advanced';
+  String get levelAdvanced => 'İleri';
 
   @override
-  String get levelHard => 'Hard';
+  String get levelHard => 'Zor';
 
   @override
-  String get resultCorrect => 'Correct! Your garden grows.';
+  String get resultCorrect => 'Doğru! Bahçen büyüyor.';
 
   @override
   String resultWrong(String left, String right) {
-    return 'Not quite: $left ≠ $right';
+    return 'Neredeyse: $left ≠ $right';
   }
 
   @override
-  String get errEmpty => 'Build an expression first.';
+  String get errEmpty => 'Önce bir ifade oluştur.';
 
   @override
-  String get errMissingEquals => 'The expression needs an equals sign (=).';
+  String get errMissingEquals => 'İfadede eşittir işareti (=) olmalı.';
 
   @override
-  String get errMultipleEquals => 'Use only one equals sign (=).';
+  String get errMultipleEquals => 'Yalnızca bir eşittir işareti (=) kullan.';
 
   @override
-  String get errUnexpectedToken =>
-      'Something is out of place in the expression.';
+  String get errUnexpectedToken => 'İfadede yanlış yerde duran bir şey var.';
 
   @override
-  String get errUnexpectedEnd => 'The expression is incomplete.';
+  String get errUnexpectedEnd => 'İfade eksik.';
 
   @override
-  String get errUnbalanced => 'Parentheses or brackets are not balanced.';
+  String get errUnbalanced => 'Parantezler dengeli değil.';
 
   @override
-  String get errOperatorNotAllowed =>
-      'That operator is not available at this level.';
+  String get errOperatorNotAllowed => 'Bu işlem bu seviyede kullanılamaz.';
 
   @override
-  String get errDivisionByZero => 'Division by zero is not allowed.';
+  String get errDivisionByZero => 'Sıfıra bölme yapılamaz.';
 
   @override
   String get errNonIntegerDivision =>
-      'Only exact (integer) divisions are allowed at this level.';
+      'Bu seviyede yalnızca tam bölmeye izin var.';
 
   @override
-  String get errNegativeSqrt => 'Square root of a negative number.';
+  String get errNegativeSqrt => 'Negatif bir sayının karekökü.';
 
   @override
-  String get errNonIntegerRoot => 'Roots must be exact at this level.';
+  String get errNonIntegerRoot => 'Bu seviyede kökler tam olmalı.';
 
   @override
-  String get errInvalidFactorial => 'Factorial needs a non-negative integer.';
+  String get errInvalidFactorial =>
+      'Faktöriyel için negatif olmayan bir tam sayı gerekir.';
 
   @override
-  String get errNonIntegerResult =>
-      'Intermediate results must be integers at this level.';
+  String get errNonIntegerResult => 'Bu seviyede ara sonuçlar tam sayı olmalı.';
 
   @override
-  String get errOverflow => 'That number got too big.';
+  String get errOverflow => 'Bu sayı çok büyüdü.';
 
   @override
-  String get errInvalidPower => 'Invalid power.';
+  String get errInvalidPower => 'Geçersiz üs.';
 
   @override
-  String get titleSignIn => 'Sign in';
+  String get titleSignIn => 'Giriş yap';
 
   @override
-  String get titleSignUp => 'Sign up';
+  String get titleSignUp => 'Kayıt ol';
 
   @override
   String get titleGoogle => 'Google';
 
   @override
   String groupCredits(String members) {
-    return 'Made by $members';
+    return 'Yapanlar: $members';
   }
 
   @override
-  String get languagePortuguese => 'Portuguese';
+  String get languagePortuguese => 'Portekizce';
 
   @override
-  String get languageEnglish => 'English';
+  String get languageEnglish => 'İngilizce';
 
   @override
-  String get chooseLanguage => 'Choose language';
+  String get chooseLanguage => 'Dil seç';
 
   @override
-  String get navGame => 'Play';
+  String get navGame => 'Oyna';
 
   @override
-  String get navProgress => 'Progress';
+  String get navProgress => 'İlerleme';
 
   @override
-  String get navSettings => 'Settings';
+  String get navSettings => 'Ayarlar';
 
   @override
-  String get navHelp => 'Help';
+  String get navHelp => 'Yardım';
 
   @override
-  String get comingSoon => 'Coming in the next step.';
+  String get comingSoon => 'Bir sonraki adımda gelecek.';
 
   @override
-  String get back => 'Back';
+  String get back => 'Geri';
 
   @override
-  String get close => 'Close';
+  String get close => 'Kapat';
 
   @override
-  String get settingsTheme => 'Theme';
+  String get settingsTheme => 'Tema';
 
   @override
-  String get themeSystem => 'Device';
+  String get themeSystem => 'Cihaz';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Açık';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Koyu';
 
   @override
-  String get settingsFontSize => 'Font size';
+  String get settingsFontSize => 'Yazı boyutu';
 
   @override
-  String get settingsFontPreview => 'A garden grows with every sum: 2 + 3 = 5.';
+  String get settingsFontPreview => 'Her toplamayla bahçe büyür: 2 + 3 = 5.';
 
   @override
-  String get settingsFontFamily => 'Font';
+  String get settingsFontFamily => 'Yazı tipi';
 
   @override
-  String get settingsSeedColor => 'Theme color';
+  String get settingsSeedColor => 'Tema rengi';
 
   @override
-  String get settingsCustomColor => 'Custom color';
+  String get settingsCustomColor => 'Özel renk';
 
   @override
-  String get settingsLanguage => 'Language';
+  String get settingsLanguage => 'Dil';
 
   @override
-  String get settingsSound => 'Sound';
+  String get settingsSound => 'Ses';
 
   @override
-  String get settingsAccount => 'Account';
+  String get settingsAccount => 'Hesap';
 
   @override
   String settingsSignedInAs(String email) {
-    return 'Signed in as $email';
+    return '$email olarak giriş yapıldı';
   }
 
   @override
-  String get settingsSignOut => 'Sign out';
+  String get settingsSignOut => 'Çıkış yap';
 
   @override
-  String get helpTitle => 'How to play';
+  String get helpTitle => 'Nasıl oynanır';
 
   @override
-  String get helpGoalTitle => 'Goal';
+  String get helpGoalTitle => 'Amaç';
 
   @override
-  String get helpHowTitle => 'Playing';
+  String get helpHowTitle => 'Oynanış';
 
   @override
-  String get helpLevelsTitle => 'Levels and operators';
+  String get helpLevelsTitle => 'Seviyeler ve işlemler';
 
   @override
-  String get helpRulesTitle => 'Rules';
+  String get helpRulesTitle => 'Kurallar';
 
   @override
-  String get helpGardenTitle => 'Your garden';
+  String get helpGardenTitle => 'Bahçen';
 
   @override
   String get helpGardenBody =>
-      'Every solved number plants something new in your garden, and plants grow as you keep solving. Skipped numbers do not count.';
+      'Çözdüğün her sayı bahçene yeni bir şey diker, çözmeye devam ettikçe bitkiler büyür. Atlanan sayılar sayılmaz.';
 
   @override
-  String get themeSwitchToDark => 'Switch to dark mode';
+  String get themeSwitchToDark => 'Koyu moda geç';
 
   @override
-  String get themeSwitchToLight => 'Switch to light mode';
+  String get themeSwitchToLight => 'Açık moda geç';
 
   @override
-  String get soundTurnOn => 'Turn sound effects on';
+  String get soundTurnOn => 'Ses efektlerini aç';
 
   @override
-  String get soundTurnOff => 'Turn sound effects off';
+  String get soundTurnOff => 'Ses efektlerini kapat';
 
   @override
-  String get loading => 'Loading…';
+  String get loading => 'Yükleniyor…';
 
   @override
-  String get loadError => 'Could not load your data.';
+  String get loadError => 'Verilerin yüklenemedi.';
 
   @override
-  String get retry => 'Try again';
+  String get retry => 'Tekrar dene';
 
   @override
-  String get gameNumberLabel => 'Number';
+  String get gameNumberLabel => 'Sayı';
 
   @override
-  String get gameLevelLabel => 'Level';
+  String get gameLevelLabel => 'Seviye';
 
   @override
-  String get gameScore => 'Score';
+  String get gameScore => 'Puan';
 
   @override
-  String get gameFormulaTitle => 'Your formula';
+  String get gameFormulaTitle => 'Formülün';
 
   @override
   String get gameFormulaEmpty =>
-      'Place operators between the digits to build your formula.';
+      'Formülünü kurmak için rakamların arasına işlemler koy.';
 
   @override
-  String get gameOperators => 'Operators';
+  String get gameOperators => 'İşlemler';
 
   @override
-  String get gameCheck => 'Check';
+  String get gameCheck => 'Kontrol et';
 
   @override
-  String get gameClear => 'Clear';
+  String get gameClear => 'Temizle';
 
   @override
-  String get gameUndo => 'Remove last';
+  String get gameUndo => 'Sonuncuyu kaldır';
 
   @override
-  String get gameSkip => 'Skip';
+  String get gameSkip => 'Atla';
 
   @override
-  String get gameNext => 'Next number';
+  String get gameNext => 'Sonraki sayı';
 
   @override
   String gameSlotLabel(int index) {
-    return 'Gap $index';
+    return 'Boşluk $index';
   }
 
   @override
   String get gameTapGapHint =>
-      'Now tap a gap in the number, or drag the piece there.';
+      'Şimdi sayıdaki bir boşluğa dokun ya da parçayı oraya sürükle.';
 
   @override
   String gameCorrectPoints(int points) {
-    return '+$points points';
+    return '+$points puan';
   }
 
   @override
-  String get gameSaving => 'Saving your progress…';
+  String get gameSaving => 'İlerleme kaydediliyor…';
 
   @override
-  String get gameSaveError =>
-      'Could not save your progress. Check your connection.';
+  String get gameSaveError => 'İlerleme kaydedilemedi. Bağlantını kontrol et.';
 
   @override
   String get gameAllSolved =>
-      'You solved every number at this level! Try another level.';
+      'Bu seviyedeki tüm sayıları çözdün! Başka bir seviye dene.';
 
   @override
-  String get progressSolved => 'Solved';
+  String get progressSolved => 'Çözülen';
 
   @override
-  String get progressCompletion => 'Completion';
+  String get progressCompletion => 'Tamamlanma';
 
   @override
-  String get progressByLevel => 'By level';
+  String get progressByLevel => 'Seviyeye göre';
 
   @override
-  String get progressGardenTitle => 'Your garden';
+  String get progressGardenTitle => 'Bahçen';
 
   @override
   String progressGardenLabel(int count) {
-    return 'Garden with $count plants';
+    return 'Bahçe, bitki sayısı: $count';
   }
 
   @override
-  String get progressRecent => 'Recent solutions';
+  String get progressRecent => 'Son çözümler';
 
   @override
-  String get progressNoSolutions =>
-      'Solve your first number to plant your first seed!';
+  String get progressNoSolutions => 'İlk tohumunu dikmek için ilk sayını çöz!';
 
   @override
   String progressLevelCount(int solved, int total) {
-    return '$solved of $total';
+    return '$solved / $total';
   }
 
   @override
-  String get musicTurnOn => 'Turn music on';
+  String get musicTurnOn => 'Müziği aç';
 
   @override
-  String get musicTurnOff => 'Turn music off';
+  String get musicTurnOff => 'Müziği kapat';
 
   @override
-  String get settingsMusic => 'Music';
+  String get settingsMusic => 'Müzik';
 
   @override
   String get settingsMusicSubtitle =>
-      'Gentle background music. Off by default.';
+      'Sakin fon müziği. Varsayılan olarak kapalı.';
 
   @override
-  String get settingsEffects => 'Sound effects';
+  String get settingsEffects => 'Ses efektleri';
 
   @override
   String get settingsEffectsSubtitle =>
-      'Clicks and answer sounds. Off by default.';
+      'Tıklama ve cevap sesleri. Varsayılan olarak kapalı.';
 
   @override
   String get helpGoalBody =>
-      'You get a four-digit number. Place operators between its digits, in order, so that both sides of the equals sign give the same result.';
+      'Sana dört basamaklı bir sayı verilir. Rakamlarının arasına sırayla işlemler koy; eşittir işaretinin iki tarafı aynı sonucu versin.';
 
   @override
-  String get helpExample => 'Example';
+  String get helpExample => 'Örnek';
 
   @override
   String get helpExampleCaption =>
-      'The number 8131 becomes √(8+1) = 3**1, because 3 = 3.';
+      '8131 sayısı √(8+1) = 3**1 olur, çünkü 3 = 3.';
 
   @override
   String get helpStep1 =>
-      'Pick a level. Harder levels have fewer operators and give more points.';
+      'Bir seviye seç. Zor seviyelerde daha az işlem vardır ve daha çok puan kazandırır.';
 
   @override
   String get helpStep2 =>
-      'Tap an operator, then tap a gap in the number. You can also hold and drag it there.';
+      'Bir işleme, sonra sayıdaki bir boşluğa dokun. Basılı tutup oraya sürükleyebilirsin de.';
 
   @override
   String get helpStep3 =>
-      'Tap a placed piece to remove it. “Remove last” and “Clear” help too.';
+      'Yerleştirdiğin parçayı kaldırmak için ona dokun. “Sonuncuyu kaldır” ve “Temizle” de işe yarar.';
 
   @override
   String get helpStep4 =>
-      'Press Check. The pieces fly back to their buttons and your answer is tested.';
+      'Kontrol et’e bas. Parçalar düğmelerine geri uçar ve cevabın denenir.';
 
   @override
   String get helpStep5 =>
-      'Correct answers earn points and make your garden grow. Stuck? Press Skip.';
+      'Doğru cevaplar puan kazandırır ve bahçeni büyütür. Takıldın mı? Atla’ya bas.';
 
   @override
   String get helpRule1 =>
-      'Digits side by side form one number: 1 and 4 become 14.';
+      'Yan yana rakamlar tek bir sayı olur: 1 ve 4, 14 eder.';
 
   @override
   String get helpRule2 =>
-      'Use exactly one equals sign. It starts between the 2nd and 3rd digits and can be moved.';
+      'Tam olarak bir eşittir işareti kullan. İlk başta 2. ve 3. rakamların arasındadır, ama yerini değiştirebilirsin.';
 
   @override
   String get helpRule3 =>
-      'Only Easy accepts non-integer results, like 5/2. In other levels every division and root must be exact.';
+      '5/2 gibi tam olmayan sonuçları yalnızca Kolay seviye kabul eder. Diğer seviyelerde her bölme ve her kök tam olmalı.';
 
   @override
   String get helpRule4 =>
-      'Factorial (!) needs a whole number that is zero or more.';
+      'Faktöriyel (!) için sıfır ya da daha büyük bir tam sayı gerekir.';
 
   @override
   String helpLevelPoints(int points) {
-    return '$points points per number';
+    return 'Sayı başına $points puan';
   }
 
   @override
-  String get authEmail => 'Email';
+  String get authEmail => 'E-posta';
 
   @override
-  String get authPassword => 'Password';
+  String get authPassword => 'Şifre';
 
   @override
-  String get authConfirmPassword => 'Confirm password';
+  String get authConfirmPassword => 'Şifreyi doğrula';
 
   @override
-  String get authForgotPassword => 'Forgot password?';
+  String get authForgotPassword => 'Şifreni mi unuttun?';
 
   @override
-  String get authGoogleButton => 'Sign in with Google';
+  String get authGoogleButton => 'Google ile giriş yap';
 
   @override
-  String get authResetTitle => 'Reset password';
+  String get authResetTitle => 'Şifreyi sıfırla';
 
   @override
-  String get authResetSend => 'Send reset link';
+  String get authResetSend => 'Sıfırlama bağlantısı gönder';
 
   @override
-  String get opTipAdd => 'Addition: 2 + 3 = 5';
+  String get opTipAdd => 'Toplama: 2 + 3 = 5';
 
   @override
-  String get opTipSubtract => 'Subtraction: 5 − 2 = 3';
+  String get opTipSubtract => 'Çıkarma: 5 − 2 = 3';
 
   @override
-  String get opTipMultiply => 'Multiplication: 2 × 3 = 6';
+  String get opTipMultiply => 'Çarpma: 2 × 3 = 6';
 
   @override
-  String get opTipDivide => 'Division: 6 ÷ 3 = 2';
+  String get opTipDivide => 'Bölme: 6 ÷ 3 = 2';
 
   @override
-  String get opTipParenOpen => 'Open parenthesis: groups what comes next';
+  String get opTipParenOpen => 'Parantez aç: sonrasında gelenleri gruplar';
 
   @override
-  String get opTipParenClose => 'Close parenthesis: ends the group';
+  String get opTipParenClose => 'Parantez kapat: grubu bitirir';
 
   @override
-  String get opTipSqrt => 'Square root: √9 = 3';
+  String get opTipSqrt => 'Karekök: √9 = 3';
 
   @override
-  String get opTipCbrt => 'Cube root: ∛8 = 2';
+  String get opTipCbrt => 'Küpkök: ∛8 = 2';
 
   @override
-  String get opTipFactorial => 'Factorial: 4! = 4 × 3 × 2 × 1 = 24';
+  String get opTipFactorial => 'Faktöriyel: 4! = 4 × 3 × 2 × 1 = 24';
 
   @override
-  String get opTipPower => 'Power (exponent): 2 ** 3 = 8';
+  String get opTipPower => 'Üs alma: 2 ** 3 = 8';
 
   @override
   String get opTipAbs =>
-      'Absolute value (modulus): |−5| = 5. One bar opens, the next closes';
+      'Mutlak değer: |−5| = 5. Bir çubuk açar, sonraki kapatır';
 
   @override
   String get opTipFloorOpen =>
-      'Floor, opening: ⌊x⌋ is the largest integer not above x';
+      'Taban, açılış: ⌊x⌋, x’i geçmeyen en büyük tam sayıdır';
 
   @override
-  String get opTipFloorClose => 'Floor, closing';
+  String get opTipFloorClose => 'Taban, kapanış';
 
   @override
   String get opTipCeilOpen =>
-      'Ceiling, opening: ⌈x⌉ is the smallest integer not below x';
+      'Tavan, açılış: ⌈x⌉, x’ten küçük olmayan en küçük tam sayıdır';
 
   @override
-  String get opTipCeilClose => 'Ceiling, closing';
+  String get opTipCeilClose => 'Tavan, kapanış';
 
   @override
-  String get opTipEquals => 'Equals sign: both sides must give the same result';
+  String get opTipEquals => 'Eşittir işareti: iki taraf aynı sonucu vermeli';
 
   @override
-  String get gameTileHint => 'Drag to move · tap to remove';
+  String get gameTileHint => 'Taşımak için sürükle · kaldırmak için dokun';
 
   @override
   String get firebaseInitError =>
-      'Could not connect to Firebase. Check the project configuration (flutterfire configure) and your internet connection.';
+      'Firebase’e bağlanılamadı. Proje yapılandırmasını (flutterfire configure) ve internet bağlantını kontrol et.';
 
   @override
   String get gameStartHint =>
-      'Tap an operator below, then tap a gap between the digits (or drag the piece there).';
+      'Aşağıdan bir işleme dokun, sonra rakamların arasındaki bir boşluğa dokun (ya da parçayı oraya sürükle).';
 
   @override
   String get gameWrongKeep =>
-      'Your pieces are still there. Adjust them and check again.';
+      'Parçaların hâlâ yerinde. Düzelt ve tekrar kontrol et.';
 
   @override
-  String get gameSeeGarden => 'See my garden';
+  String get gameSeeGarden => 'Bahçemi gör';
 
   @override
-  String get gameCorrectTitle => 'Well done!';
+  String get gameCorrectTitle => 'Aferin!';
 
   @override
   String get helpRule5 =>
-      '× and ÷ come before + and −. √, ∛ and ! apply only to the number next to them, and a minus sign only to what follows it, unless there are parentheses.';
+      '× ve ÷ işlemleri + ve −’den önce yapılır. √, ∛ ve ! yalnızca yanlarındaki sayıya, eksi işareti de yalnızca kendinden sonrakine uygulanır; parantez varsa o değişir.';
 
   @override
   String get errMisplacedFactorial =>
-      'The factorial (!) goes right after a number or a closing parenthesis, like 3!.';
+      'Faktöriyel (!) bir sayının ya da kapanış parantezinin hemen arkasına gelir, örneğin 3!.';
 
   @override
   String errMissingOperand(String symbol) {
-    return 'A number is missing before $symbol.';
+    return '$symbol öncesinde bir sayı eksik.';
   }
 
   @override
-  String get titleGuest => 'Play without an account';
+  String get titleGuest => 'Hesapsız oyna';
 
   @override
   String get guestError =>
-      'Could not start a guest session. Check your connection and try again.';
+      'Misafir oturumu başlatılamadı. Bağlantını kontrol edip tekrar dene.';
 
   @override
-  String get settingsGuestLabel => 'Guest account';
+  String get settingsGuestLabel => 'Misafir hesabı';
 
   @override
   String get settingsGuestNotice =>
-      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+      'Misafir olarak oynuyorsun. İlerlemen bu cihazın oturumuna bağlı: çıkış yaparsan ya da uygulama verilerini silersen sonsuza kadar kaybolur. Onu saklamak ve her yerde oynamak için bir hesap oluştur.';
 
   @override
-  String get settingsLinkEmail => 'Save with email';
+  String get settingsLinkEmail => 'E-postayla kaydet';
 
   @override
-  String get settingsLinkGoogle => 'Save with Google';
+  String get settingsLinkGoogle => 'Google ile kaydet';
 
   @override
-  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+  String get settingsGuestSignOutTitle => 'Misafir oturumu kapatılsın mı?';
 
   @override
   String get settingsGuestSignOutBody =>
-      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+      'Misafir ilerlemen kaybolacak ve geri getirilemeyecek. Saklamak istiyorsan önce bir hesapla kaydet.';
 
   @override
-  String get settingsSignOutAnyway => 'Sign out anyway';
+  String get settingsSignOutAnyway => 'Yine de çıkış yap';
 
   @override
-  String get linkEmailTitle => 'Save your progress';
+  String get linkEmailTitle => 'İlerlemeni kaydet';
 
   @override
   String get linkEmailIntro =>
-      'Create an account with your email to keep everything you have done so far.';
+      'Şimdiye kadar yaptığın her şeyi saklamak için e-postanla bir hesap oluştur.';
 
   @override
-  String get authEmailLabel => 'Email';
+  String get authEmailLabel => 'E-posta';
 
   @override
-  String get authPasswordLabel => 'Password';
+  String get authPasswordLabel => 'Şifre';
 
   @override
-  String get authConfirmPasswordLabel => 'Confirm password';
+  String get authConfirmPasswordLabel => 'Şifreyi doğrula';
 
   @override
-  String get linkEmailSubmit => 'Save account';
+  String get linkEmailSubmit => 'Hesabı kaydet';
 
   @override
-  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+  String get linkSuccess => 'Tamam! İlerlemen artık hesabına kaydedildi.';
 
   @override
   String get linkErrorWeakPassword =>
-      'The password is too weak. Use at least 6 characters.';
+      'Şifre çok zayıf. En az 6 karakter kullan.';
 
   @override
   String get linkErrorEmailInUse =>
-      'That email already has an account. Sign out and sign in with it, or use another email.';
+      'Bu e-postanın zaten bir hesabı var. Çıkış yapıp o hesapla giriş yap ya da başka bir e-posta kullan.';
 
   @override
-  String get linkErrorInvalidEmail => 'That email address is not valid.';
+  String get linkErrorInvalidEmail => 'Bu e-posta adresi geçerli değil.';
 
   @override
-  String get linkErrorMismatch => 'The passwords do not match.';
+  String get linkErrorMismatch => 'Şifreler eşleşmiyor.';
 
   @override
   String get linkErrorGeneric =>
-      'Could not save your account. Check your connection and try again.';
+      'Hesap kaydedilemedi. Bağlantını kontrol edip tekrar dene.';
 
   @override
   String get linkGoogleInUse =>
-      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+      'Bu Google hesabının zaten kendi ilerlemesi var. Çıkış yapıp o hesapla giriş yap ya da başka bir hesap kullan.';
 
   @override
   String propertyGardenName(int number) {
-    return 'Garden $number';
+    return 'Bahçe $number';
   }
 
   @override
   String propertyFarmName(int number) {
-    return 'Farm $number';
+    return 'Çiftlik $number';
   }
 
   @override
-  String get propertyStatusInProgress => 'In progress';
+  String get propertyStatusInProgress => 'Devam ediyor';
 
   @override
-  String get propertyStatusCompleted => 'Complete';
+  String get propertyStatusCompleted => 'Tamamlandı';
 
   @override
-  String get propertyMenuTitle => 'My properties';
+  String get propertyMenuTitle => 'Alanlarım';
 
   @override
   String propertySpotsFilled(int filled, int capacity) {
-    return '$filled of $capacity spots filled';
+    return '$capacity yerden $filled tanesi dolu';
   }
 
   @override
   String propertyVisitingNote(String visited, String current) {
-    return 'You are visiting $visited. Your rewards keep going to $current.';
+    return '$visited alanını ziyaret ediyorsun. Ödüllerin $current alanına gitmeye devam ediyor.';
   }
 
   @override
   String propertyBackTo(String name) {
-    return 'Back to $name';
+    return '$name alanına dön';
   }
 
   @override
-  String get propertyAllDoneTitle => 'All your spaces are complete!';
+  String get propertyAllDoneTitle => 'Tüm alanların tamamlandı!';
 
   @override
   String get propertyAllDoneBody =>
-      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+      'Ödül kazanmaya devam etmek için dünyanı genişlet. Tamamlanan alanlar ziyaret etmen için burada kalır.';
 
   @override
-  String get propertyExpandButton => 'Expand my world';
+  String get propertyExpandButton => 'Dünyamı genişlet';
 
   @override
-  String get expansionTitle => 'A new space!';
+  String get expansionTitle => 'Yeni bir alan!';
 
   @override
-  String get expansionBody =>
-      'Your space is complete! Choose what to create next.';
+  String get expansionBody => 'Alanın tamamlandı! Sırada ne yaratacağını seç.';
 
   @override
   String expansionCreateGarden(int number) {
-    return 'Create Garden $number';
+    return 'Bahçe $number oluştur';
   }
 
   @override
   String expansionCreateFarm(int number) {
-    return 'Create Farm $number';
+    return 'Çiftlik $number oluştur';
   }
 
   @override
   String get expansionError =>
-      'Could not create the new space. Check your connection and try again.';
+      'Yeni alan oluşturulamadı. Bağlantını kontrol edip tekrar dene.';
 
   @override
-  String get animalChicken => 'Chicken';
+  String get animalChicken => 'Tavuk';
 
   @override
-  String get animalDuck => 'Duck';
+  String get animalDuck => 'Ördek';
 
   @override
-  String get animalRabbit => 'Rabbit';
+  String get animalRabbit => 'Tavşan';
 
   @override
-  String get animalCat => 'Cat';
+  String get animalCat => 'Kedi';
 
   @override
-  String get animalSheep => 'Sheep';
+  String get animalSheep => 'Koyun';
 
   @override
-  String get animalPig => 'Pig';
+  String get animalPig => 'Domuz';
 
   @override
-  String get animalCow => 'Cow';
+  String get animalCow => 'İnek';
 
   @override
-  String get animalPickerTitle => 'Choose your new animal!';
+  String get animalPickerTitle => 'Yeni hayvanını seç!';
 
   @override
-  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+  String get animalPickerBody => 'Çözdün! Çiftliğine kimin katılacağını seç.';
 
   @override
-  String get animalSurprise => 'Surprise!';
+  String get animalSurprise => 'Sürpriz!';
 
   @override
   String animalLocked(int count) {
-    return 'Unlocks with $count animals';
+    return '$count hayvanla açılır';
   }
 
   @override
   String animalNameTitle(String species) {
-    return 'New friend: $species';
+    return 'Yeni arkadaş: $species';
   }
 
   @override
-  String get animalNameLabel => 'Name';
+  String get animalNameLabel => 'İsim';
 
   @override
-  String get animalNewName => 'Another name';
+  String get animalNewName => 'Başka bir isim';
 
   @override
-  String get animalBack => 'Back';
+  String get animalBack => 'Geri';
 
   @override
-  String get animalConfirm => 'Add to my farm';
+  String get animalConfirm => 'Çiftliğime ekle';
 
   @override
   String farmViewLabel(int count) {
-    return 'Farm with $count animals';
+    return 'Çiftlik, hayvan sayısı: $count';
   }
 
   @override
-  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+  String get farmEmptyHint => 'Çiftliğin ilk hayvanını bekliyor!';
 
   @override
   String rewardAnimalJoined(String name) {
-    return 'Correct! $name joined your farm.';
+    return 'Doğru! $name çiftliğine katıldı.';
   }
 
   @override
-  String get gameSeeFarm => 'See my farm';
+  String get gameSeeFarm => 'Çiftliğimi gör';
 
   @override
-  String get profileTitle => 'My profile';
+  String get profileTitle => 'Profilim';
 
   @override
-  String get profileNameLabel => 'Player name';
+  String get profileNameLabel => 'Oyuncu adı';
 
   @override
-  String get profileNameEmpty => 'Choose a name.';
+  String get profileNameEmpty => 'Bir ad seç.';
 
   @override
-  String get profileSave => 'Save';
+  String get profileSave => 'Kaydet';
 
   @override
-  String get profileSaved => 'Profile saved!';
+  String get profileSaved => 'Profil kaydedildi!';
 
   @override
   String get profileSaveError =>
-      'Could not save your profile. Check your connection and try again.';
+      'Profil kaydedilemedi. Bağlantını kontrol edip tekrar dene.';
 
   @override
-  String get profileRandom => 'Surprise me';
+  String get profileRandom => 'Beni şaşırt';
 
   @override
-  String get profileTabSkin => 'Skin';
+  String get profileTabSkin => 'Ten';
 
   @override
-  String get profileTabHair => 'Hair';
+  String get profileTabHair => 'Saç';
 
   @override
-  String get profileTabEyes => 'Eyes';
+  String get profileTabEyes => 'Gözler';
 
   @override
-  String get profileTabMouth => 'Mouth';
+  String get profileTabMouth => 'Ağız';
 
   @override
-  String get profileTabClothes => 'Clothes';
+  String get profileTabClothes => 'Kıyafet';
 
   @override
-  String get profileTabExtras => 'Extras';
+  String get profileTabExtras => 'Ekstralar';
 
   @override
-  String get profileStyle => 'Style';
+  String get profileStyle => 'Stil';
 
   @override
-  String get profileColor => 'Color';
+  String get profileColor => 'Renk';
 
   @override
-  String get profileFace => 'Face shape';
+  String get profileFace => 'Yüz şekli';
 
   @override
-  String get profileGlasses => 'Glasses';
+  String get profileGlasses => 'Gözlük';
 
   @override
-  String get profileHat => 'Head accessory';
+  String get profileHat => 'Baş aksesuarı';
 
   @override
-  String get profileEarrings => 'Gold earrings';
+  String get profileEarrings => 'Altın küpe';
 
   @override
-  String get profileNecklace => 'Gold necklace';
+  String get profileNecklace => 'Altın kolye';
 
   @override
-  String get profilePromptTitle => 'Create your character!';
+  String get profilePromptTitle => 'Karakterini oluştur!';
 
   @override
   String get profilePromptBody =>
-      'Choose how your player looks. It will appear in the ranking and on your profile.';
+      'Oyuncunun nasıl görüneceğini seç. Sıralamada ve profilinde görünecek.';
 
   @override
-  String get profilePromptCreate => 'Create now';
+  String get profilePromptCreate => 'Şimdi oluştur';
 
   @override
-  String get profilePromptLater => 'Later';
+  String get profilePromptLater => 'Sonra';
 
   @override
-  String get profileBeard => 'Facial hair';
+  String get profileBeard => 'Sakal ve bıyık';
 
   @override
-  String get profileBlush => 'Rosy cheeks';
+  String get profileBlush => 'Pembe yanaklar';
+
+  @override
+  String get navRanking => 'Sıralama';
+
+  @override
+  String get rankingTitle => 'En iyi oyuncular';
+
+  @override
+  String get rankingRefresh => 'Yenile';
+
+  @override
+  String get rankingEmpty => 'Henüz kimsenin puanı yok. İlk sen ol!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points puan';
+  }
+
+  @override
+  String get rankingYou => 'sen';
+
+  @override
+  String get rankingGuest => 'Misafir';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Sıran: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Sıralamaya girmek için bir sayı çöz!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, $points puan';
+  }
+
+  @override
+  String get aboutTitle => 'Geliştirici hakkında';
+
+  @override
+  String get aboutIntro =>
+      'Merhaba! Adım Gabriela Aya Tiba, São Carlos Federal Üniversitesi (UFSCar) Sorocaba yerleşkesinde Bilgisayar Bilimleri okuyorum.';
+
+  @override
+  String get aboutProject =>
+      'Bu proje, Profesör José de Oliveira Guimarães’in verdiği Mobil Cihaz Geliştirme dersi için hazırlandı.';
+
+  @override
+  String get aboutEmplake =>
+      'Emplake uygulamasını başta Profesör Walter Alexandre Carnielli yarattı ve onun çalışması bu projenin temeli oldu.';
+
+  @override
+  String get aboutHope => 'Umarım beğenirsin! 💜';
+
+  @override
+  String get aboutFindMe => 'Beni nerede bulursun:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'E-posta';
+
+  @override
+  String get helpFarmTitle => 'Çiftliğin';
+
+  @override
+  String get helpFarmBody =>
+      'Bir bahçe dolunca yeni bir bahçe ya da çiftlik oluşturabilirsin. Çiftlikte çözdüğün her sayı için ona katılacak bir hayvan seçersin.';
+
+  @override
+  String get helpProfileTitle => 'Profilin';
+
+  @override
+  String get helpProfileBody =>
+      'Ekranın üstündeki karakterine dokunarak bir ad seç ve oyuncunun görünüşünü tasarla.';
+
+  @override
+  String get helpRankingTitle => 'Sıralama';
+
+  @override
+  String get helpRankingBody =>
+      'Sıralama sekmesi en çok puanı olan oyuncuları gösterir. Her doğru cevap puan ekler ve aynı puana sahip oyuncular aynı sırayı paylaşır. Başkalarına yalnızca ad, karakter ve puan gösterilir.';
+
+  @override
+  String get whatsNewTitle => 'Yenilikler!';
+
+  @override
+  String get whatsNewIntro => 'NumBloom büyüdü. İşte değişenler:';
+
+  @override
+  String get whatsNewFarm =>
+      'Çiftlikler: bir bahçe dolunca yeni bir bahçe ya da çiftlik oluştur ve hayvanlar topla.';
+
+  @override
+  String get whatsNewRanking =>
+      'Sıralama: en iyi oyuncuları yeni Sıralama sekmesinde gör.';
+
+  @override
+  String get whatsNewProfile =>
+      'Profil: bir ad seç ve karakterini oluştur. Ekranın üstünden ona dokun.';
+
+  @override
+  String get whatsNewLanguages =>
+      'Ayarlar\'da aralarından seçebileceğin 23 dil.';
+
+  @override
+  String get whatsNewAbout =>
+      'Geliştirici hakkında: oyunun arkasındaki kişiyle Yardım\'da tanış.';
+
+  @override
+  String get whatsNewButton => 'Haydi oynayalım!';
 }

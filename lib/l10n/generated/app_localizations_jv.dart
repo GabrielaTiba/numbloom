@@ -12,758 +12,872 @@ class AppLocalizationsJv extends AppLocalizations {
   String get appName => 'NumBloom';
 
   @override
-  String get slogan => 'Let Numbers Bloom.';
+  String get slogan => 'Ayo Ngembangke Angka.';
 
   @override
-  String get levelEasy => 'Easy';
+  String get levelEasy => 'Gampang';
 
   @override
-  String get levelIntermediate => 'Intermediate';
+  String get levelIntermediate => 'Madya';
 
   @override
-  String get levelAdvanced => 'Advanced';
+  String get levelAdvanced => 'Lanjut';
 
   @override
-  String get levelHard => 'Hard';
+  String get levelHard => 'Angel';
 
   @override
-  String get resultCorrect => 'Correct! Your garden grows.';
+  String get resultCorrect => 'Bener! Kebonmu thukul.';
 
   @override
   String resultWrong(String left, String right) {
-    return 'Not quite: $left ≠ $right';
+    return 'Durung pas: $left ≠ $right';
   }
 
   @override
-  String get errEmpty => 'Build an expression first.';
+  String get errEmpty => 'Gawea ekspresi dhisik.';
 
   @override
-  String get errMissingEquals => 'The expression needs an equals sign (=).';
+  String get errMissingEquals => 'Ekspresi kudu nganggo tandha witjen (=).';
 
   @override
-  String get errMultipleEquals => 'Use only one equals sign (=).';
+  String get errMultipleEquals => 'Gunakna mung siji tandha witjen (=).';
 
   @override
-  String get errUnexpectedToken =>
-      'Something is out of place in the expression.';
+  String get errUnexpectedToken => 'Ana sing salah panggonan ing ekspresi.';
 
   @override
-  String get errUnexpectedEnd => 'The expression is incomplete.';
+  String get errUnexpectedEnd => 'Ekspresine durung lengkap.';
 
   @override
-  String get errUnbalanced => 'Parentheses or brackets are not balanced.';
+  String get errUnbalanced => 'Tandha kurung ora imbang.';
 
   @override
   String get errOperatorNotAllowed =>
-      'That operator is not available at this level.';
+      'Operator kuwi ora kasedhiya ing level iki.';
 
   @override
-  String get errDivisionByZero => 'Division by zero is not allowed.';
+  String get errDivisionByZero => 'Pambagi nol ora oleh.';
 
   @override
   String get errNonIntegerDivision =>
-      'Only exact (integer) divisions are allowed at this level.';
+      'Ing level iki mung pambagi pas (wilangan bulat) sing oleh.';
 
   @override
-  String get errNegativeSqrt => 'Square root of a negative number.';
+  String get errNegativeSqrt => 'Oyot kuadrat saka wilangan negatif.';
 
   @override
-  String get errNonIntegerRoot => 'Roots must be exact at this level.';
+  String get errNonIntegerRoot => 'Oyot kudu pas ing level iki.';
 
   @override
-  String get errInvalidFactorial => 'Factorial needs a non-negative integer.';
+  String get errInvalidFactorial =>
+      'Faktorial mbutuhake wilangan bulat sing ora negatif.';
 
   @override
   String get errNonIntegerResult =>
-      'Intermediate results must be integers at this level.';
+      'Asil sementara kudu wilangan bulat ing level iki.';
 
   @override
-  String get errOverflow => 'That number got too big.';
+  String get errOverflow => 'Angkane kegedhen banget.';
 
   @override
-  String get errInvalidPower => 'Invalid power.';
+  String get errInvalidPower => 'Pangkat ora sah.';
 
   @override
-  String get titleSignIn => 'Sign in';
+  String get titleSignIn => 'Mlebu';
 
   @override
-  String get titleSignUp => 'Sign up';
+  String get titleSignUp => 'Daftar';
 
   @override
   String get titleGoogle => 'Google';
 
   @override
   String groupCredits(String members) {
-    return 'Made by $members';
+    return 'Digawe dening $members';
   }
 
   @override
-  String get languagePortuguese => 'Portuguese';
+  String get languagePortuguese => 'Portugis';
 
   @override
-  String get languageEnglish => 'English';
+  String get languageEnglish => 'Inggris';
 
   @override
-  String get chooseLanguage => 'Choose language';
+  String get chooseLanguage => 'Pilih basa';
 
   @override
-  String get navGame => 'Play';
+  String get navGame => 'Dolanan';
 
   @override
-  String get navProgress => 'Progress';
+  String get navProgress => 'Kemajuan';
 
   @override
-  String get navSettings => 'Settings';
+  String get navSettings => 'Setelan';
 
   @override
-  String get navHelp => 'Help';
+  String get navHelp => 'Bantuan';
 
   @override
-  String get comingSoon => 'Coming in the next step.';
+  String get comingSoon => 'Teka ing tahap sabanjure.';
 
   @override
-  String get back => 'Back';
+  String get back => 'Bali';
 
   @override
-  String get close => 'Close';
+  String get close => 'Tutup';
 
   @override
-  String get settingsTheme => 'Theme';
+  String get settingsTheme => 'Tema';
 
   @override
-  String get themeSystem => 'Device';
+  String get themeSystem => 'Piranti';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Padhang';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Peteng';
 
   @override
-  String get settingsFontSize => 'Font size';
+  String get settingsFontSize => 'Ukuran aksara';
 
   @override
-  String get settingsFontPreview => 'A garden grows with every sum: 2 + 3 = 5.';
+  String get settingsFontPreview => 'Kebon thukul saben ana jumlah: 2 + 3 = 5.';
 
   @override
-  String get settingsFontFamily => 'Font';
+  String get settingsFontFamily => 'Jinis aksara';
 
   @override
-  String get settingsSeedColor => 'Theme color';
+  String get settingsSeedColor => 'Warna tema';
 
   @override
-  String get settingsCustomColor => 'Custom color';
+  String get settingsCustomColor => 'Warna pilihan dhewe';
 
   @override
-  String get settingsLanguage => 'Language';
+  String get settingsLanguage => 'Basa';
 
   @override
-  String get settingsSound => 'Sound';
+  String get settingsSound => 'Swara';
 
   @override
-  String get settingsAccount => 'Account';
+  String get settingsAccount => 'Akun';
 
   @override
   String settingsSignedInAs(String email) {
-    return 'Signed in as $email';
+    return 'Mlebu minangka $email';
   }
 
   @override
-  String get settingsSignOut => 'Sign out';
+  String get settingsSignOut => 'Metu';
 
   @override
-  String get helpTitle => 'How to play';
+  String get helpTitle => 'Carane dolanan';
 
   @override
-  String get helpGoalTitle => 'Goal';
+  String get helpGoalTitle => 'Tujuan';
 
   @override
-  String get helpHowTitle => 'Playing';
+  String get helpHowTitle => 'Dolanan';
 
   @override
-  String get helpLevelsTitle => 'Levels and operators';
+  String get helpLevelsTitle => 'Level lan operator';
 
   @override
-  String get helpRulesTitle => 'Rules';
+  String get helpRulesTitle => 'Aturan';
 
   @override
-  String get helpGardenTitle => 'Your garden';
+  String get helpGardenTitle => 'Kebonmu';
 
   @override
   String get helpGardenBody =>
-      'Every solved number plants something new in your garden, and plants grow as you keep solving. Skipped numbers do not count.';
+      'Saben angka sing kasil dirampungke nandur barang anyar ing kebonmu, lan tanduran thukul nalika kowe terus ngrampungke. Angka sing dilewati ora diétung.';
 
   @override
-  String get themeSwitchToDark => 'Switch to dark mode';
+  String get themeSwitchToDark => 'Pindhah menyang mode peteng';
 
   @override
-  String get themeSwitchToLight => 'Switch to light mode';
+  String get themeSwitchToLight => 'Pindhah menyang mode padhang';
 
   @override
-  String get soundTurnOn => 'Turn sound effects on';
+  String get soundTurnOn => 'Urupke efek swara';
 
   @override
-  String get soundTurnOff => 'Turn sound effects off';
+  String get soundTurnOff => 'Pateni efek swara';
 
   @override
-  String get loading => 'Loading…';
+  String get loading => 'Lagi nyimpen…';
 
   @override
-  String get loadError => 'Could not load your data.';
+  String get loadError => 'Datamu ora bisa dimuat.';
 
   @override
-  String get retry => 'Try again';
+  String get retry => 'Cobanen maneh';
 
   @override
-  String get gameNumberLabel => 'Number';
+  String get gameNumberLabel => 'Angka';
 
   @override
   String get gameLevelLabel => 'Level';
 
   @override
-  String get gameScore => 'Score';
+  String get gameScore => 'Skor';
 
   @override
-  String get gameFormulaTitle => 'Your formula';
+  String get gameFormulaTitle => 'Rumusmu';
 
   @override
   String get gameFormulaEmpty =>
-      'Place operators between the digits to build your formula.';
+      'Selehna operator ing antarane digit kanggo nyusun rumusmu.';
 
   @override
-  String get gameOperators => 'Operators';
+  String get gameOperators => 'Operator';
 
   @override
-  String get gameCheck => 'Check';
+  String get gameCheck => 'Cek';
 
   @override
-  String get gameClear => 'Clear';
+  String get gameClear => 'Busak kabeh';
 
   @override
-  String get gameUndo => 'Remove last';
+  String get gameUndo => 'Busak pungkasan';
 
   @override
-  String get gameSkip => 'Skip';
+  String get gameSkip => 'Lewati';
 
   @override
-  String get gameNext => 'Next number';
+  String get gameNext => 'Angka sabanjure';
 
   @override
   String gameSlotLabel(int index) {
-    return 'Gap $index';
+    return 'Celah $index';
   }
 
   @override
   String get gameTapGapHint =>
-      'Now tap a gap in the number, or drag the piece there.';
+      'Saiki ketok celah ing antarane angka, utawa seret kepingane mrono.';
 
   @override
   String gameCorrectPoints(int points) {
-    return '+$points points';
+    return '+$points poin';
   }
 
   @override
-  String get gameSaving => 'Saving your progress…';
+  String get gameSaving => 'Lagi nyimpen kemajuanmu…';
 
   @override
-  String get gameSaveError =>
-      'Could not save your progress. Check your connection.';
+  String get gameSaveError => 'Kemajuanmu ora bisa disimpen. Ceken sambungane.';
 
   @override
   String get gameAllSolved =>
-      'You solved every number at this level! Try another level.';
+      'Kowe wis ngrampungke kabeh angka ing level iki! Cobanen level liyane.';
 
   @override
-  String get progressSolved => 'Solved';
+  String get progressSolved => 'Rampung';
 
   @override
-  String get progressCompletion => 'Completion';
+  String get progressCompletion => 'Kapenuhan';
 
   @override
-  String get progressByLevel => 'By level';
+  String get progressByLevel => 'Miturut level';
 
   @override
-  String get progressGardenTitle => 'Your garden';
+  String get progressGardenTitle => 'Kebonmu';
 
   @override
   String progressGardenLabel(int count) {
-    return 'Garden with $count plants';
+    return 'Kebon kanthi $count tanduran';
   }
 
   @override
-  String get progressRecent => 'Recent solutions';
+  String get progressRecent => 'Jawaban pungkasan';
 
   @override
   String get progressNoSolutions =>
-      'Solve your first number to plant your first seed!';
+      'Rampungna angka pisanmu kanggo nandur wiji pisanmu!';
 
   @override
   String progressLevelCount(int solved, int total) {
-    return '$solved of $total';
+    return '$solved saka $total';
   }
 
   @override
-  String get musicTurnOn => 'Turn music on';
+  String get musicTurnOn => 'Urupke musik';
 
   @override
-  String get musicTurnOff => 'Turn music off';
+  String get musicTurnOff => 'Pateni musik';
 
   @override
-  String get settingsMusic => 'Music';
+  String get settingsMusic => 'Musik';
 
   @override
   String get settingsMusicSubtitle =>
-      'Gentle background music. Off by default.';
+      'Musik latar sing alus. Mati miturut standar.';
 
   @override
-  String get settingsEffects => 'Sound effects';
+  String get settingsEffects => 'Efek swara';
 
   @override
   String get settingsEffectsSubtitle =>
-      'Clicks and answer sounds. Off by default.';
+      'Swara klik lan swara jawaban. Mati miturut standar.';
 
   @override
   String get helpGoalBody =>
-      'You get a four-digit number. Place operators between its digits, in order, so that both sides of the equals sign give the same result.';
+      'Kowe entuk angka papat digit. Selehna operator ing antarane digite, urut, supaya loro sisi tandha witjen entuk asil sing padha.';
 
   @override
-  String get helpExample => 'Example';
+  String get helpExample => 'Conto';
 
   @override
   String get helpExampleCaption =>
-      'The number 8131 becomes √(8+1) = 3**1, because 3 = 3.';
+      'Angka 8131 dadi √(8+1) = 3**1, amarga 3 = 3.';
 
   @override
   String get helpStep1 =>
-      'Pick a level. Harder levels have fewer operators and give more points.';
+      'Pilih level. Level sing luwih angel operatore luwih sithik lan menehi poin luwih akeh.';
 
   @override
   String get helpStep2 =>
-      'Tap an operator, then tap a gap in the number. You can also hold and drag it there.';
+      'Ketok operator, banjur ketok celah ing antarane angka. Kowe uga bisa nyekel lan nyeret mrono.';
 
   @override
   String get helpStep3 =>
-      'Tap a placed piece to remove it. “Remove last” and “Clear” help too.';
+      'Ketok keping sing wis dipasang kanggo nyopot. “Busak pungkasan” lan “Busak kabeh” uga mbiyantu.';
 
   @override
   String get helpStep4 =>
-      'Press Check. The pieces fly back to their buttons and your answer is tested.';
+      'Pencet Cek. Kepinge mabur bali menyang tombole lan jawabanmu dites.';
 
   @override
   String get helpStep5 =>
-      'Correct answers earn points and make your garden grow. Stuck? Press Skip.';
+      'Jawaban bener entuk poin lan ndadekake kebonmu thukul. Macet? Pencet Lewati.';
 
   @override
   String get helpRule1 =>
-      'Digits side by side form one number: 1 and 4 become 14.';
+      'Digit sing jejer dadi siji wilangan: 1 lan 4 dadi 14.';
 
   @override
   String get helpRule2 =>
-      'Use exactly one equals sign. It starts between the 2nd and 3rd digits and can be moved.';
+      'Gunakna persis siji tandha witjen. Wiwitane ing antarane digit kaping 2 lan 3 lan bisa dipindhah.';
 
   @override
   String get helpRule3 =>
-      'Only Easy accepts non-integer results, like 5/2. In other levels every division and root must be exact.';
+      'Mung level Gampang sing nampa asil dudu wilangan bulat, kaya 5/2. Ing level liyane saben pambagi lan oyot kudu pas.';
 
   @override
   String get helpRule4 =>
-      'Factorial (!) needs a whole number that is zero or more.';
+      'Faktorial (!) mbutuhake wilangan bulat sing nol utawa luwih.';
 
   @override
   String helpLevelPoints(int points) {
-    return '$points points per number';
+    return '$points poin saben angka';
   }
 
   @override
   String get authEmail => 'Email';
 
   @override
-  String get authPassword => 'Password';
+  String get authPassword => 'Tembung sandhi';
 
   @override
-  String get authConfirmPassword => 'Confirm password';
+  String get authConfirmPassword => 'Konfirmasi tembung sandhi';
 
   @override
-  String get authForgotPassword => 'Forgot password?';
+  String get authForgotPassword => 'Lali tembung sandhi?';
 
   @override
-  String get authGoogleButton => 'Sign in with Google';
+  String get authGoogleButton => 'Mlebu nganggo Google';
 
   @override
-  String get authResetTitle => 'Reset password';
+  String get authResetTitle => 'Setel ulang tembung sandhi';
 
   @override
-  String get authResetSend => 'Send reset link';
+  String get authResetSend => 'Kirim pranala setel ulang';
 
   @override
-  String get opTipAdd => 'Addition: 2 + 3 = 5';
+  String get opTipAdd => 'Panjumlahan: 2 + 3 = 5';
 
   @override
-  String get opTipSubtract => 'Subtraction: 5 − 2 = 3';
+  String get opTipSubtract => 'Pangurangan: 5 − 2 = 3';
 
   @override
-  String get opTipMultiply => 'Multiplication: 2 × 3 = 6';
+  String get opTipMultiply => 'Perkalian: 2 × 3 = 6';
 
   @override
-  String get opTipDivide => 'Division: 6 ÷ 3 = 2';
+  String get opTipDivide => 'Pambagi: 6 ÷ 3 = 2';
 
   @override
-  String get opTipParenOpen => 'Open parenthesis: groups what comes next';
+  String get opTipParenOpen => 'Kurung buka: nglumpukake sing teka sabanjure';
 
   @override
-  String get opTipParenClose => 'Close parenthesis: ends the group';
+  String get opTipParenClose => 'Kurung tutup: mungkasi klompok';
 
   @override
-  String get opTipSqrt => 'Square root: √9 = 3';
+  String get opTipSqrt => 'Oyot kuadrat: √9 = 3';
 
   @override
-  String get opTipCbrt => 'Cube root: ∛8 = 2';
+  String get opTipCbrt => 'Oyot pangkat telu: ∛8 = 2';
 
   @override
-  String get opTipFactorial => 'Factorial: 4! = 4 × 3 × 2 × 1 = 24';
+  String get opTipFactorial => 'Faktorial: 4! = 4 × 3 × 2 × 1 = 24';
 
   @override
-  String get opTipPower => 'Power (exponent): 2 ** 3 = 8';
+  String get opTipPower => 'Pangkat (eksponen): 2 ** 3 = 8';
 
   @override
   String get opTipAbs =>
-      'Absolute value (modulus): |−5| = 5. One bar opens, the next closes';
+      'Nilai mutlak: |−5| = 5. Siji garis mbukak, garis sabanjure nutup';
 
   @override
   String get opTipFloorOpen =>
-      'Floor, opening: ⌊x⌋ is the largest integer not above x';
+      'Pambunderan mudhun, pambuka: ⌊x⌋ yaiku wilangan bulat panggedhene sing ora ngluwihi x';
 
   @override
-  String get opTipFloorClose => 'Floor, closing';
+  String get opTipFloorClose => 'Pambunderan mudhun, penutup';
 
   @override
   String get opTipCeilOpen =>
-      'Ceiling, opening: ⌈x⌉ is the smallest integer not below x';
+      'Pambunderan munggah, pambuka: ⌈x⌉ yaiku wilangan bulat paling cilik sing ora kurang saka x';
 
   @override
-  String get opTipCeilClose => 'Ceiling, closing';
+  String get opTipCeilClose => 'Pambunderan munggah, penutup';
 
   @override
-  String get opTipEquals => 'Equals sign: both sides must give the same result';
+  String get opTipEquals =>
+      'Tandha witjen: loro sisi kudu entuk asil sing padha';
 
   @override
-  String get gameTileHint => 'Drag to move · tap to remove';
+  String get gameTileHint => 'Seret kanggo mindhah · ketok kanggo nyopot';
 
   @override
   String get firebaseInitError =>
-      'Could not connect to Firebase. Check the project configuration (flutterfire configure) and your internet connection.';
+      'Ora bisa nyambung menyang Firebase. Ceken konfigurasi proyek (flutterfire configure) lan sambungan internetmu.';
 
   @override
   String get gameStartHint =>
-      'Tap an operator below, then tap a gap between the digits (or drag the piece there).';
+      'Ketok operator ing ngisor, banjur ketok celah ing antarane digit (utawa seret kepingane mrono).';
 
   @override
-  String get gameWrongKeep =>
-      'Your pieces are still there. Adjust them and check again.';
+  String get gameWrongKeep => 'Kepingmu isih ana. Owahana banjur cek maneh.';
 
   @override
-  String get gameSeeGarden => 'See my garden';
+  String get gameSeeGarden => 'Deleng kebonku';
 
   @override
-  String get gameCorrectTitle => 'Well done!';
+  String get gameCorrectTitle => 'Apik banget!';
 
   @override
   String get helpRule5 =>
-      '× and ÷ come before + and −. √, ∛ and ! apply only to the number next to them, and a minus sign only to what follows it, unless there are parentheses.';
+      '× lan ÷ dikarepake sadurunge + lan −. √, ∛ lan ! mung ditrapake ing angka sing ana ing jejere, lan tandha minus mung kanggo sing ngetutake, kajaba ana tandha kurung.';
 
   @override
   String get errMisplacedFactorial =>
-      'The factorial (!) goes right after a number or a closing parenthesis, like 3!.';
+      'Faktorial (!) diselehake persis sawise angka utawa kurung tutup, kaya 3!.';
 
   @override
   String errMissingOperand(String symbol) {
-    return 'A number is missing before $symbol.';
+    return 'Ana angka sing ilang sadurunge $symbol.';
   }
 
   @override
-  String get titleGuest => 'Play without an account';
+  String get titleGuest => 'Dolanan tanpa akun';
 
   @override
   String get guestError =>
-      'Could not start a guest session. Check your connection and try again.';
+      'Sesi tamu ora bisa diwiwiti. Ceken sambungane banjur cobanen maneh.';
 
   @override
-  String get settingsGuestLabel => 'Guest account';
+  String get settingsGuestLabel => 'Akun tamu';
 
   @override
   String get settingsGuestNotice =>
-      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+      'Kowe dolanan minangka tamu. Kemajuanmu kaiket ing sesi piranti iki: yen kowe metu utawa mbusak data aplikasi, kemajuan ilang salawase. Gawea akun kanggo nyimpen lan dolanan ing ngendi wae.';
 
   @override
-  String get settingsLinkEmail => 'Save with email';
+  String get settingsLinkEmail => 'Simpen nganggo email';
 
   @override
-  String get settingsLinkGoogle => 'Save with Google';
+  String get settingsLinkGoogle => 'Simpen nganggo Google';
 
   @override
-  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+  String get settingsGuestSignOutTitle => 'Metu minangka tamu?';
 
   @override
   String get settingsGuestSignOutBody =>
-      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+      'Kemajuan tamumu bakal ilang lan ora bisa dibalekake. Simpen dhisik nganggo akun yen kowe pengin nyimpen.';
 
   @override
-  String get settingsSignOutAnyway => 'Sign out anyway';
+  String get settingsSignOutAnyway => 'Tetep metu';
 
   @override
-  String get linkEmailTitle => 'Save your progress';
+  String get linkEmailTitle => 'Simpen kemajuanmu';
 
   @override
   String get linkEmailIntro =>
-      'Create an account with your email to keep everything you have done so far.';
+      'Gawea akun nganggo emailmu kanggo nyimpen kabeh sing wis kokgayuh.';
 
   @override
   String get authEmailLabel => 'Email';
 
   @override
-  String get authPasswordLabel => 'Password';
+  String get authPasswordLabel => 'Tembung sandhi';
 
   @override
-  String get authConfirmPasswordLabel => 'Confirm password';
+  String get authConfirmPasswordLabel => 'Konfirmasi tembung sandhi';
 
   @override
-  String get linkEmailSubmit => 'Save account';
+  String get linkEmailSubmit => 'Simpen akun';
 
   @override
-  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+  String get linkSuccess =>
+      'Rampung! Kemajuanmu saiki wis kasimpen ing akunmu.';
 
   @override
   String get linkErrorWeakPassword =>
-      'The password is too weak. Use at least 6 characters.';
+      'Tembung sandhine kurang kuwat. Gunakna paling ora 6 karakter.';
 
   @override
   String get linkErrorEmailInUse =>
-      'That email already has an account. Sign out and sign in with it, or use another email.';
+      'Email kuwi wis duwe akun. Metua lan mlebu nganggo email kuwi, utawa gunakna email liyane.';
 
   @override
-  String get linkErrorInvalidEmail => 'That email address is not valid.';
+  String get linkErrorInvalidEmail => 'Alamat email kuwi ora sah.';
 
   @override
-  String get linkErrorMismatch => 'The passwords do not match.';
+  String get linkErrorMismatch => 'Tembung sandhine ora padha.';
 
   @override
   String get linkErrorGeneric =>
-      'Could not save your account. Check your connection and try again.';
+      'Akunmu ora bisa disimpen. Ceken sambungane banjur cobanen maneh.';
 
   @override
   String get linkGoogleInUse =>
-      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+      'Akun Google kuwi wis duwe kemajuan dhewe. Metua lan mlebu nganggo akun kuwi, utawa gunakna akun liyane.';
 
   @override
   String propertyGardenName(int number) {
-    return 'Garden $number';
+    return 'Kebon $number';
   }
 
   @override
   String propertyFarmName(int number) {
-    return 'Farm $number';
+    return 'Peternakan $number';
   }
 
   @override
-  String get propertyStatusInProgress => 'In progress';
+  String get propertyStatusInProgress => 'Lagi lumaku';
 
   @override
-  String get propertyStatusCompleted => 'Complete';
+  String get propertyStatusCompleted => 'Rampung';
 
   @override
-  String get propertyMenuTitle => 'My properties';
+  String get propertyMenuTitle => 'Lahanku';
 
   @override
   String propertySpotsFilled(int filled, int capacity) {
-    return '$filled of $capacity spots filled';
+    return '$filled saka $capacity panggonan wis kapenuhan';
   }
 
   @override
   String propertyVisitingNote(String visited, String current) {
-    return 'You are visiting $visited. Your rewards keep going to $current.';
+    return 'Kowe lagi lelungan menyang $visited. Hadiahmu isih mlebu menyang $current.';
   }
 
   @override
   String propertyBackTo(String name) {
-    return 'Back to $name';
+    return 'Bali menyang $name';
   }
 
   @override
-  String get propertyAllDoneTitle => 'All your spaces are complete!';
+  String get propertyAllDoneTitle => 'Kabeh lahanmu wis kebak!';
 
   @override
   String get propertyAllDoneBody =>
-      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+      'Jembarna donyamu supaya terus entuk hadiah. Lahan sing rampung tetep ana ing kene kanggo dilelungani.';
 
   @override
-  String get propertyExpandButton => 'Expand my world';
+  String get propertyExpandButton => 'Jembarna donyaku';
 
   @override
-  String get expansionTitle => 'A new space!';
+  String get expansionTitle => 'Lahan anyar!';
 
   @override
   String get expansionBody =>
-      'Your space is complete! Choose what to create next.';
+      'Lahanmu wis kebak! Pilih apa sing arep digawe sabanjure.';
 
   @override
   String expansionCreateGarden(int number) {
-    return 'Create Garden $number';
+    return 'Gawe Kebon $number';
   }
 
   @override
   String expansionCreateFarm(int number) {
-    return 'Create Farm $number';
+    return 'Gawe Peternakan $number';
   }
 
   @override
   String get expansionError =>
-      'Could not create the new space. Check your connection and try again.';
+      'Lahan anyar ora bisa digawe. Ceken sambungane banjur cobanen maneh.';
 
   @override
-  String get animalChicken => 'Chicken';
+  String get animalChicken => 'Pitik';
 
   @override
-  String get animalDuck => 'Duck';
+  String get animalDuck => 'Bebek';
 
   @override
-  String get animalRabbit => 'Rabbit';
+  String get animalRabbit => 'Terwelu';
 
   @override
-  String get animalCat => 'Cat';
+  String get animalCat => 'Kucing';
 
   @override
-  String get animalSheep => 'Sheep';
+  String get animalSheep => 'Wedhus';
 
   @override
-  String get animalPig => 'Pig';
+  String get animalPig => 'Celeng';
 
   @override
-  String get animalCow => 'Cow';
+  String get animalCow => 'Sapi';
 
   @override
-  String get animalPickerTitle => 'Choose your new animal!';
+  String get animalPickerTitle => 'Pilih kewan anyarmu!';
 
   @override
-  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+  String get animalPickerBody =>
+      'Kowe kasil! Pilih sapa sing melu ing peternakanmu.';
 
   @override
-  String get animalSurprise => 'Surprise!';
+  String get animalSurprise => 'Kejutan!';
 
   @override
   String animalLocked(int count) {
-    return 'Unlocks with $count animals';
+    return 'Kabukak nalika duwe $count kewan';
   }
 
   @override
   String animalNameTitle(String species) {
-    return 'New friend: $species';
+    return 'Kanca anyar: $species';
   }
 
   @override
-  String get animalNameLabel => 'Name';
+  String get animalNameLabel => 'Jeneng';
 
   @override
-  String get animalNewName => 'Another name';
+  String get animalNewName => 'Jeneng liyane';
 
   @override
-  String get animalBack => 'Back';
+  String get animalBack => 'Bali';
 
   @override
-  String get animalConfirm => 'Add to my farm';
+  String get animalConfirm => 'Tambahake ing peternakanku';
 
   @override
   String farmViewLabel(int count) {
-    return 'Farm with $count animals';
+    return 'Peternakan kanthi $count kewan';
   }
 
   @override
-  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+  String get farmEmptyHint =>
+      'Peternakanmu lagi ngenteni kewan sing sepisanan!';
 
   @override
   String rewardAnimalJoined(String name) {
-    return 'Correct! $name joined your farm.';
+    return 'Bener! $name melu ing peternakanmu.';
   }
 
   @override
-  String get gameSeeFarm => 'See my farm';
+  String get gameSeeFarm => 'Deleng peternakanku';
 
   @override
-  String get profileTitle => 'My profile';
+  String get profileTitle => 'Profilku';
 
   @override
-  String get profileNameLabel => 'Player name';
+  String get profileNameLabel => 'Jeneng pemain';
 
   @override
-  String get profileNameEmpty => 'Choose a name.';
+  String get profileNameEmpty => 'Pilih jeneng.';
 
   @override
-  String get profileSave => 'Save';
+  String get profileSave => 'Simpen';
 
   @override
-  String get profileSaved => 'Profile saved!';
+  String get profileSaved => 'Profil kasimpen!';
 
   @override
   String get profileSaveError =>
-      'Could not save your profile. Check your connection and try again.';
+      'Profilmu ora bisa disimpen. Ceken sambungane banjur cobanen maneh.';
 
   @override
-  String get profileRandom => 'Surprise me';
+  String get profileRandom => 'Gawe kaget aku';
 
   @override
-  String get profileTabSkin => 'Skin';
+  String get profileTabSkin => 'Kulit';
 
   @override
-  String get profileTabHair => 'Hair';
+  String get profileTabHair => 'Rambut';
 
   @override
-  String get profileTabEyes => 'Eyes';
+  String get profileTabEyes => 'Mata';
 
   @override
-  String get profileTabMouth => 'Mouth';
+  String get profileTabMouth => 'Cangkem';
 
   @override
-  String get profileTabClothes => 'Clothes';
+  String get profileTabClothes => 'Sandhangan';
 
   @override
-  String get profileTabExtras => 'Extras';
+  String get profileTabExtras => 'Aksesoris';
 
   @override
-  String get profileStyle => 'Style';
+  String get profileStyle => 'Gaya';
 
   @override
-  String get profileColor => 'Color';
+  String get profileColor => 'Warna';
 
   @override
-  String get profileFace => 'Face shape';
+  String get profileFace => 'Wangun rai';
 
   @override
-  String get profileGlasses => 'Glasses';
+  String get profileGlasses => 'Kacamata';
 
   @override
-  String get profileHat => 'Head accessory';
+  String get profileHat => 'Aksesoris sirah';
 
   @override
-  String get profileEarrings => 'Gold earrings';
+  String get profileEarrings => 'Anting emas';
 
   @override
-  String get profileNecklace => 'Gold necklace';
+  String get profileNecklace => 'Kalung emas';
 
   @override
-  String get profilePromptTitle => 'Create your character!';
+  String get profilePromptTitle => 'Gawea karaktermu!';
 
   @override
   String get profilePromptBody =>
-      'Choose how your player looks. It will appear in the ranking and on your profile.';
+      'Pilih tampilan pemainmu. Bakal katon ing peringkat lan ing profilmu.';
 
   @override
-  String get profilePromptCreate => 'Create now';
+  String get profilePromptCreate => 'Gawe saiki';
 
   @override
-  String get profilePromptLater => 'Later';
+  String get profilePromptLater => 'Mengko';
 
   @override
-  String get profileBeard => 'Facial hair';
+  String get profileBeard => 'Wulu rai';
 
   @override
-  String get profileBlush => 'Rosy cheeks';
+  String get profileBlush => 'Pipi abang';
+
+  @override
+  String get navRanking => 'Peringkat';
+
+  @override
+  String get rankingTitle => 'Pemain paling dhuwur';
+
+  @override
+  String get rankingRefresh => 'Segerake';
+
+  @override
+  String get rankingEmpty => 'Durung ana sing duwe poin. Dadia sing pisanan!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points poin';
+  }
+
+  @override
+  String get rankingYou => 'kowe';
+
+  @override
+  String get rankingGuest => 'Tamu';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Panggonanmu: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Rampungna siji angka kanggo melu peringkat!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, $points poin';
+  }
+
+  @override
+  String get aboutTitle => 'Bab pangembang';
+
+  @override
+  String get aboutIntro =>
+      'Halo! Jenengku Gabriela Aya Tiba lan aku mahasiswi Ilmu Komputer ing Universitas Federal São Carlos (UFSCar), kampus Sorocaba.';
+
+  @override
+  String get aboutProject =>
+      'Proyek iki dikembangake kanggo mata kuliah Pangembangan Piranti Seluler, sing diwulangake dening Profesor José de Oliveira Guimarães.';
+
+  @override
+  String get aboutEmplake =>
+      'Aplikasi Emplake kawiwitan digawe dening Profesor Walter Alexandre Carnielli, lan karyane dadi dhasar proyek iki.';
+
+  @override
+  String get aboutHope => 'Muga-muga kowe seneng! 💜';
+
+  @override
+  String get aboutFindMe => 'Golekana aku ing:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'Email';
+
+  @override
+  String get helpFarmTitle => 'Peternakanmu';
+
+  @override
+  String get helpFarmBody =>
+      'Yen kebon wis kebak, kowe bisa nggawe kebon anyar utawa peternakan. Ing peternakan, saben angka sing dirampungke ndadekake kowe milih siji kewan kanggo melu.';
+
+  @override
+  String get helpProfileTitle => 'Profilmu';
+
+  @override
+  String get helpProfileBody =>
+      'Ketok karaktermu ing ndhuwur layar kanggo milih jeneng lan ngrancang tampilan pemainmu.';
+
+  @override
+  String get helpRankingTitle => 'Peringkat';
+
+  @override
+  String get helpRankingBody =>
+      'Tab Peringkat nuduhake pemain sing poine paling akeh. Saben jawaban bener nambah poin, lan pemain sing poine padha nduwe panggonan sing padha. Mung jeneng, karakter, lan poin sing katon dening wong liya.';
+
+  @override
+  String get whatsNewTitle => 'Ana sing anyar!';
+
+  @override
+  String get whatsNewIntro => 'NumBloom saya gedhe. Iki sing owah:';
+
+  @override
+  String get whatsNewFarm =>
+      'Peternakan: yen kebon wis kebak, gawe kebon anyar utawa peternakan terus klumpukna kewan.';
+
+  @override
+  String get whatsNewRanking =>
+      'Peringkat: delengen pemain paling apik ing tab Peringkat sing anyar.';
+
+  @override
+  String get whatsNewProfile =>
+      'Profil: pilih jeneng lan gawe karaktermu. Pencet karakter ing ndhuwur layar.';
+
+  @override
+  String get whatsNewLanguages => '23 basa bisa kok pilih ing Setelan.';
+
+  @override
+  String get whatsNewAbout =>
+      'Bab pangembang: kenalan karo wong sing nggawe game iki ing Bantuan.';
+
+  @override
+  String get whatsNewButton => 'Ayo dolanan!';
 }

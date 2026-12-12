@@ -382,6 +382,19 @@ class Sprites {
     '..........',
   ], {'#': Colors.black});
 
+  static const PixelSprite trophy = PixelSprite([
+    '#.######.#',
+    '#.######.#',
+    '##.####.##',
+    '.#.####.#.',
+    '...####...',
+    '....##....',
+    '....##....',
+    '...####...',
+    '..######..',
+    '..........',
+  ], {'#': Colors.black});
+
   static const PixelSprite question = PixelSprite([
     '..######..',
     '.##....##.',

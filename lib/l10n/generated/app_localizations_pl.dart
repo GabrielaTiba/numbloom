@@ -12,758 +12,874 @@ class AppLocalizationsPl extends AppLocalizations {
   String get appName => 'NumBloom';
 
   @override
-  String get slogan => 'Let Numbers Bloom.';
+  String get slogan => 'Niech liczby rozkwitną.';
 
   @override
-  String get levelEasy => 'Easy';
+  String get levelEasy => 'Łatwy';
 
   @override
-  String get levelIntermediate => 'Intermediate';
+  String get levelIntermediate => 'Średni';
 
   @override
-  String get levelAdvanced => 'Advanced';
+  String get levelAdvanced => 'Zaawansowany';
 
   @override
-  String get levelHard => 'Hard';
+  String get levelHard => 'Trudny';
 
   @override
-  String get resultCorrect => 'Correct! Your garden grows.';
+  String get resultCorrect => 'Dobrze! Twój ogród rośnie.';
 
   @override
   String resultWrong(String left, String right) {
-    return 'Not quite: $left ≠ $right';
+    return 'Prawie: $left ≠ $right';
   }
 
   @override
-  String get errEmpty => 'Build an expression first.';
+  String get errEmpty => 'Najpierw zbuduj wyrażenie.';
 
   @override
-  String get errMissingEquals => 'The expression needs an equals sign (=).';
+  String get errMissingEquals => 'Wyrażenie potrzebuje znaku równości (=).';
 
   @override
-  String get errMultipleEquals => 'Use only one equals sign (=).';
+  String get errMultipleEquals => 'Użyj tylko jednego znaku równości (=).';
 
   @override
-  String get errUnexpectedToken =>
-      'Something is out of place in the expression.';
+  String get errUnexpectedToken => 'Coś w wyrażeniu stoi w złym miejscu.';
 
   @override
-  String get errUnexpectedEnd => 'The expression is incomplete.';
+  String get errUnexpectedEnd => 'Wyrażenie jest niepełne.';
 
   @override
-  String get errUnbalanced => 'Parentheses or brackets are not balanced.';
+  String get errUnbalanced => 'Nawiasy nie są poprawnie sparowane.';
 
   @override
   String get errOperatorNotAllowed =>
-      'That operator is not available at this level.';
+      'Ten znak jest niedostępny na tym poziomie.';
 
   @override
-  String get errDivisionByZero => 'Division by zero is not allowed.';
+  String get errDivisionByZero => 'Nie wolno dzielić przez zero.';
 
   @override
   String get errNonIntegerDivision =>
-      'Only exact (integer) divisions are allowed at this level.';
+      'Na tym poziomie dozwolone jest tylko dzielenie bez reszty.';
 
   @override
-  String get errNegativeSqrt => 'Square root of a negative number.';
+  String get errNegativeSqrt => 'Pierwiastek z liczby ujemnej.';
 
   @override
-  String get errNonIntegerRoot => 'Roots must be exact at this level.';
+  String get errNonIntegerRoot =>
+      'Na tym poziomie pierwiastki muszą być dokładne.';
 
   @override
-  String get errInvalidFactorial => 'Factorial needs a non-negative integer.';
+  String get errInvalidFactorial =>
+      'Silnia wymaga nieujemnej liczby całkowitej.';
 
   @override
   String get errNonIntegerResult =>
-      'Intermediate results must be integers at this level.';
+      'Na tym poziomie wyniki pośrednie muszą być całkowite.';
 
   @override
-  String get errOverflow => 'That number got too big.';
+  String get errOverflow => 'Ta liczba urosła za bardzo.';
 
   @override
-  String get errInvalidPower => 'Invalid power.';
+  String get errInvalidPower => 'Niepoprawna potęga.';
 
   @override
-  String get titleSignIn => 'Sign in';
+  String get titleSignIn => 'Zaloguj się';
 
   @override
-  String get titleSignUp => 'Sign up';
+  String get titleSignUp => 'Załóż konto';
 
   @override
   String get titleGoogle => 'Google';
 
   @override
   String groupCredits(String members) {
-    return 'Made by $members';
+    return 'Autorzy: $members';
   }
 
   @override
-  String get languagePortuguese => 'Portuguese';
+  String get languagePortuguese => 'Portugalski';
 
   @override
-  String get languageEnglish => 'English';
+  String get languageEnglish => 'Angielski';
 
   @override
-  String get chooseLanguage => 'Choose language';
+  String get chooseLanguage => 'Wybierz język';
 
   @override
-  String get navGame => 'Play';
+  String get navGame => 'Gra';
 
   @override
-  String get navProgress => 'Progress';
+  String get navProgress => 'Postępy';
 
   @override
-  String get navSettings => 'Settings';
+  String get navSettings => 'Ustawienia';
 
   @override
-  String get navHelp => 'Help';
+  String get navHelp => 'Pomoc';
 
   @override
-  String get comingSoon => 'Coming in the next step.';
+  String get comingSoon => 'Pojawi się w następnym etapie.';
 
   @override
-  String get back => 'Back';
+  String get back => 'Wstecz';
 
   @override
-  String get close => 'Close';
+  String get close => 'Zamknij';
 
   @override
-  String get settingsTheme => 'Theme';
+  String get settingsTheme => 'Motyw';
 
   @override
-  String get themeSystem => 'Device';
+  String get themeSystem => 'Z urządzenia';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Jasny';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Ciemny';
 
   @override
-  String get settingsFontSize => 'Font size';
+  String get settingsFontSize => 'Rozmiar czcionki';
 
   @override
-  String get settingsFontPreview => 'A garden grows with every sum: 2 + 3 = 5.';
+  String get settingsFontPreview =>
+      'Ogród rośnie z każdym dodawaniem: 2 + 3 = 5.';
 
   @override
-  String get settingsFontFamily => 'Font';
+  String get settingsFontFamily => 'Czcionka';
 
   @override
-  String get settingsSeedColor => 'Theme color';
+  String get settingsSeedColor => 'Kolor motywu';
 
   @override
-  String get settingsCustomColor => 'Custom color';
+  String get settingsCustomColor => 'Własny kolor';
 
   @override
-  String get settingsLanguage => 'Language';
+  String get settingsLanguage => 'Język';
 
   @override
-  String get settingsSound => 'Sound';
+  String get settingsSound => 'Dźwięk';
 
   @override
-  String get settingsAccount => 'Account';
+  String get settingsAccount => 'Konto';
 
   @override
   String settingsSignedInAs(String email) {
-    return 'Signed in as $email';
+    return 'Zalogowano jako $email';
   }
 
   @override
-  String get settingsSignOut => 'Sign out';
+  String get settingsSignOut => 'Wyloguj się';
 
   @override
-  String get helpTitle => 'How to play';
+  String get helpTitle => 'Jak grać';
 
   @override
-  String get helpGoalTitle => 'Goal';
+  String get helpGoalTitle => 'Cel';
 
   @override
-  String get helpHowTitle => 'Playing';
+  String get helpHowTitle => 'Rozgrywka';
 
   @override
-  String get helpLevelsTitle => 'Levels and operators';
+  String get helpLevelsTitle => 'Poziomy i znaki';
 
   @override
-  String get helpRulesTitle => 'Rules';
+  String get helpRulesTitle => 'Zasady';
 
   @override
-  String get helpGardenTitle => 'Your garden';
+  String get helpGardenTitle => 'Twój ogród';
 
   @override
   String get helpGardenBody =>
-      'Every solved number plants something new in your garden, and plants grow as you keep solving. Skipped numbers do not count.';
+      'Każda rozwiązana liczba sadzi w ogrodzie coś nowego, a rośliny rosną, gdy rozwiązujesz kolejne. Pominięte liczby się nie liczą.';
 
   @override
-  String get themeSwitchToDark => 'Switch to dark mode';
+  String get themeSwitchToDark => 'Włącz tryb ciemny';
 
   @override
-  String get themeSwitchToLight => 'Switch to light mode';
+  String get themeSwitchToLight => 'Włącz tryb jasny';
 
   @override
-  String get soundTurnOn => 'Turn sound effects on';
+  String get soundTurnOn => 'Włącz efekty dźwiękowe';
 
   @override
-  String get soundTurnOff => 'Turn sound effects off';
+  String get soundTurnOff => 'Wyłącz efekty dźwiękowe';
 
   @override
-  String get loading => 'Loading…';
+  String get loading => 'Wczytywanie…';
 
   @override
-  String get loadError => 'Could not load your data.';
+  String get loadError => 'Nie udało się wczytać danych.';
 
   @override
-  String get retry => 'Try again';
+  String get retry => 'Spróbuj ponownie';
 
   @override
-  String get gameNumberLabel => 'Number';
+  String get gameNumberLabel => 'Liczba';
 
   @override
-  String get gameLevelLabel => 'Level';
+  String get gameLevelLabel => 'Poziom';
 
   @override
-  String get gameScore => 'Score';
+  String get gameScore => 'Wynik';
 
   @override
-  String get gameFormulaTitle => 'Your formula';
+  String get gameFormulaTitle => 'Twój wzór';
 
   @override
-  String get gameFormulaEmpty =>
-      'Place operators between the digits to build your formula.';
+  String get gameFormulaEmpty => 'Wstaw znaki między cyfry, aby zbudować wzór.';
 
   @override
-  String get gameOperators => 'Operators';
+  String get gameOperators => 'Znaki';
 
   @override
-  String get gameCheck => 'Check';
+  String get gameCheck => 'Sprawdź';
 
   @override
-  String get gameClear => 'Clear';
+  String get gameClear => 'Wyczyść';
 
   @override
-  String get gameUndo => 'Remove last';
+  String get gameUndo => 'Usuń ostatni';
 
   @override
-  String get gameSkip => 'Skip';
+  String get gameSkip => 'Pomiń';
 
   @override
-  String get gameNext => 'Next number';
+  String get gameNext => 'Następna liczba';
 
   @override
   String gameSlotLabel(int index) {
-    return 'Gap $index';
+    return 'Przerwa $index';
   }
 
   @override
   String get gameTapGapHint =>
-      'Now tap a gap in the number, or drag the piece there.';
+      'Teraz dotknij przerwy w liczbie albo przeciągnij tam element.';
 
   @override
   String gameCorrectPoints(int points) {
-    return '+$points points';
+    return '+$points pkt';
   }
 
   @override
-  String get gameSaving => 'Saving your progress…';
+  String get gameSaving => 'Zapisywanie postępów…';
 
   @override
   String get gameSaveError =>
-      'Could not save your progress. Check your connection.';
+      'Nie udało się zapisać postępów. Sprawdź połączenie.';
 
   @override
   String get gameAllSolved =>
-      'You solved every number at this level! Try another level.';
+      'Rozwiązano wszystkie liczby na tym poziomie! Spróbuj innego poziomu.';
 
   @override
-  String get progressSolved => 'Solved';
+  String get progressSolved => 'Rozwiązane';
 
   @override
-  String get progressCompletion => 'Completion';
+  String get progressCompletion => 'Ukończenie';
 
   @override
-  String get progressByLevel => 'By level';
+  String get progressByLevel => 'Według poziomów';
 
   @override
-  String get progressGardenTitle => 'Your garden';
+  String get progressGardenTitle => 'Twój ogród';
 
   @override
   String progressGardenLabel(int count) {
-    return 'Garden with $count plants';
+    return 'Ogród, liczba roślin: $count';
   }
 
   @override
-  String get progressRecent => 'Recent solutions';
+  String get progressRecent => 'Ostatnie rozwiązania';
 
   @override
   String get progressNoSolutions =>
-      'Solve your first number to plant your first seed!';
+      'Rozwiąż pierwszą liczbę, aby posadzić pierwsze nasionko!';
 
   @override
   String progressLevelCount(int solved, int total) {
-    return '$solved of $total';
+    return '$solved z $total';
   }
 
   @override
-  String get musicTurnOn => 'Turn music on';
+  String get musicTurnOn => 'Włącz muzykę';
 
   @override
-  String get musicTurnOff => 'Turn music off';
+  String get musicTurnOff => 'Wyłącz muzykę';
 
   @override
-  String get settingsMusic => 'Music';
+  String get settingsMusic => 'Muzyka';
 
   @override
   String get settingsMusicSubtitle =>
-      'Gentle background music. Off by default.';
+      'Spokojna muzyka w tle. Domyślnie wyłączona.';
 
   @override
-  String get settingsEffects => 'Sound effects';
+  String get settingsEffects => 'Efekty dźwiękowe';
 
   @override
   String get settingsEffectsSubtitle =>
-      'Clicks and answer sounds. Off by default.';
+      'Kliknięcia i dźwięki odpowiedzi. Domyślnie wyłączone.';
 
   @override
   String get helpGoalBody =>
-      'You get a four-digit number. Place operators between its digits, in order, so that both sides of the equals sign give the same result.';
+      'Dostajesz liczbę czterocyfrową. Wstaw znaki między jej cyfry, po kolei, tak aby obie strony znaku równości dały ten sam wynik.';
 
   @override
-  String get helpExample => 'Example';
+  String get helpExample => 'Przykład';
 
   @override
   String get helpExampleCaption =>
-      'The number 8131 becomes √(8+1) = 3**1, because 3 = 3.';
+      'Liczba 8131 zamienia się w √(8+1) = 3**1, bo 3 = 3.';
 
   @override
   String get helpStep1 =>
-      'Pick a level. Harder levels have fewer operators and give more points.';
+      'Wybierz poziom. Trudniejsze poziomy mają mniej znaków i dają więcej punktów.';
 
   @override
   String get helpStep2 =>
-      'Tap an operator, then tap a gap in the number. You can also hold and drag it there.';
+      'Dotknij znaku, a potem przerwy w liczbie. Możesz też przytrzymać go i przeciągnąć.';
 
   @override
   String get helpStep3 =>
-      'Tap a placed piece to remove it. “Remove last” and “Clear” help too.';
+      'Dotknij wstawionego elementu, aby go usunąć. Pomogą też przyciski „Usuń ostatni” i „Wyczyść”.';
 
   @override
   String get helpStep4 =>
-      'Press Check. The pieces fly back to their buttons and your answer is tested.';
+      'Naciśnij Sprawdź. Elementy wrócą na swoje przyciski, a Twoja odpowiedź zostanie sprawdzona.';
 
   @override
   String get helpStep5 =>
-      'Correct answers earn points and make your garden grow. Stuck? Press Skip.';
+      'Poprawne odpowiedzi dają punkty i sprawiają, że ogród rośnie. Nie wiesz, co dalej? Naciśnij Pomiń.';
 
   @override
   String get helpRule1 =>
-      'Digits side by side form one number: 1 and 4 become 14.';
+      'Cyfry obok siebie tworzą jedną liczbę: 1 i 4 dają 14.';
 
   @override
   String get helpRule2 =>
-      'Use exactly one equals sign. It starts between the 2nd and 3rd digits and can be moved.';
+      'Użyj dokładnie jednego znaku równości. Na początku stoi między 2. a 3. cyfrą, ale możesz go przesuwać.';
 
   @override
   String get helpRule3 =>
-      'Only Easy accepts non-integer results, like 5/2. In other levels every division and root must be exact.';
+      'Tylko poziom Łatwy dopuszcza wyniki niecałkowite, np. 5/2. Na pozostałych poziomach każde dzielenie i każdy pierwiastek muszą być dokładne.';
 
   @override
   String get helpRule4 =>
-      'Factorial (!) needs a whole number that is zero or more.';
+      'Silnia (!) wymaga liczby całkowitej, która jest równa zero lub większa.';
 
   @override
   String helpLevelPoints(int points) {
-    return '$points points per number';
+    return '$points pkt za liczbę';
   }
 
   @override
-  String get authEmail => 'Email';
+  String get authEmail => 'E-mail';
 
   @override
-  String get authPassword => 'Password';
+  String get authPassword => 'Hasło';
 
   @override
-  String get authConfirmPassword => 'Confirm password';
+  String get authConfirmPassword => 'Powtórz hasło';
 
   @override
-  String get authForgotPassword => 'Forgot password?';
+  String get authForgotPassword => 'Nie pamiętasz hasła?';
 
   @override
-  String get authGoogleButton => 'Sign in with Google';
+  String get authGoogleButton => 'Zaloguj się przez Google';
 
   @override
-  String get authResetTitle => 'Reset password';
+  String get authResetTitle => 'Resetowanie hasła';
 
   @override
-  String get authResetSend => 'Send reset link';
+  String get authResetSend => 'Wyślij link';
 
   @override
-  String get opTipAdd => 'Addition: 2 + 3 = 5';
+  String get opTipAdd => 'Dodawanie: 2 + 3 = 5';
 
   @override
-  String get opTipSubtract => 'Subtraction: 5 − 2 = 3';
+  String get opTipSubtract => 'Odejmowanie: 5 − 2 = 3';
 
   @override
-  String get opTipMultiply => 'Multiplication: 2 × 3 = 6';
+  String get opTipMultiply => 'Mnożenie: 2 × 3 = 6';
 
   @override
-  String get opTipDivide => 'Division: 6 ÷ 3 = 2';
+  String get opTipDivide => 'Dzielenie: 6 ÷ 3 = 2';
 
   @override
-  String get opTipParenOpen => 'Open parenthesis: groups what comes next';
+  String get opTipParenOpen =>
+      'Nawias otwierający: grupuje to, co następuje dalej';
 
   @override
-  String get opTipParenClose => 'Close parenthesis: ends the group';
+  String get opTipParenClose => 'Nawias zamykający: kończy grupę';
 
   @override
-  String get opTipSqrt => 'Square root: √9 = 3';
+  String get opTipSqrt => 'Pierwiastek kwadratowy: √9 = 3';
 
   @override
-  String get opTipCbrt => 'Cube root: ∛8 = 2';
+  String get opTipCbrt => 'Pierwiastek sześcienny: ∛8 = 2';
 
   @override
-  String get opTipFactorial => 'Factorial: 4! = 4 × 3 × 2 × 1 = 24';
+  String get opTipFactorial => 'Silnia: 4! = 4 × 3 × 2 × 1 = 24';
 
   @override
-  String get opTipPower => 'Power (exponent): 2 ** 3 = 8';
+  String get opTipPower => 'Potęga: 2 ** 3 = 8';
 
   @override
   String get opTipAbs =>
-      'Absolute value (modulus): |−5| = 5. One bar opens, the next closes';
+      'Wartość bezwzględna (moduł): |−5| = 5. Pierwsza kreska otwiera, następna zamyka';
 
   @override
   String get opTipFloorOpen =>
-      'Floor, opening: ⌊x⌋ is the largest integer not above x';
+      'Podłoga, otwarcie: ⌊x⌋ to największa liczba całkowita nie większa od x';
 
   @override
-  String get opTipFloorClose => 'Floor, closing';
+  String get opTipFloorClose => 'Podłoga, zamknięcie';
 
   @override
   String get opTipCeilOpen =>
-      'Ceiling, opening: ⌈x⌉ is the smallest integer not below x';
+      'Sufit, otwarcie: ⌈x⌉ to najmniejsza liczba całkowita nie mniejsza od x';
 
   @override
-  String get opTipCeilClose => 'Ceiling, closing';
+  String get opTipCeilClose => 'Sufit, zamknięcie';
 
   @override
-  String get opTipEquals => 'Equals sign: both sides must give the same result';
+  String get opTipEquals =>
+      'Znak równości: obie strony muszą dać ten sam wynik';
 
   @override
-  String get gameTileHint => 'Drag to move · tap to remove';
+  String get gameTileHint => 'Przeciągnij, aby przesunąć · dotknij, aby usunąć';
 
   @override
   String get firebaseInitError =>
-      'Could not connect to Firebase. Check the project configuration (flutterfire configure) and your internet connection.';
+      'Nie udało się połączyć z Firebase. Sprawdź konfigurację projektu (flutterfire configure) i połączenie z internetem.';
 
   @override
   String get gameStartHint =>
-      'Tap an operator below, then tap a gap between the digits (or drag the piece there).';
+      'Dotknij znaku poniżej, a potem przerwy między cyframi (albo przeciągnij tam element).';
 
   @override
   String get gameWrongKeep =>
-      'Your pieces are still there. Adjust them and check again.';
+      'Twoje elementy nadal tam są. Popraw je i sprawdź jeszcze raz.';
 
   @override
-  String get gameSeeGarden => 'See my garden';
+  String get gameSeeGarden => 'Zobacz mój ogród';
 
   @override
-  String get gameCorrectTitle => 'Well done!';
+  String get gameCorrectTitle => 'Brawo!';
 
   @override
   String get helpRule5 =>
-      '× and ÷ come before + and −. √, ∛ and ! apply only to the number next to them, and a minus sign only to what follows it, unless there are parentheses.';
+      '× i ÷ wykonuje się przed + i −. √, ∛ i ! dotyczą tylko liczby obok, a minus tylko tego, co po nim następuje, chyba że są nawiasy.';
 
   @override
   String get errMisplacedFactorial =>
-      'The factorial (!) goes right after a number or a closing parenthesis, like 3!.';
+      'Silnia (!) stoi zaraz po liczbie lub nawiasie zamykającym, np. 3!.';
 
   @override
   String errMissingOperand(String symbol) {
-    return 'A number is missing before $symbol.';
+    return 'Brakuje liczby przed $symbol.';
   }
 
   @override
-  String get titleGuest => 'Play without an account';
+  String get titleGuest => 'Graj bez konta';
 
   @override
   String get guestError =>
-      'Could not start a guest session. Check your connection and try again.';
+      'Nie udało się rozpocząć sesji gościa. Sprawdź połączenie i spróbuj ponownie.';
 
   @override
-  String get settingsGuestLabel => 'Guest account';
+  String get settingsGuestLabel => 'Konto gościa';
 
   @override
   String get settingsGuestNotice =>
-      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+      'Grasz jako gość. Twoje postępy są powiązane z sesją na tym urządzeniu: jeśli się wylogujesz lub wyczyścisz dane aplikacji, przepadną na zawsze. Załóż konto, aby je zachować i grać wszędzie.';
 
   @override
-  String get settingsLinkEmail => 'Save with email';
+  String get settingsLinkEmail => 'Zapisz przez e-mail';
 
   @override
-  String get settingsLinkGoogle => 'Save with Google';
+  String get settingsLinkGoogle => 'Zapisz przez Google';
 
   @override
-  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+  String get settingsGuestSignOutTitle => 'Wylogować się z konta gościa?';
 
   @override
   String get settingsGuestSignOutBody =>
-      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+      'Postępy gościa przepadną i nie da się ich odzyskać. Jeśli chcesz je zachować, najpierw zapisz je na koncie.';
 
   @override
-  String get settingsSignOutAnyway => 'Sign out anyway';
+  String get settingsSignOutAnyway => 'Wyloguj mimo to';
 
   @override
-  String get linkEmailTitle => 'Save your progress';
+  String get linkEmailTitle => 'Zapisz swoje postępy';
 
   @override
   String get linkEmailIntro =>
-      'Create an account with your email to keep everything you have done so far.';
+      'Załóż konto z użyciem e-maila, aby zachować wszystko, co do tej pory zdobyto w grze.';
 
   @override
-  String get authEmailLabel => 'Email';
+  String get authEmailLabel => 'E-mail';
 
   @override
-  String get authPasswordLabel => 'Password';
+  String get authPasswordLabel => 'Hasło';
 
   @override
-  String get authConfirmPasswordLabel => 'Confirm password';
+  String get authConfirmPasswordLabel => 'Powtórz hasło';
 
   @override
-  String get linkEmailSubmit => 'Save account';
+  String get linkEmailSubmit => 'Zapisz konto';
 
   @override
-  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+  String get linkSuccess => 'Gotowe! Twoje postępy są zapisane na koncie.';
 
   @override
   String get linkErrorWeakPassword =>
-      'The password is too weak. Use at least 6 characters.';
+      'Hasło jest za słabe. Użyj co najmniej 6 znaków.';
 
   @override
   String get linkErrorEmailInUse =>
-      'That email already has an account. Sign out and sign in with it, or use another email.';
+      'Ten adres e-mail ma już konto. Wyloguj się i zaloguj nim albo użyj innego adresu.';
 
   @override
-  String get linkErrorInvalidEmail => 'That email address is not valid.';
+  String get linkErrorInvalidEmail => 'Ten adres e-mail jest nieprawidłowy.';
 
   @override
-  String get linkErrorMismatch => 'The passwords do not match.';
+  String get linkErrorMismatch => 'Hasła nie są takie same.';
 
   @override
   String get linkErrorGeneric =>
-      'Could not save your account. Check your connection and try again.';
+      'Nie udało się zapisać konta. Sprawdź połączenie i spróbuj ponownie.';
 
   @override
   String get linkGoogleInUse =>
-      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+      'To konto Google ma już własne postępy. Wyloguj się i zaloguj nim albo użyj innego konta.';
 
   @override
   String propertyGardenName(int number) {
-    return 'Garden $number';
+    return 'Ogród $number';
   }
 
   @override
   String propertyFarmName(int number) {
-    return 'Farm $number';
+    return 'Farma $number';
   }
 
   @override
-  String get propertyStatusInProgress => 'In progress';
+  String get propertyStatusInProgress => 'W trakcie';
 
   @override
-  String get propertyStatusCompleted => 'Complete';
+  String get propertyStatusCompleted => 'Ukończone';
 
   @override
-  String get propertyMenuTitle => 'My properties';
+  String get propertyMenuTitle => 'Moje miejsca';
 
   @override
   String propertySpotsFilled(int filled, int capacity) {
-    return '$filled of $capacity spots filled';
+    return 'Zajęte miejsca: $filled z $capacity';
   }
 
   @override
   String propertyVisitingNote(String visited, String current) {
-    return 'You are visiting $visited. Your rewards keep going to $current.';
+    return 'Odwiedzasz: $visited. Nagrody nadal trafiają do: $current.';
   }
 
   @override
   String propertyBackTo(String name) {
-    return 'Back to $name';
+    return 'Wróć do: $name';
   }
 
   @override
-  String get propertyAllDoneTitle => 'All your spaces are complete!';
+  String get propertyAllDoneTitle => 'Wszystkie Twoje miejsca są ukończone!';
 
   @override
   String get propertyAllDoneBody =>
-      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+      'Rozbuduj swój świat, aby dalej zdobywać nagrody. Ukończone miejsca zostają tutaj, możesz je odwiedzać.';
 
   @override
-  String get propertyExpandButton => 'Expand my world';
+  String get propertyExpandButton => 'Rozbuduj mój świat';
 
   @override
-  String get expansionTitle => 'A new space!';
+  String get expansionTitle => 'Nowe miejsce!';
 
   @override
   String get expansionBody =>
-      'Your space is complete! Choose what to create next.';
+      'Twoje miejsce jest ukończone! Wybierz, co stworzyć dalej.';
 
   @override
   String expansionCreateGarden(int number) {
-    return 'Create Garden $number';
+    return 'Stwórz ogród $number';
   }
 
   @override
   String expansionCreateFarm(int number) {
-    return 'Create Farm $number';
+    return 'Stwórz farmę $number';
   }
 
   @override
   String get expansionError =>
-      'Could not create the new space. Check your connection and try again.';
+      'Nie udało się stworzyć nowego miejsca. Sprawdź połączenie i spróbuj ponownie.';
 
   @override
-  String get animalChicken => 'Chicken';
+  String get animalChicken => 'Kura';
 
   @override
-  String get animalDuck => 'Duck';
+  String get animalDuck => 'Kaczka';
 
   @override
-  String get animalRabbit => 'Rabbit';
+  String get animalRabbit => 'Królik';
 
   @override
-  String get animalCat => 'Cat';
+  String get animalCat => 'Kot';
 
   @override
-  String get animalSheep => 'Sheep';
+  String get animalSheep => 'Owca';
 
   @override
-  String get animalPig => 'Pig';
+  String get animalPig => 'Świnia';
 
   @override
-  String get animalCow => 'Cow';
+  String get animalCow => 'Krowa';
 
   @override
-  String get animalPickerTitle => 'Choose your new animal!';
+  String get animalPickerTitle => 'Wybierz nowe zwierzątko!';
 
   @override
-  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+  String get animalPickerBody =>
+      'Udało się! Wybierz, kto dołączy do Twojej farmy.';
 
   @override
-  String get animalSurprise => 'Surprise!';
+  String get animalSurprise => 'Niespodzianka!';
 
   @override
   String animalLocked(int count) {
-    return 'Unlocks with $count animals';
+    return 'Odblokuje się przy liczbie zwierząt: $count';
   }
 
   @override
   String animalNameTitle(String species) {
-    return 'New friend: $species';
+    return 'Nowy przyjaciel: $species';
   }
 
   @override
-  String get animalNameLabel => 'Name';
+  String get animalNameLabel => 'Imię';
 
   @override
-  String get animalNewName => 'Another name';
+  String get animalNewName => 'Inne imię';
 
   @override
-  String get animalBack => 'Back';
+  String get animalBack => 'Wstecz';
 
   @override
-  String get animalConfirm => 'Add to my farm';
+  String get animalConfirm => 'Dodaj do farmy';
 
   @override
   String farmViewLabel(int count) {
-    return 'Farm with $count animals';
+    return 'Farma, liczba zwierząt: $count';
   }
 
   @override
-  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+  String get farmEmptyHint => 'Twoja farma czeka na pierwsze zwierzątko!';
 
   @override
   String rewardAnimalJoined(String name) {
-    return 'Correct! $name joined your farm.';
+    return 'Dobrze! $name dołącza do Twojej farmy.';
   }
 
   @override
-  String get gameSeeFarm => 'See my farm';
+  String get gameSeeFarm => 'Zobacz moją farmę';
 
   @override
-  String get profileTitle => 'My profile';
+  String get profileTitle => 'Mój profil';
 
   @override
-  String get profileNameLabel => 'Player name';
+  String get profileNameLabel => 'Nazwa gracza';
 
   @override
-  String get profileNameEmpty => 'Choose a name.';
+  String get profileNameEmpty => 'Wybierz nazwę.';
 
   @override
-  String get profileSave => 'Save';
+  String get profileSave => 'Zapisz';
 
   @override
-  String get profileSaved => 'Profile saved!';
+  String get profileSaved => 'Profil zapisany!';
 
   @override
   String get profileSaveError =>
-      'Could not save your profile. Check your connection and try again.';
+      'Nie udało się zapisać profilu. Sprawdź połączenie i spróbuj ponownie.';
 
   @override
-  String get profileRandom => 'Surprise me';
+  String get profileRandom => 'Zaskocz mnie';
 
   @override
-  String get profileTabSkin => 'Skin';
+  String get profileTabSkin => 'Skóra';
 
   @override
-  String get profileTabHair => 'Hair';
+  String get profileTabHair => 'Włosy';
 
   @override
-  String get profileTabEyes => 'Eyes';
+  String get profileTabEyes => 'Oczy';
 
   @override
-  String get profileTabMouth => 'Mouth';
+  String get profileTabMouth => 'Usta';
 
   @override
-  String get profileTabClothes => 'Clothes';
+  String get profileTabClothes => 'Ubranie';
 
   @override
-  String get profileTabExtras => 'Extras';
+  String get profileTabExtras => 'Dodatki';
 
   @override
-  String get profileStyle => 'Style';
+  String get profileStyle => 'Styl';
 
   @override
-  String get profileColor => 'Color';
+  String get profileColor => 'Kolor';
 
   @override
-  String get profileFace => 'Face shape';
+  String get profileFace => 'Kształt twarzy';
 
   @override
-  String get profileGlasses => 'Glasses';
+  String get profileGlasses => 'Okulary';
 
   @override
-  String get profileHat => 'Head accessory';
+  String get profileHat => 'Nakrycie głowy';
 
   @override
-  String get profileEarrings => 'Gold earrings';
+  String get profileEarrings => 'Złote kolczyki';
 
   @override
-  String get profileNecklace => 'Gold necklace';
+  String get profileNecklace => 'Złoty naszyjnik';
 
   @override
-  String get profilePromptTitle => 'Create your character!';
+  String get profilePromptTitle => 'Stwórz swoją postać!';
 
   @override
   String get profilePromptBody =>
-      'Choose how your player looks. It will appear in the ranking and on your profile.';
+      'Wybierz, jak ma wyglądać Twój gracz. Pojawi się w rankingu i w Twoim profilu.';
 
   @override
-  String get profilePromptCreate => 'Create now';
+  String get profilePromptCreate => 'Stwórz teraz';
 
   @override
-  String get profilePromptLater => 'Later';
+  String get profilePromptLater => 'Później';
 
   @override
-  String get profileBeard => 'Facial hair';
+  String get profileBeard => 'Zarost';
 
   @override
-  String get profileBlush => 'Rosy cheeks';
+  String get profileBlush => 'Rumiane policzki';
+
+  @override
+  String get navRanking => 'Ranking';
+
+  @override
+  String get rankingTitle => 'Najlepsi gracze';
+
+  @override
+  String get rankingRefresh => 'Odśwież';
+
+  @override
+  String get rankingEmpty => 'Nikt jeszcze nie ma punktów. Bądź pierwszy!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points pkt';
+  }
+
+  @override
+  String get rankingYou => 'ty';
+
+  @override
+  String get rankingGuest => 'Gość';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Twoje miejsce: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Rozwiąż liczbę, aby wejść do rankingu!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, punkty: $points';
+  }
+
+  @override
+  String get aboutTitle => 'O autorce';
+
+  @override
+  String get aboutIntro =>
+      'Cześć! Nazywam się Gabriela Aya Tiba i studiuję informatykę na Federalnym Uniwersytecie w São Carlos (UFSCar), w kampusie Sorocaba.';
+
+  @override
+  String get aboutProject =>
+      'Ten projekt powstał na zajęcia z programowania urządzeń mobilnych, prowadzone przez profesora José de Oliveira Guimarães.';
+
+  @override
+  String get aboutEmplake =>
+      'Aplikację Emplake stworzył pierwotnie profesor Walter Alexandre Carnielli, a jego praca była podstawą tego projektu.';
+
+  @override
+  String get aboutHope => 'Mam nadzieję, że Ci się spodoba! 💜';
+
+  @override
+  String get aboutFindMe => 'Gdzie mnie znaleźć:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'E-mail';
+
+  @override
+  String get helpFarmTitle => 'Twoja farma';
+
+  @override
+  String get helpFarmBody =>
+      'Gdy ogród jest pełny, możesz stworzyć nowy ogród lub farmę. Na farmie za każdą rozwiązaną liczbę wybierasz zwierzątko, które do niej dołączy.';
+
+  @override
+  String get helpProfileTitle => 'Twój profil';
+
+  @override
+  String get helpProfileBody =>
+      'Dotknij swojej postaci u góry ekranu, aby wybrać nazwę i zaprojektować wygląd gracza.';
+
+  @override
+  String get helpRankingTitle => 'Ranking';
+
+  @override
+  String get helpRankingBody =>
+      'Zakładka Ranking pokazuje graczy z największą liczbą punktów. Każda poprawna odpowiedź dodaje punkty, a gracze z taką samą liczbą punktów zajmują to samo miejsce. Inni widzą tylko nazwę, postać i punkty.';
+
+  @override
+  String get whatsNewTitle => 'Co nowego!';
+
+  @override
+  String get whatsNewIntro => 'NumBloom urósł. Oto, co się zmieniło:';
+
+  @override
+  String get whatsNewFarm =>
+      'Farmy: gdy ogród jest pełny, stwórz nowy ogród lub farmę i zbieraj zwierzątka.';
+
+  @override
+  String get whatsNewRanking =>
+      'Ranking: zobacz najlepszych graczy w nowej zakładce Ranking.';
+
+  @override
+  String get whatsNewProfile =>
+      'Profil: wybierz nazwę i stwórz swoją postać. Dotknij jej u góry ekranu.';
+
+  @override
+  String get whatsNewLanguages => '23 języki do wyboru w Ustawieniach.';
+
+  @override
+  String get whatsNewAbout =>
+      'O autorce: poznaj osobę, która stworzyła grę, w Pomocy.';
+
+  @override
+  String get whatsNewButton => 'Gramy!';
 }

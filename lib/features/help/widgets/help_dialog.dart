@@ -13,6 +13,7 @@ import '../../../shared/widgets/pixel_box.dart';
 import '../../../shared/widgets/pixel_button.dart';
 import '../../../shared/widgets/pixel_dialog.dart';
 import '../../../shared/widgets/pixel_sprite.dart';
+import 'about_developer.dart';
 
 /// Ajuda "Como jogar" (aberta pelo botão "?" da barra de navegação):
 /// objetivo com exemplo visual, passos numerados, operadores por nível,
@@ -195,6 +196,29 @@ class HelpDialog extends StatelessWidget {
             title: l.helpGardenTitle,
             child: Text(l.helpGardenBody),
           ),
+          
+          const SizedBox(height: 14),
+          _Section(
+            icon: Sprites.sunflower,
+            title: l.helpFarmTitle,
+            child: Text(l.helpFarmBody),
+          ),
+          const SizedBox(height: 14),
+          _Section(
+            icon: Sprites.daisy,
+            title: l.helpProfileTitle,
+            child: Text(l.helpProfileBody),
+          ),
+          const SizedBox(height: 14),
+          _Section(
+            icon: Sprites.trophy.recolor({'#': px.action}),
+            title: l.helpRankingTitle,
+            child: Text(l.helpRankingBody),
+          ),
+          const SizedBox(height: 20),
+          const Divider(),
+          const SizedBox(height: 12),
+          const AboutDeveloper(),
         ],
       ),
     );

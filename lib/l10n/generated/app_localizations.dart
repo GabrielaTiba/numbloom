@@ -1489,6 +1489,198 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Rosy cheeks'**
   String get profileBlush;
+
+  /// No description provided for @navRanking.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking'**
+  String get navRanking;
+
+  /// No description provided for @rankingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Top players'**
+  String get rankingTitle;
+
+  /// No description provided for @rankingRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh'**
+  String get rankingRefresh;
+
+  /// No description provided for @rankingEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody has points yet. Be the first!'**
+  String get rankingEmpty;
+
+  /// No description provided for @rankingPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'{points} points'**
+  String rankingPoints(int points);
+
+  /// No description provided for @rankingYou.
+  ///
+  /// In en, this message translates to:
+  /// **'you'**
+  String get rankingYou;
+
+  /// No description provided for @rankingGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest'**
+  String get rankingGuest;
+
+  /// No description provided for @rankingYourPosition.
+  ///
+  /// In en, this message translates to:
+  /// **'Your position: {position}'**
+  String rankingYourPosition(int position);
+
+  /// No description provided for @rankingJoinHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Solve a number to join the ranking!'**
+  String get rankingJoinHint;
+
+  /// No description provided for @rankingRowLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{position}. {name}, {points} points'**
+  String rankingRowLabel(int position, String name, int points);
+
+  /// No description provided for @aboutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About the developer'**
+  String get aboutTitle;
+
+  /// No description provided for @aboutIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi! My name is Gabriela Aya Tiba and I am a Computer Science student at the Federal University of São Carlos (UFSCar), Sorocaba campus.'**
+  String get aboutIntro;
+
+  /// No description provided for @aboutProject.
+  ///
+  /// In en, this message translates to:
+  /// **'This project was developed for the Mobile Device Development course, taught by Professor José de Oliveira Guimarães.'**
+  String get aboutProject;
+
+  /// No description provided for @aboutEmplake.
+  ///
+  /// In en, this message translates to:
+  /// **'The Emplake app was originally created by Professor Walter Alexandre Carnielli, and his work was the basis for this project.'**
+  String get aboutEmplake;
+
+  /// No description provided for @aboutHope.
+  ///
+  /// In en, this message translates to:
+  /// **'I hope you like it! 💜'**
+  String get aboutHope;
+
+  /// No description provided for @aboutFindMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Where to find me:'**
+  String get aboutFindMe;
+
+  /// No description provided for @aboutGithub.
+  ///
+  /// In en, this message translates to:
+  /// **'GitHub'**
+  String get aboutGithub;
+
+  /// No description provided for @aboutEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'E-mail'**
+  String get aboutEmail;
+
+  /// No description provided for @helpFarmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your farm'**
+  String get helpFarmTitle;
+
+  /// No description provided for @helpFarmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'When a garden is full, you can create a new garden or a farm. On a farm, every solved number lets you choose an animal to join it.'**
+  String get helpFarmBody;
+
+  /// No description provided for @helpProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile'**
+  String get helpProfileTitle;
+
+  /// No description provided for @helpProfileBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap your character at the top of the screen to choose a name and design how your player looks.'**
+  String get helpProfileBody;
+
+  /// No description provided for @helpRankingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking'**
+  String get helpRankingTitle;
+
+  /// No description provided for @helpRankingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The Ranking tab shows the players with the most points. Every correct answer adds points, and players with the same points share the same position. Only name, character and points are shown to others.'**
+  String get helpRankingBody;
+
+  /// No description provided for @whatsNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What\'s new!'**
+  String get whatsNewTitle;
+
+  /// No description provided for @whatsNewIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'NumBloom just got bigger. Here is what changed:'**
+  String get whatsNewIntro;
+
+  /// No description provided for @whatsNewFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'Farms: when a garden is full, create a new garden or a farm and collect animals.'**
+  String get whatsNewFarm;
+
+  /// No description provided for @whatsNewRanking.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking: see the top players in the new Ranking tab.'**
+  String get whatsNewRanking;
+
+  /// No description provided for @whatsNewProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile: choose a name and create your character. Tap it at the top of the screen.'**
+  String get whatsNewProfile;
+
+  /// No description provided for @whatsNewLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'23 languages to choose from in Settings.'**
+  String get whatsNewLanguages;
+
+  /// No description provided for @whatsNewAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About the developer: meet the person behind the game in Help.'**
+  String get whatsNewAbout;
+
+  /// No description provided for @whatsNewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s play!'**
+  String get whatsNewButton;
 }
 
 class _AppLocalizationsDelegate

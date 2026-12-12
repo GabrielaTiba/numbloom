@@ -16,12 +16,29 @@ class AvatarComposer {
   static const int rows = 26;
 
   static final Map<AvatarConfig, PixelSprite> _cache = {};
+  static final Map<AvatarConfig, PixelSprite> _blinkCache = {};
 
-  static PixelSprite compose(AvatarConfig config) {
-    final hit = _cache[config];
+  /// [blink] = olhos fechados (animação do pop-up de acerto).
+  static PixelSprite compose(AvatarConfig config, {bool blink = false}) {
+    final cache = blink ? _blinkCache : _cache;
+    final hit = cache[config];
     if (hit != null) return hit;
-    if (_cache.length > 300) _cache.clear();
-    return _cache[config] = _build(config);
+    if (cache.length > 300) cache.clear();
+    return cache[config] = _build(config, blink);
+  }
+
+  /// Olho fechado: mantém só a linha de baixo da camada dos olhos, toda escura.
+  static List<String> _closedEyes(List<String> layer) {
+    var last = -1;
+    for (var y = 0; y < layer.length; y++) {
+      if (layer[y].replaceAll('.', '').isNotEmpty) last = y;
+    }
+    return [
+      for (var y = 0; y < layer.length; y++)
+        y == last
+            ? layer[y].replaceAll(RegExp(r'[^.]'), 'K')
+            : '.' * layer[y].length,
+    ];
   }
 
   static Map<String, Color> _roles(AvatarConfig c) {
@@ -59,7 +76,7 @@ class AvatarComposer {
     };
   }
 
-  static PixelSprite _build(AvatarConfig c) {
+  static PixelSprite _build(AvatarConfig c, bool blink) {
     final roles = _roles(c);
     final grid = List.generate(rows, (_) => List<Color?>.filled(cols, null));
 
@@ -83,7 +100,7 @@ class AvatarComposer {
     lay(AvatarParts.beard[c.beard]);
     if (c.blush) lay(AvatarParts.blush);
     lay(AvatarParts.mouth[c.mouth]);
-    lay(AvatarParts.eyes[c.eyes]);
+    lay(blink ? _closedEyes(AvatarParts.eyes[c.eyes]) : AvatarParts.eyes[c.eyes]);
     if (c.glasses == 0) lay(AvatarParts.brows);
     lay(AvatarParts.hairFront[c.hair]);
     lay(AvatarParts.glasses[c.glasses]);

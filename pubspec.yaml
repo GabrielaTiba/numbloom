@@ -16,6 +16,8 @@ dependencies:
     sdk: flutter
   intl: any
 
+  url_launcher: any
+
   # Firebase (plano Spark)
   firebase_core: any
   firebase_auth: any

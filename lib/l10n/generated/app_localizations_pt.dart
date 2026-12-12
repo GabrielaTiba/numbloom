@@ -768,4 +768,116 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get profileBlush => 'Bochechas rosadas';
+
+  @override
+  String get navRanking => 'Ranking';
+
+  @override
+  String get rankingTitle => 'Melhores jogadores';
+
+  @override
+  String get rankingRefresh => 'Atualizar';
+
+  @override
+  String get rankingEmpty => 'Ninguém tem pontos ainda. Seja o primeiro!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points pontos';
+  }
+
+  @override
+  String get rankingYou => 'você';
+
+  @override
+  String get rankingGuest => 'Visitante';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Sua posição: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Resolva um número para entrar no ranking!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$positionº lugar: $name, $points pontos';
+  }
+
+  @override
+  String get aboutTitle => 'Sobre a desenvolvedora';
+
+  @override
+  String get aboutIntro =>
+      'Oie! Meu nome é Gabriela Aya Tiba e sou estudante do curso de Ciência da Computação na Universidade Federal de São Carlos (UFSCar), campus Sorocaba.';
+
+  @override
+  String get aboutProject =>
+      'Este projeto foi desenvolvido como parte de um trabalho para a disciplina de Desenvolvimento de Dispositivos Móveis, ministrada pelo professor José de Oliveira Guimarães.';
+
+  @override
+  String get aboutEmplake =>
+      'O aplicativo Emplake foi originalmente criado pelo professor Walter Alexandre Carnielli, e seu trabalho serviu como base para o desenvolvimento deste projeto.';
+
+  @override
+  String get aboutHope => 'Espero que gostem! 💜';
+
+  @override
+  String get aboutFindMe => 'Onde me encontrar:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'E-mail';
+
+  @override
+  String get helpFarmTitle => 'Sua fazenda';
+
+  @override
+  String get helpFarmBody =>
+      'Quando um jardim fica cheio, você pode criar um novo jardim ou uma fazenda. Na fazenda, cada número resolvido deixa você escolher um animal para morar nela.';
+
+  @override
+  String get helpProfileTitle => 'Seu perfil';
+
+  @override
+  String get helpProfileBody =>
+      'Toque no seu personagem no alto da tela para escolher um nome e montar o visual do seu jogador.';
+
+  @override
+  String get helpRankingTitle => 'Ranking';
+
+  @override
+  String get helpRankingBody =>
+      'A aba Ranking mostra os jogadores com mais pontos. Cada acerto soma pontos, e quem tem a mesma pontuação divide a mesma posição. Só o nome, o personagem e os pontos aparecem para os outros.';
+
+  @override
+  String get whatsNewTitle => 'Novidades!';
+
+  @override
+  String get whatsNewIntro => 'O NumBloom cresceu. Veja o que mudou:';
+
+  @override
+  String get whatsNewFarm =>
+      'Fazendas: quando um jardim fica cheio, crie um novo jardim ou uma fazenda e junte animais.';
+
+  @override
+  String get whatsNewRanking =>
+      'Ranking: veja os melhores jogadores na nova aba Ranking.';
+
+  @override
+  String get whatsNewProfile =>
+      'Perfil: escolha um nome e crie seu personagem. Toque nele no alto da tela.';
+
+  @override
+  String get whatsNewLanguages => '23 idiomas para escolher nas Configurações.';
+
+  @override
+  String get whatsNewAbout =>
+      'Sobre a desenvolvedora: conheça quem fez o jogo, na Ajuda.';
+
+  @override
+  String get whatsNewButton => 'Vamos jogar!';
 }

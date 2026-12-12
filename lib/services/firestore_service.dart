@@ -176,7 +176,7 @@ class FirestoreProgressRepository implements ProgressRepository {
 
   @override
   Future<void> saveSolution(String uid, SolutionRecord r,
-      {PropertyReward? reward}) async {
+      {PropertyReward? reward, int? publicScore, bool isGuest = false}) async {
     final userRef = _user(uid);
     final solutionRef =
         userRef.collection('solutions').doc('${r.level.name}_${r.number}');
@@ -203,6 +203,19 @@ class FirestoreProgressRepository implements ProgressRepository {
           'animals': FieldValue.arrayUnion([reward.animal!.toMap()]),
       });
     }
+
+    if (publicScore != null) {
+      batch.set(
+        _db.collection('publicProfiles').doc(uid),
+        {
+          'score': publicScore,
+          'isGuest': isGuest,
+          'updatedAt': FieldValue.serverTimestamp(),
+        },
+        SetOptions(merge: true),
+      );
+    }
+
     batch.set(solutionRef, {
       'number': r.number,
       'level': r.level.name,

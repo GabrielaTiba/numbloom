@@ -14,16 +14,20 @@ class AvatarView extends StatelessWidget {
     required this.config,
     this.pixelSize = 4,
     this.semanticLabel,
+    this.blink = false,
   });
 
   final AvatarConfig config;
   final double pixelSize;
   final String? semanticLabel;
 
+  /// Olhos fechados (animação do pop-up de acerto).
+  final bool blink;
+
   @override
   Widget build(BuildContext context) {
     return PixelSpriteWidget(
-      sprite: AvatarComposer.compose(config),
+      sprite: AvatarComposer.compose(config, blink: blink),
       pixelSize: pixelSize,
       alignment: Alignment.center,
       semanticLabel: semanticLabel,

@@ -12,6 +12,7 @@ class AppRoutes {
   static const game = '/game';
   static const progress = '/progress';
   static const settings = '/settings';
+  static const ranking = '/ranking';
 
   // Fora das abas (abre por cima, com botão de voltar)
   static const profile = '/profile';
@@ -25,5 +26,5 @@ class AppRoutes {
   };
 
   /// Ordem das abas na barra (o índice 3, Ajuda, abre um diálogo).
-  static const tabPaths = [game, progress, settings];
+  static const tabPaths = [game, progress, ranking, settings];
 }
