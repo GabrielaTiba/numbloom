@@ -12,6 +12,8 @@ import '../../../shared/widgets/bloom_loader.dart';
 import '../../../shared/widgets/pixel_button.dart';
 import '../../../shared/widgets/pixel_dialog.dart';
 import '../../../shared/widgets/pixel_sprite.dart';
+import '../../../models/avatar_config.dart';
+import '../../profile/widgets/avatar_view.dart';
 
 /// Reação ao ACERTO: uma janela no centro da tela, com uma flor que desabrocha,
 /// os pontos ganhos e a fórmula. Só fecha quando o jogador escolhe o que fazer,
@@ -22,7 +24,15 @@ class SuccessDialog extends ConsumerWidget {
     required this.onNext,
     required this.onSeeGarden,
     required this.onRetrySave,
+    this.rewardMessage,
+    this.seeLabel,
   });
+
+  /// Texto da recompensa (se nulo, usa a mensagem do jardim).
+  final String? rewardMessage;
+
+  /// Texto do botão que abre a propriedade (se nulo, "Ver meu jardim").
+  final String? seeLabel;
 
   final VoidCallback onNext;
   final VoidCallback onSeeGarden;
@@ -51,7 +61,7 @@ class SuccessDialog extends ConsumerWidget {
     } else {
       actions = [
         PixelButton(
-          label: l.gameSeeGarden,
+          label: seeLabel ?? l.gameSeeGarden,
           variant: PixelButtonVariant.secondary,
           onPressed: () {
             Navigator.of(context).pop();
@@ -71,6 +81,7 @@ class SuccessDialog extends ConsumerWidget {
     return PixelDialog(
       title: l.gameCorrectTitle,
       maxWidth: 480,
+      actionsAlignment: WrapAlignment.center,
       actions: actions,
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -79,7 +90,7 @@ class SuccessDialog extends ConsumerWidget {
           const _Bloom(),
           const SizedBox(height: 8),
           Text(
-            l.resultCorrect,
+            rewardMessage ?? l.resultCorrect,
             textAlign: TextAlign.center,
             style: theme.textTheme.titleMedium?.copyWith(color: px.ink),
           ),
@@ -112,61 +123,112 @@ class SuccessDialog extends ConsumerWidget {
   }
 }
 
-/// Flor que desabrocha com brilhos em volta.
 class _Bloom extends StatelessWidget {
   const _Bloom();
 
-  static const _spots = [
-    Offset(10, 14),
-    Offset(130, 8),
-    Offset(0, 66),
-    Offset(140, 62),
-    Offset(34, 0),
-    Offset(106, 0),
+  @override
+  Widget build(BuildContext context) {
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 1000),
+      curve: Curves.elasticOut,
+      builder: (context, v, child) => Transform.scale(
+        scale: v,
+        alignment: Alignment.bottomCenter,
+        child: child,
+      ),
+      child: const _Celebration(),
+    );
+  }
+}
+
+class _Celebration extends StatefulWidget {
+  const _Celebration();
+
+  @override
+  State<_Celebration> createState() => _CelebrationState();
+}
+
+class _CelebrationState extends State<_Celebration>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 3200),
+  )..repeat();
+
+  static const _stars = [
+    (Offset(6, 24), 0.0),
+    (Offset(176, 14), 0.2),
+    (Offset(0, 104), 0.45),
+    (Offset(182, 100), 0.65),
+    (Offset(46, 0), 0.8),
+    (Offset(142, 0), 0.35),
   ];
 
   @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    // Quem pediu menos movimento no sistema vê a cena parada.
+    final still = MediaQuery.of(context).disableAnimations;
+
     return SizedBox(
-      width: 160,
-      height: 130,
-      child: Stack(
-        alignment: Alignment.bottomCenter,
-        children: [
-          for (var i = 0; i < _spots.length; i++)
-            Positioned(
-              left: _spots[i].dx,
-              top: _spots[i].dy,
-              child: TweenAnimationBuilder<double>(
-                tween: Tween(begin: 0, end: 1),
-                duration: Duration(milliseconds: 500 + i * 180),
-                curve: Curves.easeOutBack,
-                builder: (context, v, child) => Opacity(
-                  opacity: math.min(1.0, math.max(0.0, v)),
-                  child: Transform.scale(scale: v, child: child),
+      width: 210,
+      height: 200,
+      child: AnimatedBuilder(
+        animation: _c,
+        builder: (context, _) {
+          final t = still ? 0.0 : _c.value;
+          final blink = t > 0.86 && t < 0.93; // pisca uma vez por volta
+          final bob = math.sin(t * 2 * math.pi) * 3; // balanço suave
+          final hop = math.sin(t * 4 * math.pi).abs() * 10; // pulinho da flor
+          return Stack(
+            children: [
+              for (final (pos, phase) in _stars)
+                Positioned(
+                  left: pos.dx,
+                  top: pos.dy,
+                  child: Transform.scale(
+                    scale: 0.4 +
+                        0.8 * (0.5 + 0.5 * math.sin((t + phase) * 2 * math.pi)),
+                    child: const PixelSpriteWidget(
+                      sprite: Sprites.sparkle,
+                      size: 20,
+                      alignment: Alignment.center,
+                    ),
+                  ),
                 ),
-                child: const PixelSpriteWidget(
-                    sprite: Sprites.sparkle,
-                    size: 20,
-                    alignment: Alignment.center),
+              Positioned(
+                bottom: 0,
+                left: 24,
+                child: Transform.translate(
+                  offset: Offset(0, bob),
+                  child: AvatarView(
+                    config: AvatarConfig.developer,
+                    pixelSize: 6,
+                    blink: blink,
+                  ),
+                ),
               ),
-            ),
-          TweenAnimationBuilder<double>(
-            tween: Tween(begin: 0, end: 1),
-            duration: const Duration(milliseconds: 1000),
-            curve: Curves.elasticOut,
-            builder: (context, v, child) => Transform.scale(
-              scale: v,
-              alignment: Alignment.bottomCenter,
-              child: child,
-            ),
-            child: const PixelSpriteWidget(
-              sprite: Sprites.sunflower,
-              size: 110,
-              alignment: Alignment.bottomCenter,
-            ),
-          ),
-        ],
+              Positioned(
+                bottom: 2,
+                right: 16,
+                child: Transform.translate(
+                  offset: Offset(0, -hop),
+                  child: const PixelSpriteWidget(
+                    sprite: Sprites.flower,
+                    size: 52,
+                    alignment: Alignment.bottomCenter,
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
       ),
     );
   }

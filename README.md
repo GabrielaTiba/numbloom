@@ -4,7 +4,7 @@ Trabalho de **Engenharia Reversa** do aplicativo **Emplake** (prof. Walter
 Carnielli), feito em **Flutter + Firebase**, com identidade visual própria
 inspirada na atmosfera de jogos de fazenda (pixel art original).
 
-> > **Site publicado:** https://numbloom-26916.web.app
+> **Site publicado:** https://numbloom-26916.web.app
 > **Repositório:** [https://github.com/GabrielaTiba/numbloom.git](https://github.com/GabrielaTiba/numbloom.git)
 
 **Grupo:** Gabriela Aya Tiba
@@ -13,7 +13,8 @@ inspirada na atmosfera de jogos de fazenda (pixel art original).
 
 Você recebe um número de 4 dígitos. Coloque operadores entre os dígitos (na
 ordem) para que os dois lados do `=` deem o mesmo resultado. Cada acerto vale
-pontos e faz crescer o seu **jardim**.
+pontos e faz crescer o seu **jardim**. Quando um jardim fica cheio, você cria
+um novo jardim ou uma **fazenda**, onde cada acerto traz um animal.
 
 Quatro níveis, conforme o enunciado:
 
@@ -36,7 +37,7 @@ Quatro níveis, conforme o enunciado:
 | Login com `firebase_ui_auth` (e-mail/senha e Google) | `lib/features/authentication/screens/auth_pages.dart` |
 | Nomes do grupo na página de login | `lib/core/constants/app_constants.dart`, `lib/shared/widgets/credits_footer.dart` |
 | Idioma na página de login, com bandeiras | `lib/core/localization/supported_languages.dart`, `lib/shared/widgets/language_flag_button.dart` |
-| Todos os textos traduzidos (`flutter_localizations`) | `lib/l10n/app_pt.arb`, `app_en.arb` |
+| Todos os textos traduzidos (`flutter_localizations`), 23 idiomas | `lib/l10n/app_*.arb` (pt, en e mais 21), `lib/core/localization/` |
 | Barra de navegação curva (`curved_navigation_bar`) | `lib/features/shell/app_shell.dart` |
 | Configurações: claro/escuro, tamanho e tipo da fonte, cor semente | `lib/features/settings/screens/settings_screen.dart` |
 | Voltar à página em que estava (`SharedPreferences`) | `lib/services/preferences_service.dart`, `lib/core/routing/app_router.dart`, `lib/models/game_session.dart` |
@@ -46,8 +47,12 @@ Quatro níveis, conforme o enunciado:
 | Firestore com `FutureBuilder` e indicador de progresso diferente | `lib/services/firestore_service.dart`, `lib/features/game/screens/game_screen.dart`, `lib/features/progress/`, `lib/shared/widgets/bloom_loader.dart` (`loading_animation_widget`) |
 | Guardar números resolvidos e só mostrar não resolvidos | `lib/services/challenge_service.dart`, `lib/providers/game_provider.dart` |
 | Pular um número | botão "Pular" em `lib/features/game/widgets/game_board.dart` |
-| Botão de ajuda com `showDialog` | `lib/features/help/widgets/help_dialog.dart` |
+| Botão de ajuda com `showDialog` (inclui "Sobre a desenvolvedora") | `lib/features/help/widgets/help_dialog.dart`, `about_developer.dart` |
 | Responsivo (celular, tablet, computador) | `LayoutBuilder`/`MediaQuery` em login, jogo, progresso e configurações |
+| Jardins e fazendas (propriedades) | `lib/models/property_model.dart`, `lib/providers/properties_provider.dart`, `lib/features/progress/`, `lib/features/farm/` |
+| Perfil: nome e personagem em pixel art | `lib/features/profile/`, `lib/models/avatar_config.dart`, `lib/providers/profile_provider.dart` |
+| Ranking de jogadores | `lib/features/ranking/`, `lib/services/ranking_repository.dart`, `lib/providers/ranking_provider.dart` |
+| Pop-up de novidades (uma vez, para quem já jogava) | `lib/features/help/widgets/whats_new_dialog.dart`, `lib/features/shell/app_shell.dart` |
 
 ## Decisões de projeto
 
@@ -70,6 +75,16 @@ Quatro níveis, conforme o enunciado:
 - Som, música e efeitos são **sintetizados em código** (sem arquivos de áudio).
 - Os dados do jogador ficam em `users/{uid}` no Firestore (plano Spark); as
   regras (`firestore.rules`) só permitem que cada pessoa acesse os próprios.
+- O ranking lê `publicProfiles/{uid}`, um espelho público com **só** nome,
+  personagem, pontos e se é visitante (nunca e-mail). Qualquer jogador logado
+  lê; só o dono grava, e as regras validam o formato dos campos.
+- **Limitação:** a pontuação é gravada pelo próprio app. As regras impedem
+  valores inválidos, mas não impedem alguém de alterar a própria pontuação;
+  isso exigiria servidor (fora do plano Spark).
+- As traduções dos 21 idiomas novos foram feitas sem revisão de falante nativo.
+  Javanês e panjabi usam o Material do indonésio e do urdu, respectivamente
+  (o Flutter não os cobre), e o panjabi e o urdu são escritos da direita para
+  a esquerda.
 
 ## Como rodar
 
@@ -78,6 +93,13 @@ flutter pub get
 flutter gen-l10n
 flutter test
 flutter run -d chrome --web-port=5000
+```
+
+Para publicar:
+
+```bash
+flutter build web
+firebase deploy --only firestore:rules,hosting
 ```
 
 O projeto usa o Firebase `numbloom-26916` (a configuração já está em
@@ -91,8 +113,8 @@ lib/
   core/theme/       tema, paleta e sprites em pixel art
   core/routing/     go_router
   models/ services/ providers/    dados, Firestore, Riverpod
-  features/         authentication, game, progress, settings, help, shell
+  features/         authentication, game, progress, farm, profile, ranking, settings, help, shell
   shared/           widgets e animações reutilizáveis
-  l10n/             traduções (en, pt)
+  l10n/             traduções (pt, en e 21 idiomas)
 web/                ícones, manifesto e favicon
 ```

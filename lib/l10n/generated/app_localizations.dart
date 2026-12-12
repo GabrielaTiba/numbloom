@@ -5,8 +5,29 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_ar.dart';
+import 'app_localizations_bn.dart';
+import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
+import 'app_localizations_es.dart';
+import 'app_localizations_fil.dart';
+import 'app_localizations_fr.dart';
+import 'app_localizations_hi.dart';
+import 'app_localizations_id.dart';
+import 'app_localizations_it.dart';
+import 'app_localizations_ja.dart';
+import 'app_localizations_jv.dart';
+import 'app_localizations_ko.dart';
+import 'app_localizations_ml.dart';
+import 'app_localizations_pl.dart';
+import 'app_localizations_pnb.dart';
 import 'app_localizations_pt.dart';
+import 'app_localizations_ru.dart';
+import 'app_localizations_ta.dart';
+import 'app_localizations_tr.dart';
+import 'app_localizations_ur.dart';
+import 'app_localizations_vi.dart';
+import 'app_localizations_zh.dart';
 
 // ignore_for_file: type=lint
 
@@ -94,8 +115,29 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('ar'),
+    Locale('bn'),
+    Locale('de'),
     Locale('en'),
-    Locale('pt')
+    Locale('es'),
+    Locale('fil'),
+    Locale('fr'),
+    Locale('hi'),
+    Locale('id'),
+    Locale('it'),
+    Locale('ja'),
+    Locale('jv'),
+    Locale('ko'),
+    Locale('ml'),
+    Locale('pl'),
+    Locale('pnb'),
+    Locale('pt'),
+    Locale('ru'),
+    Locale('ta'),
+    Locale('tr'),
+    Locale('ur'),
+    Locale('vi'),
+    Locale('zh')
   ];
 
   /// No description provided for @appName.
@@ -943,6 +985,702 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A number is missing before {symbol}.'**
   String errMissingOperand(String symbol);
+
+  /// No description provided for @titleGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Play without an account'**
+  String get titleGuest;
+
+  /// No description provided for @guestError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not start a guest session. Check your connection and try again.'**
+  String get guestError;
+
+  /// No description provided for @settingsGuestLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest account'**
+  String get settingsGuestLabel;
+
+  /// No description provided for @settingsGuestNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.'**
+  String get settingsGuestNotice;
+
+  /// No description provided for @settingsLinkEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Save with email'**
+  String get settingsLinkEmail;
+
+  /// No description provided for @settingsLinkGoogle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save with Google'**
+  String get settingsLinkGoogle;
+
+  /// No description provided for @settingsGuestSignOutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out as a guest?'**
+  String get settingsGuestSignOutTitle;
+
+  /// No description provided for @settingsGuestSignOutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.'**
+  String get settingsGuestSignOutBody;
+
+  /// No description provided for @settingsSignOutAnyway.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out anyway'**
+  String get settingsSignOutAnyway;
+
+  /// No description provided for @linkEmailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Save your progress'**
+  String get linkEmailTitle;
+
+  /// No description provided for @linkEmailIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account with your email to keep everything you have done so far.'**
+  String get linkEmailIntro;
+
+  /// No description provided for @authEmailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get authEmailLabel;
+
+  /// No description provided for @authPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get authPasswordLabel;
+
+  /// No description provided for @authConfirmPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm password'**
+  String get authConfirmPasswordLabel;
+
+  /// No description provided for @linkEmailSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Save account'**
+  String get linkEmailSubmit;
+
+  /// No description provided for @linkSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Done! Your progress is now saved to your account.'**
+  String get linkSuccess;
+
+  /// No description provided for @linkErrorWeakPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'The password is too weak. Use at least 6 characters.'**
+  String get linkErrorWeakPassword;
+
+  /// No description provided for @linkErrorEmailInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'That email already has an account. Sign out and sign in with it, or use another email.'**
+  String get linkErrorEmailInUse;
+
+  /// No description provided for @linkErrorInvalidEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'That email address is not valid.'**
+  String get linkErrorInvalidEmail;
+
+  /// No description provided for @linkErrorMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The passwords do not match.'**
+  String get linkErrorMismatch;
+
+  /// No description provided for @linkErrorGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save your account. Check your connection and try again.'**
+  String get linkErrorGeneric;
+
+  /// No description provided for @linkGoogleInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'That Google account already has its own progress. Sign out and sign in with it, or use another account.'**
+  String get linkGoogleInUse;
+
+  /// No description provided for @propertyGardenName.
+  ///
+  /// In en, this message translates to:
+  /// **'Garden {number}'**
+  String propertyGardenName(int number);
+
+  /// No description provided for @propertyFarmName.
+  ///
+  /// In en, this message translates to:
+  /// **'Farm {number}'**
+  String propertyFarmName(int number);
+
+  /// No description provided for @propertyStatusInProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get propertyStatusInProgress;
+
+  /// No description provided for @propertyStatusCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete'**
+  String get propertyStatusCompleted;
+
+  /// No description provided for @propertyMenuTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My properties'**
+  String get propertyMenuTitle;
+
+  /// No description provided for @propertySpotsFilled.
+  ///
+  /// In en, this message translates to:
+  /// **'{filled} of {capacity} spots filled'**
+  String propertySpotsFilled(int filled, int capacity);
+
+  /// No description provided for @propertyVisitingNote.
+  ///
+  /// In en, this message translates to:
+  /// **'You are visiting {visited}. Your rewards keep going to {current}.'**
+  String propertyVisitingNote(String visited, String current);
+
+  /// No description provided for @propertyBackTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to {name}'**
+  String propertyBackTo(String name);
+
+  /// No description provided for @propertyAllDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All your spaces are complete!'**
+  String get propertyAllDoneTitle;
+
+  /// No description provided for @propertyAllDoneBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.'**
+  String get propertyAllDoneBody;
+
+  /// No description provided for @propertyExpandButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Expand my world'**
+  String get propertyExpandButton;
+
+  /// No description provided for @expansionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A new space!'**
+  String get expansionTitle;
+
+  /// No description provided for @expansionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your space is complete! Choose what to create next.'**
+  String get expansionBody;
+
+  /// No description provided for @expansionCreateGarden.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Garden {number}'**
+  String expansionCreateGarden(int number);
+
+  /// No description provided for @expansionCreateFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Farm {number}'**
+  String expansionCreateFarm(int number);
+
+  /// No description provided for @expansionError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not create the new space. Check your connection and try again.'**
+  String get expansionError;
+
+  /// No description provided for @animalChicken.
+  ///
+  /// In en, this message translates to:
+  /// **'Chicken'**
+  String get animalChicken;
+
+  /// No description provided for @animalDuck.
+  ///
+  /// In en, this message translates to:
+  /// **'Duck'**
+  String get animalDuck;
+
+  /// No description provided for @animalRabbit.
+  ///
+  /// In en, this message translates to:
+  /// **'Rabbit'**
+  String get animalRabbit;
+
+  /// No description provided for @animalCat.
+  ///
+  /// In en, this message translates to:
+  /// **'Cat'**
+  String get animalCat;
+
+  /// No description provided for @animalSheep.
+  ///
+  /// In en, this message translates to:
+  /// **'Sheep'**
+  String get animalSheep;
+
+  /// No description provided for @animalPig.
+  ///
+  /// In en, this message translates to:
+  /// **'Pig'**
+  String get animalPig;
+
+  /// No description provided for @animalCow.
+  ///
+  /// In en, this message translates to:
+  /// **'Cow'**
+  String get animalCow;
+
+  /// No description provided for @animalPickerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your new animal!'**
+  String get animalPickerTitle;
+
+  /// No description provided for @animalPickerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You solved it! Pick who joins your farm.'**
+  String get animalPickerBody;
+
+  /// No description provided for @animalSurprise.
+  ///
+  /// In en, this message translates to:
+  /// **'Surprise!'**
+  String get animalSurprise;
+
+  /// No description provided for @animalLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlocks with {count} animals'**
+  String animalLocked(int count);
+
+  /// No description provided for @animalNameTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New friend: {species}'**
+  String animalNameTitle(String species);
+
+  /// No description provided for @animalNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get animalNameLabel;
+
+  /// No description provided for @animalNewName.
+  ///
+  /// In en, this message translates to:
+  /// **'Another name'**
+  String get animalNewName;
+
+  /// No description provided for @animalBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get animalBack;
+
+  /// No description provided for @animalConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to my farm'**
+  String get animalConfirm;
+
+  /// No description provided for @farmViewLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Farm with {count} animals'**
+  String farmViewLabel(int count);
+
+  /// No description provided for @farmEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Your farm is waiting for its first animal!'**
+  String get farmEmptyHint;
+
+  /// No description provided for @rewardAnimalJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct! {name} joined your farm.'**
+  String rewardAnimalJoined(String name);
+
+  /// No description provided for @gameSeeFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'See my farm'**
+  String get gameSeeFarm;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileTitle;
+
+  /// No description provided for @profileNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Player name'**
+  String get profileNameLabel;
+
+  /// No description provided for @profileNameEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a name.'**
+  String get profileNameEmpty;
+
+  /// No description provided for @profileSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get profileSave;
+
+  /// No description provided for @profileSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile saved!'**
+  String get profileSaved;
+
+  /// No description provided for @profileSaveError.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not save your profile. Check your connection and try again.'**
+  String get profileSaveError;
+
+  /// No description provided for @profileRandom.
+  ///
+  /// In en, this message translates to:
+  /// **'Surprise me'**
+  String get profileRandom;
+
+  /// No description provided for @profileTabSkin.
+  ///
+  /// In en, this message translates to:
+  /// **'Skin'**
+  String get profileTabSkin;
+
+  /// No description provided for @profileTabHair.
+  ///
+  /// In en, this message translates to:
+  /// **'Hair'**
+  String get profileTabHair;
+
+  /// No description provided for @profileTabEyes.
+  ///
+  /// In en, this message translates to:
+  /// **'Eyes'**
+  String get profileTabEyes;
+
+  /// No description provided for @profileTabMouth.
+  ///
+  /// In en, this message translates to:
+  /// **'Mouth'**
+  String get profileTabMouth;
+
+  /// No description provided for @profileTabClothes.
+  ///
+  /// In en, this message translates to:
+  /// **'Clothes'**
+  String get profileTabClothes;
+
+  /// No description provided for @profileTabExtras.
+  ///
+  /// In en, this message translates to:
+  /// **'Extras'**
+  String get profileTabExtras;
+
+  /// No description provided for @profileStyle.
+  ///
+  /// In en, this message translates to:
+  /// **'Style'**
+  String get profileStyle;
+
+  /// No description provided for @profileColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Color'**
+  String get profileColor;
+
+  /// No description provided for @profileFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Face shape'**
+  String get profileFace;
+
+  /// No description provided for @profileGlasses.
+  ///
+  /// In en, this message translates to:
+  /// **'Glasses'**
+  String get profileGlasses;
+
+  /// No description provided for @profileHat.
+  ///
+  /// In en, this message translates to:
+  /// **'Head accessory'**
+  String get profileHat;
+
+  /// No description provided for @profileEarrings.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold earrings'**
+  String get profileEarrings;
+
+  /// No description provided for @profileNecklace.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold necklace'**
+  String get profileNecklace;
+
+  /// No description provided for @profilePromptTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your character!'**
+  String get profilePromptTitle;
+
+  /// No description provided for @profilePromptBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose how your player looks. It will appear in the ranking and on your profile.'**
+  String get profilePromptBody;
+
+  /// No description provided for @profilePromptCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create now'**
+  String get profilePromptCreate;
+
+  /// No description provided for @profilePromptLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get profilePromptLater;
+
+  /// No description provided for @profileBeard.
+  ///
+  /// In en, this message translates to:
+  /// **'Facial hair'**
+  String get profileBeard;
+
+  /// No description provided for @profileBlush.
+  ///
+  /// In en, this message translates to:
+  /// **'Rosy cheeks'**
+  String get profileBlush;
+
+  /// No description provided for @navRanking.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking'**
+  String get navRanking;
+
+  /// No description provided for @rankingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Top players'**
+  String get rankingTitle;
+
+  /// No description provided for @rankingRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh'**
+  String get rankingRefresh;
+
+  /// No description provided for @rankingEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody has points yet. Be the first!'**
+  String get rankingEmpty;
+
+  /// No description provided for @rankingPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'{points} points'**
+  String rankingPoints(int points);
+
+  /// No description provided for @rankingYou.
+  ///
+  /// In en, this message translates to:
+  /// **'you'**
+  String get rankingYou;
+
+  /// No description provided for @rankingGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest'**
+  String get rankingGuest;
+
+  /// No description provided for @rankingYourPosition.
+  ///
+  /// In en, this message translates to:
+  /// **'Your position: {position}'**
+  String rankingYourPosition(int position);
+
+  /// No description provided for @rankingJoinHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Solve a number to join the ranking!'**
+  String get rankingJoinHint;
+
+  /// No description provided for @rankingRowLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{position}. {name}, {points} points'**
+  String rankingRowLabel(int position, String name, int points);
+
+  /// No description provided for @aboutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About the developer'**
+  String get aboutTitle;
+
+  /// No description provided for @aboutIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi! My name is Gabriela Aya Tiba and I am a Computer Science student at the Federal University of São Carlos (UFSCar), Sorocaba campus.'**
+  String get aboutIntro;
+
+  /// No description provided for @aboutProject.
+  ///
+  /// In en, this message translates to:
+  /// **'This project was developed for the Mobile Device Development course, taught by Professor José de Oliveira Guimarães.'**
+  String get aboutProject;
+
+  /// No description provided for @aboutEmplake.
+  ///
+  /// In en, this message translates to:
+  /// **'The Emplake app was originally created by Professor Walter Alexandre Carnielli, and his work was the basis for this project.'**
+  String get aboutEmplake;
+
+  /// No description provided for @aboutHope.
+  ///
+  /// In en, this message translates to:
+  /// **'I hope you like it! 💜'**
+  String get aboutHope;
+
+  /// No description provided for @aboutFindMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Where to find me:'**
+  String get aboutFindMe;
+
+  /// No description provided for @aboutGithub.
+  ///
+  /// In en, this message translates to:
+  /// **'GitHub'**
+  String get aboutGithub;
+
+  /// No description provided for @aboutEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'E-mail'**
+  String get aboutEmail;
+
+  /// No description provided for @helpFarmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your farm'**
+  String get helpFarmTitle;
+
+  /// No description provided for @helpFarmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'When a garden is full, you can create a new garden or a farm. On a farm, every solved number lets you choose an animal to join it.'**
+  String get helpFarmBody;
+
+  /// No description provided for @helpProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile'**
+  String get helpProfileTitle;
+
+  /// No description provided for @helpProfileBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap your character at the top of the screen to choose a name and design how your player looks.'**
+  String get helpProfileBody;
+
+  /// No description provided for @helpRankingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking'**
+  String get helpRankingTitle;
+
+  /// No description provided for @helpRankingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The Ranking tab shows the players with the most points. Every correct answer adds points, and players with the same points share the same position. Only name, character and points are shown to others.'**
+  String get helpRankingBody;
+
+  /// No description provided for @whatsNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What\'s new!'**
+  String get whatsNewTitle;
+
+  /// No description provided for @whatsNewIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'NumBloom just got bigger. Here is what changed:'**
+  String get whatsNewIntro;
+
+  /// No description provided for @whatsNewFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'Farms: when a garden is full, create a new garden or a farm and collect animals.'**
+  String get whatsNewFarm;
+
+  /// No description provided for @whatsNewRanking.
+  ///
+  /// In en, this message translates to:
+  /// **'Ranking: see the top players in the new Ranking tab.'**
+  String get whatsNewRanking;
+
+  /// No description provided for @whatsNewProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile: choose a name and create your character. Tap it at the top of the screen.'**
+  String get whatsNewProfile;
+
+  /// No description provided for @whatsNewLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'23 languages to choose from in Settings.'**
+  String get whatsNewLanguages;
+
+  /// No description provided for @whatsNewAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About the developer: meet the person behind the game in Help.'**
+  String get whatsNewAbout;
+
+  /// No description provided for @whatsNewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s play!'**
+  String get whatsNewButton;
 }
 
 class _AppLocalizationsDelegate
@@ -955,8 +1693,31 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['en', 'pt'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+        'ar',
+        'bn',
+        'de',
+        'en',
+        'es',
+        'fil',
+        'fr',
+        'hi',
+        'id',
+        'it',
+        'ja',
+        'jv',
+        'ko',
+        'ml',
+        'pl',
+        'pnb',
+        'pt',
+        'ru',
+        'ta',
+        'tr',
+        'ur',
+        'vi',
+        'zh'
+      ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -965,10 +1726,52 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
+    case 'bn':
+      return AppLocalizationsBn();
+    case 'de':
+      return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
+    case 'es':
+      return AppLocalizationsEs();
+    case 'fil':
+      return AppLocalizationsFil();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'hi':
+      return AppLocalizationsHi();
+    case 'id':
+      return AppLocalizationsId();
+    case 'it':
+      return AppLocalizationsIt();
+    case 'ja':
+      return AppLocalizationsJa();
+    case 'jv':
+      return AppLocalizationsJv();
+    case 'ko':
+      return AppLocalizationsKo();
+    case 'ml':
+      return AppLocalizationsMl();
+    case 'pl':
+      return AppLocalizationsPl();
+    case 'pnb':
+      return AppLocalizationsPnb();
     case 'pt':
       return AppLocalizationsPt();
+    case 'ru':
+      return AppLocalizationsRu();
+    case 'ta':
+      return AppLocalizationsTa();
+    case 'tr':
+      return AppLocalizationsTr();
+    case 'ur':
+      return AppLocalizationsUr();
+    case 'vi':
+      return AppLocalizationsVi();
+    case 'zh':
+      return AppLocalizationsZh();
   }
 
   throw FlutterError(

@@ -8,11 +8,15 @@ import '../../core/theme/pixel_theme.dart';
 import '../../core/theme/sprites.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../providers/preferences_provider.dart';
+import '../../providers/profile_provider.dart';
 import '../../shared/widgets/grass_backdrop.dart';
 import '../../shared/widgets/pixel_box.dart';
+import '../../shared/widgets/pixel_button.dart';
+import '../../shared/widgets/pixel_dialog.dart';
 import '../../shared/widgets/pixel_sprite.dart';
 import '../help/widgets/help_dialog.dart';
 import 'widgets/shell_top_bar.dart';
+import '../help/widgets/whats_new_dialog.dart';
 
 /// Casca das páginas logadas: fundo de gramado + barra curva SEMPRE visível
 /// (Jogar, Progresso, Configurações e Ajuda), cada aba com o NOME escrito
@@ -29,20 +33,62 @@ class AppShell extends ConsumerStatefulWidget {
 class _AppShellState extends ConsumerState<AppShell> {
   final _navKey = GlobalKey<CurvedNavigationBarState>();
 
-  static const _helpIndex = 3;
+  static const _helpIndex = 4;
 
   @override
   void initState() {
     super.initState();
-    // Quem usa o app pela primeira vez vê o "Como jogar" sem precisar procurar.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
+    WidgetsBinding.instance.addPostFrameCallback((_) => _startup());
+  }
+
+  /// Primeira abertura: "Como jogar". Depois, convite para criar o personagem
+  /// (se o jogador ainda não criou o dele).
+  Future<void> _startup() async {
+    if (!mounted) return;
+    final prefs = ref.read(preferencesServiceProvider);
+    if (!prefs.helpSeen) {
+      prefs.setHelpSeen();
+      await HelpDialog.show(context);
       if (!mounted) return;
-      final prefs = ref.read(preferencesServiceProvider);
-      if (!prefs.helpSeen) {
-        prefs.setHelpSeen();
-        HelpDialog.show(context);
-      }
-    });
+    }
+    if (!prefs.whatsNewSeen) {
+      prefs.setWhatsNewSeen();
+      await WhatsNewDialog.show(context);
+      if (!mounted) return;
+    }
+    await _inviteToCreateAvatar();
+    ref.read(profileProvider.notifier).syncPublic();
+  }
+
+  Future<void> _inviteToCreateAvatar() async {
+    try {
+      final profile = await ref.read(profileProvider.notifier).ensureLoaded();
+      if (!mounted || profile.avatarCreated) return;
+      final l = AppLocalizations.of(context)!;
+      final create = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => PixelDialog(
+          title: l.profilePromptTitle,
+          actionsAlignment: WrapAlignment.center,
+          actions: [
+            PixelButton(
+              label: l.profilePromptLater,
+              variant: PixelButtonVariant.neutral,
+              onPressed: () => Navigator.of(dialogContext).pop(false),
+            ),
+            PixelButton(
+              label: l.profilePromptCreate,
+              onPressed: () => Navigator.of(dialogContext).pop(true),
+            ),
+          ],
+          child: Text(l.profilePromptBody, textAlign: TextAlign.center),
+        ),
+      );
+      if (create == true && mounted) context.push(AppRoutes.profile);
+    } catch (e) {
+      // Sem rede: o perfil carrega quando a tela de perfil for aberta.
+      debugPrint('NumBloom: convite do personagem não exibido: $e');
+    }
   }
 
   Future<void> _onTap(int i) async {
@@ -61,7 +107,7 @@ class _AppShellState extends ConsumerState<AppShell> {
     final l = AppLocalizations.of(context)!;
     final px = context.pixel;
     final index = widget.navigationShell.currentIndex;
-    final labels = [l.navGame, l.navProgress, l.navSettings, l.navHelp];
+    final labels = [l.navGame, l.navProgress, l.navRanking, l.navSettings, l.navHelp];
 
     // Lembra a última aba para restaurar ao reabrir o app.
     ref.read(preferencesServiceProvider).setLastRoute(AppRoutes.tabPaths[index]);
@@ -92,12 +138,9 @@ class _AppShellState extends ConsumerState<AppShell> {
             items: [
               _NavIcon(label: labels[0], sprite: Sprites.sprout),
               _NavIcon(label: labels[1], sprite: Sprites.flowerRed),
-              _NavIcon(
-                  label: labels[2],
-                  sprite: Sprites.gear.recolor({'#': px.ink})),
-              _NavIcon(
-                  label: labels[3],
-                  sprite: Sprites.question.recolor({'#': px.ink})),
+              _NavIcon(label: labels[2], sprite: Sprites.trophy.recolor({'#': px.ink})),
+              _NavIcon(label: labels[3], sprite: Sprites.gear.recolor({'#': px.ink})),
+              _NavIcon(label: labels[4], sprite: Sprites.question.recolor({'#': px.ink})),
             ],
           ),
           // Nomes das abas, sempre visíveis (a ativa em destaque).

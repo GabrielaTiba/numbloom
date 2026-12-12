@@ -1,9 +1,9 @@
-import 'package:firebase_ui_localizations/firebase_ui_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/routing/app_router.dart';
 import 'core/theme/app_theme.dart';
+import 'core/localization/localization_delegates.dart';
 import 'l10n/generated/app_localizations.dart';
 import 'providers/settings_provider.dart';
 import 'providers/sound_provider.dart';
@@ -63,11 +63,18 @@ class _NumBloomAppState extends ConsumerState<NumBloomApp>
       routerConfig: router,
       locale:
           settings.localeCode == null ? null : Locale(settings.localeCode!),
-      localizationsDelegates: [
-        ...AppLocalizations.localizationsDelegates,
-        FirebaseUILocalizations.delegate, // textos das telas de login
-      ],
+      // 23 idiomas; delegates com fallback (ver localization_delegates.dart).
+      localizationsDelegates: appLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
+      // Idioma do aparelho não suportado -> inglês (e não o 1º da lista).
+      localeResolutionCallback: (locale, supported) {
+        if (locale != null) {
+          for (final s in supported) {
+            if (s.languageCode == locale.languageCode) return s;
+          }
+        }
+        return const Locale('en');
+      },
       themeMode: settings.themeMode,
       theme: AppTheme.build(
         seed: settings.seedColor,

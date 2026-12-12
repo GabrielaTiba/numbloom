@@ -57,4 +57,4 @@ firebase-debug.log*
 client_secret*.json
 key.properties
 *.jks
-*.keystore
+*.keystorel10n_untranslated.json

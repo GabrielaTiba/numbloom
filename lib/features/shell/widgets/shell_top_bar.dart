@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 
 import '../../../shared/widgets/brand_logo.dart';
 import '../../authentication/widgets/connected_controls.dart';
+import '../../profile/widgets/avatar_button.dart';
 
-/// Faixa superior de TODAS as telas logadas: logotipo + tema, música e
-/// efeitos sonoros (sempre à mão).
+/// Faixa superior de TODAS as telas logadas: logotipo, o personagem do
+/// jogador (abre o perfil) + tema, música e efeitos sonoros.
 class ShellTopBar extends StatelessWidget {
   const ShellTopBar({super.key});
 
@@ -23,6 +24,8 @@ class ShellTopBar extends StatelessWidget {
               ),
             ),
           ),
+          SizedBox(width: 8),
+          AvatarButton(),
           SizedBox(width: 8),
           ConnectedControls(showLanguage: false, buttonSize: 44),
         ],

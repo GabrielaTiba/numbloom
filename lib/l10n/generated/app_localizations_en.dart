@@ -479,4 +479,403 @@ class AppLocalizationsEn extends AppLocalizations {
   String errMissingOperand(String symbol) {
     return 'A number is missing before $symbol.';
   }
+
+  @override
+  String get titleGuest => 'Play without an account';
+
+  @override
+  String get guestError =>
+      'Could not start a guest session. Check your connection and try again.';
+
+  @override
+  String get settingsGuestLabel => 'Guest account';
+
+  @override
+  String get settingsGuestNotice =>
+      'You are playing as a guest. Your progress is tied to this device\'s session: if you sign out or clear the app data, it is lost for good. Create an account to keep it and play anywhere.';
+
+  @override
+  String get settingsLinkEmail => 'Save with email';
+
+  @override
+  String get settingsLinkGoogle => 'Save with Google';
+
+  @override
+  String get settingsGuestSignOutTitle => 'Sign out as a guest?';
+
+  @override
+  String get settingsGuestSignOutBody =>
+      'Your guest progress will be lost and cannot be recovered. Save it with an account first if you want to keep it.';
+
+  @override
+  String get settingsSignOutAnyway => 'Sign out anyway';
+
+  @override
+  String get linkEmailTitle => 'Save your progress';
+
+  @override
+  String get linkEmailIntro =>
+      'Create an account with your email to keep everything you have done so far.';
+
+  @override
+  String get authEmailLabel => 'Email';
+
+  @override
+  String get authPasswordLabel => 'Password';
+
+  @override
+  String get authConfirmPasswordLabel => 'Confirm password';
+
+  @override
+  String get linkEmailSubmit => 'Save account';
+
+  @override
+  String get linkSuccess => 'Done! Your progress is now saved to your account.';
+
+  @override
+  String get linkErrorWeakPassword =>
+      'The password is too weak. Use at least 6 characters.';
+
+  @override
+  String get linkErrorEmailInUse =>
+      'That email already has an account. Sign out and sign in with it, or use another email.';
+
+  @override
+  String get linkErrorInvalidEmail => 'That email address is not valid.';
+
+  @override
+  String get linkErrorMismatch => 'The passwords do not match.';
+
+  @override
+  String get linkErrorGeneric =>
+      'Could not save your account. Check your connection and try again.';
+
+  @override
+  String get linkGoogleInUse =>
+      'That Google account already has its own progress. Sign out and sign in with it, or use another account.';
+
+  @override
+  String propertyGardenName(int number) {
+    return 'Garden $number';
+  }
+
+  @override
+  String propertyFarmName(int number) {
+    return 'Farm $number';
+  }
+
+  @override
+  String get propertyStatusInProgress => 'In progress';
+
+  @override
+  String get propertyStatusCompleted => 'Complete';
+
+  @override
+  String get propertyMenuTitle => 'My properties';
+
+  @override
+  String propertySpotsFilled(int filled, int capacity) {
+    return '$filled of $capacity spots filled';
+  }
+
+  @override
+  String propertyVisitingNote(String visited, String current) {
+    return 'You are visiting $visited. Your rewards keep going to $current.';
+  }
+
+  @override
+  String propertyBackTo(String name) {
+    return 'Back to $name';
+  }
+
+  @override
+  String get propertyAllDoneTitle => 'All your spaces are complete!';
+
+  @override
+  String get propertyAllDoneBody =>
+      'Expand your world to keep earning rewards. Completed spaces stay here for you to visit.';
+
+  @override
+  String get propertyExpandButton => 'Expand my world';
+
+  @override
+  String get expansionTitle => 'A new space!';
+
+  @override
+  String get expansionBody =>
+      'Your space is complete! Choose what to create next.';
+
+  @override
+  String expansionCreateGarden(int number) {
+    return 'Create Garden $number';
+  }
+
+  @override
+  String expansionCreateFarm(int number) {
+    return 'Create Farm $number';
+  }
+
+  @override
+  String get expansionError =>
+      'Could not create the new space. Check your connection and try again.';
+
+  @override
+  String get animalChicken => 'Chicken';
+
+  @override
+  String get animalDuck => 'Duck';
+
+  @override
+  String get animalRabbit => 'Rabbit';
+
+  @override
+  String get animalCat => 'Cat';
+
+  @override
+  String get animalSheep => 'Sheep';
+
+  @override
+  String get animalPig => 'Pig';
+
+  @override
+  String get animalCow => 'Cow';
+
+  @override
+  String get animalPickerTitle => 'Choose your new animal!';
+
+  @override
+  String get animalPickerBody => 'You solved it! Pick who joins your farm.';
+
+  @override
+  String get animalSurprise => 'Surprise!';
+
+  @override
+  String animalLocked(int count) {
+    return 'Unlocks with $count animals';
+  }
+
+  @override
+  String animalNameTitle(String species) {
+    return 'New friend: $species';
+  }
+
+  @override
+  String get animalNameLabel => 'Name';
+
+  @override
+  String get animalNewName => 'Another name';
+
+  @override
+  String get animalBack => 'Back';
+
+  @override
+  String get animalConfirm => 'Add to my farm';
+
+  @override
+  String farmViewLabel(int count) {
+    return 'Farm with $count animals';
+  }
+
+  @override
+  String get farmEmptyHint => 'Your farm is waiting for its first animal!';
+
+  @override
+  String rewardAnimalJoined(String name) {
+    return 'Correct! $name joined your farm.';
+  }
+
+  @override
+  String get gameSeeFarm => 'See my farm';
+
+  @override
+  String get profileTitle => 'My profile';
+
+  @override
+  String get profileNameLabel => 'Player name';
+
+  @override
+  String get profileNameEmpty => 'Choose a name.';
+
+  @override
+  String get profileSave => 'Save';
+
+  @override
+  String get profileSaved => 'Profile saved!';
+
+  @override
+  String get profileSaveError =>
+      'Could not save your profile. Check your connection and try again.';
+
+  @override
+  String get profileRandom => 'Surprise me';
+
+  @override
+  String get profileTabSkin => 'Skin';
+
+  @override
+  String get profileTabHair => 'Hair';
+
+  @override
+  String get profileTabEyes => 'Eyes';
+
+  @override
+  String get profileTabMouth => 'Mouth';
+
+  @override
+  String get profileTabClothes => 'Clothes';
+
+  @override
+  String get profileTabExtras => 'Extras';
+
+  @override
+  String get profileStyle => 'Style';
+
+  @override
+  String get profileColor => 'Color';
+
+  @override
+  String get profileFace => 'Face shape';
+
+  @override
+  String get profileGlasses => 'Glasses';
+
+  @override
+  String get profileHat => 'Head accessory';
+
+  @override
+  String get profileEarrings => 'Gold earrings';
+
+  @override
+  String get profileNecklace => 'Gold necklace';
+
+  @override
+  String get profilePromptTitle => 'Create your character!';
+
+  @override
+  String get profilePromptBody =>
+      'Choose how your player looks. It will appear in the ranking and on your profile.';
+
+  @override
+  String get profilePromptCreate => 'Create now';
+
+  @override
+  String get profilePromptLater => 'Later';
+
+  @override
+  String get profileBeard => 'Facial hair';
+
+  @override
+  String get profileBlush => 'Rosy cheeks';
+
+  @override
+  String get navRanking => 'Ranking';
+
+  @override
+  String get rankingTitle => 'Top players';
+
+  @override
+  String get rankingRefresh => 'Refresh';
+
+  @override
+  String get rankingEmpty => 'Nobody has points yet. Be the first!';
+
+  @override
+  String rankingPoints(int points) {
+    return '$points points';
+  }
+
+  @override
+  String get rankingYou => 'you';
+
+  @override
+  String get rankingGuest => 'Guest';
+
+  @override
+  String rankingYourPosition(int position) {
+    return 'Your position: $position';
+  }
+
+  @override
+  String get rankingJoinHint => 'Solve a number to join the ranking!';
+
+  @override
+  String rankingRowLabel(int position, String name, int points) {
+    return '$position. $name, $points points';
+  }
+
+  @override
+  String get aboutTitle => 'About the developer';
+
+  @override
+  String get aboutIntro =>
+      'Hi! My name is Gabriela Aya Tiba and I am a Computer Science student at the Federal University of São Carlos (UFSCar), Sorocaba campus.';
+
+  @override
+  String get aboutProject =>
+      'This project was developed for the Mobile Device Development course, taught by Professor José de Oliveira Guimarães.';
+
+  @override
+  String get aboutEmplake =>
+      'The Emplake app was originally created by Professor Walter Alexandre Carnielli, and his work was the basis for this project.';
+
+  @override
+  String get aboutHope => 'I hope you like it! 💜';
+
+  @override
+  String get aboutFindMe => 'Where to find me:';
+
+  @override
+  String get aboutGithub => 'GitHub';
+
+  @override
+  String get aboutEmail => 'E-mail';
+
+  @override
+  String get helpFarmTitle => 'Your farm';
+
+  @override
+  String get helpFarmBody =>
+      'When a garden is full, you can create a new garden or a farm. On a farm, every solved number lets you choose an animal to join it.';
+
+  @override
+  String get helpProfileTitle => 'Your profile';
+
+  @override
+  String get helpProfileBody =>
+      'Tap your character at the top of the screen to choose a name and design how your player looks.';
+
+  @override
+  String get helpRankingTitle => 'Ranking';
+
+  @override
+  String get helpRankingBody =>
+      'The Ranking tab shows the players with the most points. Every correct answer adds points, and players with the same points share the same position. Only name, character and points are shown to others.';
+
+  @override
+  String get whatsNewTitle => 'What\'s new!';
+
+  @override
+  String get whatsNewIntro => 'NumBloom just got bigger. Here is what changed:';
+
+  @override
+  String get whatsNewFarm =>
+      'Farms: when a garden is full, create a new garden or a farm and collect animals.';
+
+  @override
+  String get whatsNewRanking =>
+      'Ranking: see the top players in the new Ranking tab.';
+
+  @override
+  String get whatsNewProfile =>
+      'Profile: choose a name and create your character. Tap it at the top of the screen.';
+
+  @override
+  String get whatsNewLanguages => '23 languages to choose from in Settings.';
+
+  @override
+  String get whatsNewAbout =>
+      'About the developer: meet the person behind the game in Help.';
+
+  @override
+  String get whatsNewButton => 'Let\'s play!';
 }

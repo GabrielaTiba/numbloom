@@ -71,6 +71,10 @@ class PreferencesService {
 
   Future<void> setHelpSeen() => _p.setBool('help.seen', true);
 
+  bool get whatsNewSeen => _p.getBool('whatsnew.v2') ?? false;
+
+  Future<void> setWhatsNewSeen() => _p.setBool('whatsnew.v2', true);
+
   // ---- Partida em andamento (uma por usuário) ----
 
   String _sessionKey(String uid) => 'game.session.$uid';

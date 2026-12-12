@@ -6,6 +6,7 @@ import '../../../core/theme/sprites.dart';
 import '../../../l10n/generated/app_localizations.dart';
 import '../../../shared/widgets/credits_footer.dart';
 import '../../../shared/widgets/crate_button.dart';
+import '../../../shared/widgets/pixel_button.dart';
 import '../../../shared/widgets/ground_band.dart';
 import '../../../shared/widgets/pixel_sprite.dart';
 import '../../../shared/widgets/sky_backdrop.dart';
@@ -21,6 +22,7 @@ class TitleScreen extends StatefulWidget {
     required this.onSignIn,
     required this.onSignUp,
     required this.onGoogle,
+    required this.onGuest,
   });
 
   final Widget controls;
@@ -28,6 +30,7 @@ class TitleScreen extends StatefulWidget {
   final VoidCallback onSignIn;
   final VoidCallback onSignUp;
   final VoidCallback onGoogle;
+  final VoidCallback onGuest;
 
   @override
   State<TitleScreen> createState() => _TitleScreenState();
@@ -107,7 +110,10 @@ class _TitleScreenState extends State<TitleScreen>
                   animation: _intro,
                   child: Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 16),
-                    child: Wrap(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                    Wrap(
                       alignment: WrapAlignment.center,
                       spacing: 14,
                       runSpacing: 10,
@@ -141,6 +147,16 @@ class _TitleScreenState extends State<TitleScreen>
                               size: 40,
                               alignment: Alignment.center),
                           onPressed: widget.onGoogle,
+                        ),
+                      ],
+                    ),
+                        const SizedBox(height: 14),
+                        // Jogar sem conta (login anônimo): menos destaque que
+                        // as três opções principais.
+                        PixelButton(
+                          label: l.titleGuest,
+                          variant: PixelButtonVariant.secondary,
+                          onPressed: widget.onGuest,
                         ),
                       ],
                     ),

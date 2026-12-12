@@ -9,12 +9,17 @@ import '../../../core/game/latex_builder.dart';
 import '../../../core/game/operator_kind.dart';
 import '../../../core/routing/app_routes.dart';
 import '../../../l10n/generated/app_localizations.dart';
+import '../../../models/animal_model.dart';
 import '../../../models/expression_model.dart';
 import '../../../models/progress_model.dart';
+import '../../../models/property_model.dart';
 import '../../../providers/game_provider.dart';
 import '../../../providers/progress_provider.dart';
+import '../../../providers/properties_provider.dart';
 import '../../../providers/sound_provider.dart';
 import '../../../services/sound_service.dart';
+import '../../farm/widgets/animal_picker_dialog.dart';
+import '../../progress/widgets/expansion_dialog.dart';
 import '../../../shared/animations/tile_flight.dart';
 import '../../../shared/widgets/bloom_loader.dart';
 import '../../../shared/widgets/pixel_button.dart';
@@ -45,6 +50,7 @@ class _GameBoardState extends ConsumerState<GameBoard>
   bool _busy = false;
   bool _picking = false;
   SolutionRecord? _pending;
+  AnimalModel? _pendingAnimal; // recompensa escolhida (quando é fazenda)
 
   final Map<String, GlobalKey> _tokenKeys = {};
   final Map<OperatorKind, GlobalKey> _paletteKeys = {};
@@ -118,6 +124,36 @@ class _GameBoardState extends ConsumerState<GameBoard>
     });
   }
 
+  /// Se todas as propriedades estão completas, o jogador escolhe a expansão
+  /// ANTES da recompensa: assim nenhuma recompensa se perde por falta de
+  /// espaço.
+  Future<void> _ensureProgressProperty() async {
+    final properties = ref.read(propertiesProvider.notifier);
+    try {
+      await properties.ensureLoaded();
+    } catch (e) {
+      debugPrint('NumBloom: não foi possível carregar as propriedades: $e');
+      return; // sem rede: o salvamento mostra o erro e permite tentar de novo
+    }
+    while (true) {
+      if (!mounted || ref.read(propertiesProvider).progress != null) return;
+      final type = await showExpansionDialog(
+        context,
+        state: ref.read(propertiesProvider),
+        dismissible: false,
+      );
+      if (type == null || !mounted) continue;
+      try {
+        await properties.expand(type);
+      } catch (_) {
+        if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+              content: Text(AppLocalizations.of(context)!.expansionError)));
+        }
+      }
+    }
+  }
+
   Future<void> _check() async {
     if (_busy) return;
     final game = ref.read(gameProvider);
@@ -160,6 +196,22 @@ class _GameBoardState extends ConsumerState<GameBoard>
     await playTileFlight(context, specs);
     if (!mounted) return;
 
+    // Se todas as propriedades estão completas, o jogador escolhe a expansão
+    // ANTES da recompensa.
+    await _ensureProgressProperty();
+    if (!mounted) return;
+
+    // Fazenda: o jogador escolhe o animal (e o nome) a cada acerto.
+    final target = ref.read(propertiesProvider).progress;
+    _pendingAnimal = null;
+    if (target != null && target.type == PropertyType.farm) {
+      _pendingAnimal = await showAnimalPicker(
+        context,
+        totalAnimals: ref.read(propertiesProvider).totalAnimals,
+      );
+      if (!mounted) return;
+    }
+
     _pending = SolutionRecord(
       number: challenge.number,
       level: game.level,
@@ -174,10 +226,19 @@ class _GameBoardState extends ConsumerState<GameBoard>
   }
 
   void _showSuccess() {
+    final l = AppLocalizations.of(context)!;
+    // Na fazenda a recompensa é o animal escolhido; no jardim, a planta.
+    final animal = _pendingAnimal;
+    final rewardMessage =
+        animal == null ? null : l.rewardAnimalJoined(animal.name);
+    final seeLabel = animal == null ? null : l.gameSeeFarm;
+
     showDialog<void>(
       context: context,
       barrierDismissible: false,
       builder: (_) => SuccessDialog(
+        rewardMessage: rewardMessage,
+        seeLabel: seeLabel,
         onNext: () => ref.read(gameProvider.notifier).newChallenge(_solved),
         onSeeGarden: () {
           ref.read(gameProvider.notifier).newChallenge(_solved);
@@ -194,11 +255,15 @@ class _GameBoardState extends ConsumerState<GameBoard>
     final notifier = ref.read(gameProvider.notifier);
     notifier.patchFeedback(saving: true, saveFailed: false);
     try {
-      await ref.read(progressProvider.notifier).recordSolution(record);
+      await ref
+          .read(progressProvider.notifier)
+          .recordSolution(record, animal: _pendingAnimal);
       _pending = null;
+      _pendingAnimal = null;
       notifier.patchFeedback(saving: false);
       ref.read(soundServiceProvider).play(SoundEffect.bloom);
-    } catch (_) {
+    } catch (e) {
+      debugPrint('NumBloom: erro ao salvar o progresso: $e');
       notifier.patchFeedback(saving: false, saveFailed: true);
     }
   }

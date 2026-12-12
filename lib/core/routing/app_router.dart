@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/authentication/screens/auth_pages.dart';
 import '../../features/authentication/screens/title_page.dart';
+import '../../features/profile/screens/profile_screen.dart';
 import '../../providers/auth_provider.dart';
 import '../../providers/preferences_provider.dart';
 import 'app_routes.dart';
@@ -59,6 +60,8 @@ final routerProvider = Provider<GoRouter>((ref) {
           return ForgotPasswordPage(email: extra is String ? extra : null);
         },
       ),
+      GoRoute(
+          path: AppRoutes.profile, builder: (_, __) => const ProfileScreen()),
       buildShellRoute(),
     ],
   );
