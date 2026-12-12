@@ -47,13 +47,11 @@ class _AppShellState extends ConsumerState<AppShell> {
     if (!mounted) return;
     final prefs = ref.read(preferencesServiceProvider);
     if (!prefs.helpSeen) {
-      // Jogador novo: vê a ajuda (que já mostra tudo) e não precisa do aviso.
       prefs.setHelpSeen();
-      prefs.setWhatsNewSeen();
       await HelpDialog.show(context);
       if (!mounted) return;
-    } else if (!prefs.whatsNewSeen) {
-      // Jogador antigo: aviso das novidades, uma vez só.
+    }
+    if (!prefs.whatsNewSeen) {
       prefs.setWhatsNewSeen();
       await WhatsNewDialog.show(context);
       if (!mounted) return;
