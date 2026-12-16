@@ -256,5 +256,12 @@
   "whatsNewProfile": "Perfil: escolha um nome e crie seu personagem. Toque nele no alto da tela.",
   "whatsNewLanguages": "23 idiomas para escolher nas Configurações.",
   "whatsNewAbout": "Sobre a desenvolvedora: conheça quem fez o jogo, na Ajuda.",
-  "whatsNewButton": "Vamos jogar!"
+  "whatsNewButton": "Vamos jogar!",
+  "authWelcomeTitle": "Bem-vindo de volta!",
+  "authWelcomeSubtitle": "Entre para continuar sua jornada",
+  "authContinueGoogle": "Continuar com Google",
+  "authSignInEmail": "Entrar com e-mail",
+  "authOr": "OU",
+  "authNoAccount": "Não tem uma conta?",
+  "authSignUpLink": "Cadastre-se"
 }

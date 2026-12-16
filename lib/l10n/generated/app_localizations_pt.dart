@@ -880,4 +880,25 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Vamos jogar!';
+
+  @override
+  String get authWelcomeTitle => 'Bem-vindo de volta!';
+
+  @override
+  String get authWelcomeSubtitle => 'Entre para continuar sua jornada';
+
+  @override
+  String get authContinueGoogle => 'Continuar com Google';
+
+  @override
+  String get authSignInEmail => 'Entrar com e-mail';
+
+  @override
+  String get authOr => 'OU';
+
+  @override
+  String get authNoAccount => 'Não tem uma conta?';
+
+  @override
+  String get authSignUpLink => 'Cadastre-se';
 }

@@ -339,5 +339,12 @@
   "whatsNewProfile": "Profile: choose a name and create your character. Tap it at the top of the screen.",
   "whatsNewLanguages": "23 languages to choose from in Settings.",
   "whatsNewAbout": "About the developer: meet the person behind the game in Help.",
-  "whatsNewButton": "Let's play!"
+  "whatsNewButton": "Let's play!",
+  "authWelcomeTitle": "Welcome back!",
+  "authWelcomeSubtitle": "Sign in to continue your journey",
+  "authContinueGoogle": "Continue with Google",
+  "authSignInEmail": "Sign in with email",
+  "authOr": "OR",
+  "authNoAccount": "Don't have an account?",
+  "authSignUpLink": "Sign up"
 }

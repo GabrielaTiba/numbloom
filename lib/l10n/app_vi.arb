@@ -256,5 +256,12 @@
   "whatsNewProfile": "Hồ sơ: chọn một cái tên và tạo nhân vật của bạn. Chạm vào nhân vật ở đầu màn hình nhé.",
   "whatsNewLanguages": "Có 23 ngôn ngữ để bạn chọn trong Cài đặt.",
   "whatsNewAbout": "Về nhà phát triển: làm quen với người đứng sau trò chơi trong phần Trợ giúp.",
-  "whatsNewButton": "Chơi thôi!"
+  "whatsNewButton": "Chơi thôi!",
+  "authWelcomeTitle": "Chào mừng trở lại!",
+  "authWelcomeSubtitle": "Đăng nhập để tiếp tục hành trình của bạn",
+  "authContinueGoogle": "Tiếp tục với Google",
+  "authSignInEmail": "Đăng nhập bằng email",
+  "authOr": "HOẶC",
+  "authNoAccount": "Chưa có tài khoản?",
+  "authSignUpLink": "Đăng ký"
 }

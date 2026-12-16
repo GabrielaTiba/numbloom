@@ -256,5 +256,12 @@
   "whatsNewProfile": "پروفائل: ایک نام چنیں اور اپنا کردار بنائیں۔ اسے اسکرین کے اوپر ٹیپ کریں۔",
   "whatsNewLanguages": "ترتیبات میں چننے کے لیے 23 زبانیں۔",
   "whatsNewAbout": "ڈیولپر کے بارے میں: مدد میں گیم بنانے والی سے ملیں۔",
-  "whatsNewButton": "چلو کھیلیں!"
+  "whatsNewButton": "چلو کھیلیں!",
+  "authWelcomeTitle": "خوش آمدید!",
+  "authWelcomeSubtitle": "اپنا سفر جاری رکھنے کے لیے لاگ اِن کریں",
+  "authContinueGoogle": "Google کے ساتھ جاری رکھیں",
+  "authSignInEmail": "ای میل سے لاگ اِن کریں",
+  "authOr": "یا",
+  "authNoAccount": "اکاؤنٹ نہیں ہے؟",
+  "authSignUpLink": "اکاؤنٹ بنائیں"
 }

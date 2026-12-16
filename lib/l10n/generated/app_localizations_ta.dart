@@ -888,4 +888,25 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'விளையாடலாம் வாருங்கள்!';
+
+  @override
+  String get authWelcomeTitle => 'மீண்டும் வருக!';
+
+  @override
+  String get authWelcomeSubtitle => 'உங்கள் பயணத்தைத் தொடர உள்நுழையுங்கள்';
+
+  @override
+  String get authContinueGoogle => 'Google மூலம் தொடரவும்';
+
+  @override
+  String get authSignInEmail => 'மின்னஞ்சல் மூலம் உள்நுழை';
+
+  @override
+  String get authOr => 'அல்லது';
+
+  @override
+  String get authNoAccount => 'கணக்கு இல்லையா?';
+
+  @override
+  String get authSignUpLink => 'பதிவு செய்';
 }

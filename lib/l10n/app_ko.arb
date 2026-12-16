@@ -256,5 +256,12 @@
   "whatsNewProfile": "프로필: 이름을 정하고 나만의 캐릭터를 만들어 보세요. 화면 위쪽의 캐릭터를 눌러 주세요.",
   "whatsNewLanguages": "설정에서 23개 언어를 고를 수 있어요.",
   "whatsNewAbout": "개발자 소개: 게임을 만든 사람을 도움말에서 만나 보세요.",
-  "whatsNewButton": "놀아 볼까요!"
+  "whatsNewButton": "놀아 볼까요!",
+  "authWelcomeTitle": "다시 오신 것을 환영합니다!",
+  "authWelcomeSubtitle": "로그인하고 여정을 이어가세요",
+  "authContinueGoogle": "Google로 계속하기",
+  "authSignInEmail": "이메일로 로그인",
+  "authOr": "또는",
+  "authNoAccount": "계정이 없으신가요?",
+  "authSignUpLink": "회원가입"
 }

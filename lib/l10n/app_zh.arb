@@ -256,5 +256,12 @@
   "whatsNewProfile": "个人资料：选一个名字，创建你的角色。点一下屏幕顶部的角色就可以啦。",
   "whatsNewLanguages": "设置里有 23 种语言可以选择。",
   "whatsNewAbout": "关于开发者：在帮助里认识一下游戏背后的人。",
-  "whatsNewButton": "开始玩吧！"
+  "whatsNewButton": "开始玩吧！",
+  "authWelcomeTitle": "欢迎回来!",
+  "authWelcomeSubtitle": "登录以继续你的旅程",
+  "authContinueGoogle": "使用 Google 继续",
+  "authSignInEmail": "使用邮箱登录",
+  "authOr": "或",
+  "authNoAccount": "还没有账号?",
+  "authSignUpLink": "注册"
 }

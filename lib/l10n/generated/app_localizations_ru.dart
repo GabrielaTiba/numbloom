@@ -881,4 +881,25 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Давай играть!';
+
+  @override
+  String get authWelcomeTitle => 'С возвращением!';
+
+  @override
+  String get authWelcomeSubtitle => 'Войдите, чтобы продолжить путешествие';
+
+  @override
+  String get authContinueGoogle => 'Продолжить через Google';
+
+  @override
+  String get authSignInEmail => 'Войти по электронной почте';
+
+  @override
+  String get authOr => 'ИЛИ';
+
+  @override
+  String get authNoAccount => 'Нет аккаунта?';
+
+  @override
+  String get authSignUpLink => 'Регистрация';
 }

@@ -256,5 +256,12 @@
   "whatsNewProfile": "Profil: pilih jeneng lan gawe karaktermu. Pencet karakter ing ndhuwur layar.",
   "whatsNewLanguages": "23 basa bisa kok pilih ing Setelan.",
   "whatsNewAbout": "Bab pangembang: kenalan karo wong sing nggawe game iki ing Bantuan.",
-  "whatsNewButton": "Ayo dolanan!"
+  "whatsNewButton": "Ayo dolanan!",
+  "authWelcomeTitle": "Sugeng rawuh maneh!",
+  "authWelcomeSubtitle": "Mlebu kanggo nerusake lelakonmu",
+  "authContinueGoogle": "Terusake nganggo Google",
+  "authSignInEmail": "Mlebu nganggo email",
+  "authOr": "UTAWA",
+  "authNoAccount": "Durung duwe akun?",
+  "authSignUpLink": "Daftar"
 }

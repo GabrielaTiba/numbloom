@@ -61,8 +61,15 @@ class EmailSignInPage extends ConsumerWidget {
   const EmailSignInPage({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) =>
-      _flow(ref, AuthAction.signIn, [EmailAuthProvider()], allowSwitch: true);
+  Widget build(BuildContext context, WidgetRef ref) => _flow(
+        ref,
+        AuthAction.signIn,
+        [
+          EmailAuthProvider(),
+          GoogleProvider(clientId: AppConstants.googleClientId),
+        ],
+        allowSwitch: true,
+      );
 }
 
 class GoogleSignInPage extends ConsumerWidget {
@@ -80,6 +87,13 @@ class RegisterPage extends ConsumerWidget {
   const RegisterPage({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) =>
-      _flow(ref, AuthAction.signUp, [EmailAuthProvider()], allowSwitch: true);
+  Widget build(BuildContext context, WidgetRef ref) => _flow(
+        ref,
+        AuthAction.signUp,
+        [
+          EmailAuthProvider(),
+          GoogleProvider(clientId: AppConstants.googleClientId),
+        ],
+        allowSwitch: true,
+      );
 }

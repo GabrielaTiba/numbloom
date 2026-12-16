@@ -1,4 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 
 /// Operações de conta. Fica atrás de um provider para que a prévia visual
 /// (sem Firebase) possa trocá-lo por uma versão falsa.
@@ -30,4 +31,13 @@ class AuthService {
   /// Converte o visitante em conta Google (popup na web, tela do sistema no
   /// celular). Não precisa do clientId, então também funciona no localhost.
   Future<void> linkWithGoogle() => _user.linkWithProvider(GoogleAuthProvider());
+
+  /// Entra com a conta Google: popup na web, tela do sistema no celular.
+  Future<UserCredential> signInWithGoogle() {
+    final auth = FirebaseAuth.instance;
+    final provider = GoogleAuthProvider();
+    return kIsWeb
+        ? auth.signInWithPopup(provider)
+        : auth.signInWithProvider(provider);
+  }
 }

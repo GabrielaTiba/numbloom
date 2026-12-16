@@ -256,5 +256,12 @@
   "whatsNewProfile": "Профиль: выбери имя и создай своего героя. Нажми на него вверху экрана.",
   "whatsNewLanguages": "23 языка на выбор в Настройках.",
   "whatsNewAbout": "О разработчике: узнай, кто создал игру, в разделе «Помощь».",
-  "whatsNewButton": "Давай играть!"
+  "whatsNewButton": "Давай играть!",
+  "authWelcomeTitle": "С возвращением!",
+  "authWelcomeSubtitle": "Войдите, чтобы продолжить путешествие",
+  "authContinueGoogle": "Продолжить через Google",
+  "authSignInEmail": "Войти по электронной почте",
+  "authOr": "ИЛИ",
+  "authNoAccount": "Нет аккаунта?",
+  "authSignUpLink": "Регистрация"
 }

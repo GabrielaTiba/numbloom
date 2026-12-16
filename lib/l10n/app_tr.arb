@@ -256,5 +256,12 @@
   "whatsNewProfile": "Profil: bir ad seç ve karakterini oluştur. Ekranın üstünden ona dokun.",
   "whatsNewLanguages": "Ayarlar'da aralarından seçebileceğin 23 dil.",
   "whatsNewAbout": "Geliştirici hakkında: oyunun arkasındaki kişiyle Yardım'da tanış.",
-  "whatsNewButton": "Haydi oynayalım!"
+  "whatsNewButton": "Haydi oynayalım!",
+  "authWelcomeTitle": "Tekrar hoş geldin!",
+  "authWelcomeSubtitle": "Yolculuğuna devam etmek için giriş yap",
+  "authContinueGoogle": "Google ile devam et",
+  "authSignInEmail": "E-posta ile giriş yap",
+  "authOr": "VEYA",
+  "authNoAccount": "Hesabın yok mu?",
+  "authSignUpLink": "Kayıt ol"
 }

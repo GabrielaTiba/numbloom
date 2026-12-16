@@ -887,4 +887,26 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Laro na tayo!';
+
+  @override
+  String get authWelcomeTitle => 'Maligayang pagbabalik!';
+
+  @override
+  String get authWelcomeSubtitle =>
+      'Mag-sign in para ituloy ang iyong paglalakbay';
+
+  @override
+  String get authContinueGoogle => 'Magpatuloy gamit ang Google';
+
+  @override
+  String get authSignInEmail => 'Mag-sign in gamit ang email';
+
+  @override
+  String get authOr => 'O';
+
+  @override
+  String get authNoAccount => 'Wala ka bang account?';
+
+  @override
+  String get authSignUpLink => 'Mag-sign up';
 }

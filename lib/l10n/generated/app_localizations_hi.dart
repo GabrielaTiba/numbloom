@@ -880,4 +880,25 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'चलिए खेलें!';
+
+  @override
+  String get authWelcomeTitle => 'वापसी पर स्वागत है!';
+
+  @override
+  String get authWelcomeSubtitle => 'अपना सफ़र जारी रखने के लिए साइन इन करें';
+
+  @override
+  String get authContinueGoogle => 'Google के साथ जारी रखें';
+
+  @override
+  String get authSignInEmail => 'ईमेल से साइन इन करें';
+
+  @override
+  String get authOr => 'या';
+
+  @override
+  String get authNoAccount => 'खाता नहीं है?';
+
+  @override
+  String get authSignUpLink => 'साइन अप';
 }

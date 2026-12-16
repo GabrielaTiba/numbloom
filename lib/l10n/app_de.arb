@@ -256,5 +256,12 @@
   "whatsNewProfile": "Profil: Wähle einen Namen und erstelle deine Figur. Tippe oben auf dem Bildschirm darauf.",
   "whatsNewLanguages": "23 Sprachen zur Auswahl in den Einstellungen.",
   "whatsNewAbout": "Über die Entwicklerin: Lerne in der Hilfe die Person hinter dem Spiel kennen.",
-  "whatsNewButton": "Los geht's!"
+  "whatsNewButton": "Los geht's!",
+  "authWelcomeTitle": "Willkommen zurück!",
+  "authWelcomeSubtitle": "Melde dich an, um deine Reise fortzusetzen",
+  "authContinueGoogle": "Weiter mit Google",
+  "authSignInEmail": "Mit E-Mail anmelden",
+  "authOr": "ODER",
+  "authNoAccount": "Du hast noch kein Konto?",
+  "authSignUpLink": "Registrieren"
 }

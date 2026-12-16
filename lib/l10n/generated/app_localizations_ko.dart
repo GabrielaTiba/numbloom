@@ -841,4 +841,25 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get whatsNewButton => '놀아 볼까요!';
+
+  @override
+  String get authWelcomeTitle => '다시 오신 것을 환영합니다!';
+
+  @override
+  String get authWelcomeSubtitle => '로그인하고 여정을 이어가세요';
+
+  @override
+  String get authContinueGoogle => 'Google로 계속하기';
+
+  @override
+  String get authSignInEmail => '이메일로 로그인';
+
+  @override
+  String get authOr => '또는';
+
+  @override
+  String get authNoAccount => '계정이 없으신가요?';
+
+  @override
+  String get authSignUpLink => '회원가입';
 }

@@ -877,4 +877,25 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'چلو کھیلیں!';
+
+  @override
+  String get authWelcomeTitle => 'خوش آمدید!';
+
+  @override
+  String get authWelcomeSubtitle => 'اپنا سفر جاری رکھنے کے لیے لاگ اِن کریں';
+
+  @override
+  String get authContinueGoogle => 'Google کے ساتھ جاری رکھیں';
+
+  @override
+  String get authSignInEmail => 'ای میل سے لاگ اِن کریں';
+
+  @override
+  String get authOr => 'یا';
+
+  @override
+  String get authNoAccount => 'اکاؤنٹ نہیں ہے؟';
+
+  @override
+  String get authSignUpLink => 'اکاؤنٹ بنائیں';
 }
