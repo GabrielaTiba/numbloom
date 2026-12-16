@@ -256,5 +256,12 @@
   "whatsNewProfile": "الملف الشخصي: اختر اسمًا وابتكر شخصيتك. اضغط عليها في أعلى الشاشة.",
   "whatsNewLanguages": "23 لغة لتختار منها في الإعدادات.",
   "whatsNewAbout": "عن المطوّرة: تعرّف على صاحبة اللعبة في المساعدة.",
-  "whatsNewButton": "هيا نلعب!"
+  "whatsNewButton": "هيا نلعب!",
+  "authWelcomeTitle": "مرحبًا بعودتك!",
+  "authWelcomeSubtitle": "سجّل الدخول لمواصلة رحلتك",
+  "authContinueGoogle": "المتابعة باستخدام Google",
+  "authSignInEmail": "تسجيل الدخول بالبريد الإلكتروني",
+  "authOr": "أو",
+  "authNoAccount": "ليس لديك حساب؟",
+  "authSignUpLink": "إنشاء حساب"
 }

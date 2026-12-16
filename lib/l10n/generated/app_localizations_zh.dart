@@ -831,4 +831,25 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get whatsNewButton => '开始玩吧！';
+
+  @override
+  String get authWelcomeTitle => '欢迎回来!';
+
+  @override
+  String get authWelcomeSubtitle => '登录以继续你的旅程';
+
+  @override
+  String get authContinueGoogle => '使用 Google 继续';
+
+  @override
+  String get authSignInEmail => '使用邮箱登录';
+
+  @override
+  String get authOr => '或';
+
+  @override
+  String get authNoAccount => '还没有账号?';
+
+  @override
+  String get authSignUpLink => '注册';
 }

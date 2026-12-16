@@ -256,5 +256,12 @@
   "whatsNewProfile": "প্রোফাইল: একটি নাম বেছে নিন আর আপনার চরিত্র বানান। স্ক্রিনের উপরে সেটিতে ট্যাপ করুন।",
   "whatsNewLanguages": "সেটিংসে বেছে নেওয়ার জন্য ২৩টি ভাষা।",
   "whatsNewAbout": "ডেভেলপারের কথা: সাহায্যে গিয়ে গেমটির নির্মাতার সঙ্গে পরিচিত হন।",
-  "whatsNewButton": "চলো খেলি!"
+  "whatsNewButton": "চলো খেলি!",
+  "authWelcomeTitle": "আবার স্বাগতম!",
+  "authWelcomeSubtitle": "আপনার যাত্রা চালিয়ে যেতে সাইন ইন করুন",
+  "authContinueGoogle": "Google দিয়ে চালিয়ে যান",
+  "authSignInEmail": "ইমেইল দিয়ে সাইন ইন করুন",
+  "authOr": "অথবা",
+  "authNoAccount": "অ্যাকাউন্ট নেই?",
+  "authSignUpLink": "সাইন আপ"
 }

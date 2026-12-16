@@ -879,4 +879,25 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'চলো খেলি!';
+
+  @override
+  String get authWelcomeTitle => 'আবার স্বাগতম!';
+
+  @override
+  String get authWelcomeSubtitle => 'আপনার যাত্রা চালিয়ে যেতে সাইন ইন করুন';
+
+  @override
+  String get authContinueGoogle => 'Google দিয়ে চালিয়ে যান';
+
+  @override
+  String get authSignInEmail => 'ইমেইল দিয়ে সাইন ইন করুন';
+
+  @override
+  String get authOr => 'অথবা';
+
+  @override
+  String get authNoAccount => 'অ্যাকাউন্ট নেই?';
+
+  @override
+  String get authSignUpLink => 'সাইন আপ';
 }

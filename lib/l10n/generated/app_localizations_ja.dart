@@ -840,4 +840,25 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'あそぼう！';
+
+  @override
+  String get authWelcomeTitle => 'おかえりなさい!';
+
+  @override
+  String get authWelcomeSubtitle => 'ログインして冒険を続けよう';
+
+  @override
+  String get authContinueGoogle => 'Googleで続ける';
+
+  @override
+  String get authSignInEmail => 'メールでログイン';
+
+  @override
+  String get authOr => 'または';
+
+  @override
+  String get authNoAccount => 'アカウントをお持ちでないですか?';
+
+  @override
+  String get authSignUpLink => '新規登録';
 }

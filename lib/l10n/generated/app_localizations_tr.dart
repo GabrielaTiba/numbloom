@@ -874,4 +874,25 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Haydi oynayalım!';
+
+  @override
+  String get authWelcomeTitle => 'Tekrar hoş geldin!';
+
+  @override
+  String get authWelcomeSubtitle => 'Yolculuğuna devam etmek için giriş yap';
+
+  @override
+  String get authContinueGoogle => 'Google ile devam et';
+
+  @override
+  String get authSignInEmail => 'E-posta ile giriş yap';
+
+  @override
+  String get authOr => 'VEYA';
+
+  @override
+  String get authNoAccount => 'Hesabın yok mu?';
+
+  @override
+  String get authSignUpLink => 'Kayıt ol';
 }

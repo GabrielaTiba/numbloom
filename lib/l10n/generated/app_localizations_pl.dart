@@ -882,4 +882,25 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Gramy!';
+
+  @override
+  String get authWelcomeTitle => 'Witaj ponownie!';
+
+  @override
+  String get authWelcomeSubtitle => 'Zaloguj się, aby kontynuować swoją podróż';
+
+  @override
+  String get authContinueGoogle => 'Kontynuuj z Google';
+
+  @override
+  String get authSignInEmail => 'Zaloguj się przez e-mail';
+
+  @override
+  String get authOr => 'LUB';
+
+  @override
+  String get authNoAccount => 'Nie masz konta?';
+
+  @override
+  String get authSignUpLink => 'Załóż konto';
 }

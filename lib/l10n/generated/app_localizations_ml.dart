@@ -885,4 +885,25 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'നമുക്ക് കളിക്കാം!';
+
+  @override
+  String get authWelcomeTitle => 'തിരികെ സ്വാഗതം!';
+
+  @override
+  String get authWelcomeSubtitle => 'നിങ്ങളുടെ യാത്ര തുടരാൻ ലോഗിൻ ചെയ്യുക';
+
+  @override
+  String get authContinueGoogle => 'Google ഉപയോഗിച്ച് തുടരുക';
+
+  @override
+  String get authSignInEmail => 'ഇമെയിൽ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക';
+
+  @override
+  String get authOr => 'അല്ലെങ്കിൽ';
+
+  @override
+  String get authNoAccount => 'അക്കൗണ്ട് ഇല്ലേ?';
+
+  @override
+  String get authSignUpLink => 'രജിസ്റ്റർ ചെയ്യുക';
 }

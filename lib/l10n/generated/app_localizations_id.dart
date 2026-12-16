@@ -883,4 +883,25 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Ayo main!';
+
+  @override
+  String get authWelcomeTitle => 'Selamat datang kembali!';
+
+  @override
+  String get authWelcomeSubtitle => 'Masuk untuk melanjutkan perjalananmu';
+
+  @override
+  String get authContinueGoogle => 'Lanjutkan dengan Google';
+
+  @override
+  String get authSignInEmail => 'Masuk dengan email';
+
+  @override
+  String get authOr => 'ATAU';
+
+  @override
+  String get authNoAccount => 'Belum punya akun?';
+
+  @override
+  String get authSignUpLink => 'Daftar';
 }

@@ -880,4 +880,25 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Chơi thôi!';
+
+  @override
+  String get authWelcomeTitle => 'Chào mừng trở lại!';
+
+  @override
+  String get authWelcomeSubtitle => 'Đăng nhập để tiếp tục hành trình của bạn';
+
+  @override
+  String get authContinueGoogle => 'Tiếp tục với Google';
+
+  @override
+  String get authSignInEmail => 'Đăng nhập bằng email';
+
+  @override
+  String get authOr => 'HOẶC';
+
+  @override
+  String get authNoAccount => 'Chưa có tài khoản?';
+
+  @override
+  String get authSignUpLink => 'Đăng ký';
 }

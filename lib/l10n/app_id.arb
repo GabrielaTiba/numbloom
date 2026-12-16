@@ -256,5 +256,12 @@
   "whatsNewProfile": "Profil: pilih nama dan buat karaktermu. Ketuk karakternya di bagian atas layar.",
   "whatsNewLanguages": "23 bahasa bisa kamu pilih di Pengaturan.",
   "whatsNewAbout": "Tentang pengembang: kenali sosok di balik game ini di Bantuan.",
-  "whatsNewButton": "Ayo main!"
+  "whatsNewButton": "Ayo main!",
+  "authWelcomeTitle": "Selamat datang kembali!",
+  "authWelcomeSubtitle": "Masuk untuk melanjutkan perjalananmu",
+  "authContinueGoogle": "Lanjutkan dengan Google",
+  "authSignInEmail": "Masuk dengan email",
+  "authOr": "ATAU",
+  "authNoAccount": "Belum punya akun?",
+  "authSignUpLink": "Daftar"
 }

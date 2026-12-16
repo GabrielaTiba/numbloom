@@ -868,4 +868,25 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'هيا نلعب!';
+
+  @override
+  String get authWelcomeTitle => 'مرحبًا بعودتك!';
+
+  @override
+  String get authWelcomeSubtitle => 'سجّل الدخول لمواصلة رحلتك';
+
+  @override
+  String get authContinueGoogle => 'المتابعة باستخدام Google';
+
+  @override
+  String get authSignInEmail => 'تسجيل الدخول بالبريد الإلكتروني';
+
+  @override
+  String get authOr => 'أو';
+
+  @override
+  String get authNoAccount => 'ليس لديك حساب؟';
+
+  @override
+  String get authSignUpLink => 'إنشاء حساب';
 }

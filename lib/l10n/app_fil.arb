@@ -256,5 +256,12 @@
   "whatsNewProfile": "Profile: pumili ng pangalan at gawin ang iyong karakter. I-tap ito sa itaas ng screen.",
   "whatsNewLanguages": "23 wika ang puwede mong piliin sa Mga Setting.",
   "whatsNewAbout": "Tungkol sa developer: kilalanin ang gumawa ng laro sa Tulong.",
-  "whatsNewButton": "Laro na tayo!"
+  "whatsNewButton": "Laro na tayo!",
+  "authWelcomeTitle": "Maligayang pagbabalik!",
+  "authWelcomeSubtitle": "Mag-sign in para ituloy ang iyong paglalakbay",
+  "authContinueGoogle": "Magpatuloy gamit ang Google",
+  "authSignInEmail": "Mag-sign in gamit ang email",
+  "authOr": "O",
+  "authNoAccount": "Wala ka bang account?",
+  "authSignUpLink": "Mag-sign up"
 }

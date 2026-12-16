@@ -883,4 +883,25 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get whatsNewButton => '¡A jugar!';
+
+  @override
+  String get authWelcomeTitle => '¡Te damos la bienvenida de nuevo!';
+
+  @override
+  String get authWelcomeSubtitle => 'Inicia sesión para continuar tu viaje';
+
+  @override
+  String get authContinueGoogle => 'Continuar con Google';
+
+  @override
+  String get authSignInEmail => 'Iniciar sesión con correo';
+
+  @override
+  String get authOr => 'O';
+
+  @override
+  String get authNoAccount => '¿No tienes cuenta?';
+
+  @override
+  String get authSignUpLink => 'Crear cuenta';
 }

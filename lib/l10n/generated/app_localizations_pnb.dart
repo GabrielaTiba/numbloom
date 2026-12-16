@@ -873,4 +873,25 @@ class AppLocalizationsPnb extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'آؤ کھیڈیے!';
+
+  @override
+  String get authWelcomeTitle => 'جی آیاں نوں!';
+
+  @override
+  String get authWelcomeSubtitle => 'اپنا سفر جاری رکھن لئی اندر آؤ';
+
+  @override
+  String get authContinueGoogle => 'Google نال اگے ودھو';
+
+  @override
+  String get authSignInEmail => 'ای میل نال اندر آؤ';
+
+  @override
+  String get authOr => 'یا';
+
+  @override
+  String get authNoAccount => 'کھاتہ نئیں اے؟';
+
+  @override
+  String get authSignUpLink => 'کھاتہ بناؤ';
 }

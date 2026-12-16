@@ -880,4 +880,25 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Ayo dolanan!';
+
+  @override
+  String get authWelcomeTitle => 'Sugeng rawuh maneh!';
+
+  @override
+  String get authWelcomeSubtitle => 'Mlebu kanggo nerusake lelakonmu';
+
+  @override
+  String get authContinueGoogle => 'Terusake nganggo Google';
+
+  @override
+  String get authSignInEmail => 'Mlebu nganggo email';
+
+  @override
+  String get authOr => 'UTAWA';
+
+  @override
+  String get authNoAccount => 'Durung duwe akun?';
+
+  @override
+  String get authSignUpLink => 'Daftar';
 }

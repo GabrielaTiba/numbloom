@@ -256,5 +256,12 @@
   "whatsNewProfile": "プロフィール：名前を決めて、キャラクターをつくろう。画面の上にあるキャラクターをタップしてね。",
   "whatsNewLanguages": "設定で23言語から選べます。",
   "whatsNewAbout": "開発者について：ゲームをつくった人を、ヘルプで紹介しています。",
-  "whatsNewButton": "あそぼう！"
+  "whatsNewButton": "あそぼう！",
+  "authWelcomeTitle": "おかえりなさい!",
+  "authWelcomeSubtitle": "ログインして冒険を続けよう",
+  "authContinueGoogle": "Googleで続ける",
+  "authSignInEmail": "メールでログイン",
+  "authOr": "または",
+  "authNoAccount": "アカウントをお持ちでないですか?",
+  "authSignUpLink": "新規登録"
 }

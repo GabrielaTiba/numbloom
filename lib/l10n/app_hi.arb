@@ -256,5 +256,12 @@
   "whatsNewProfile": "प्रोफ़ाइल: एक नाम चुनिए और अपना किरदार बनाइए। स्क्रीन के ऊपर उस पर टैप कीजिए।",
   "whatsNewLanguages": "सेटिंग में चुनने के लिए 23 भाषाएँ।",
   "whatsNewAbout": "डेवलपर के बारे में: मदद में गेम बनाने वाली से मिलिए।",
-  "whatsNewButton": "चलिए खेलें!"
+  "whatsNewButton": "चलिए खेलें!",
+  "authWelcomeTitle": "वापसी पर स्वागत है!",
+  "authWelcomeSubtitle": "अपना सफ़र जारी रखने के लिए साइन इन करें",
+  "authContinueGoogle": "Google के साथ जारी रखें",
+  "authSignInEmail": "ईमेल से साइन इन करें",
+  "authOr": "या",
+  "authNoAccount": "खाता नहीं है?",
+  "authSignUpLink": "साइन अप"
 }

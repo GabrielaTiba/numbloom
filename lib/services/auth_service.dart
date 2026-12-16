@@ -30,4 +30,8 @@ class AuthService {
   /// Converte o visitante em conta Google (popup na web, tela do sistema no
   /// celular). Não precisa do clientId, então também funciona no localhost.
   Future<void> linkWithGoogle() => _user.linkWithProvider(GoogleAuthProvider());
+
+  /// Entra com a conta Google: popup na web, tela do sistema no celular.
+  Future<UserCredential> signInWithGoogle() =>
+      FirebaseAuth.instance.signInWithProvider(GoogleAuthProvider());
 }

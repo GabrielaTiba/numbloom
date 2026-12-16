@@ -886,4 +886,26 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get whatsNewButton => 'Los geht\'s!';
+
+  @override
+  String get authWelcomeTitle => 'Willkommen zurück!';
+
+  @override
+  String get authWelcomeSubtitle =>
+      'Melde dich an, um deine Reise fortzusetzen';
+
+  @override
+  String get authContinueGoogle => 'Weiter mit Google';
+
+  @override
+  String get authSignInEmail => 'Mit E-Mail anmelden';
+
+  @override
+  String get authOr => 'ODER';
+
+  @override
+  String get authNoAccount => 'Du hast noch kein Konto?';
+
+  @override
+  String get authSignUpLink => 'Registrieren';
 }

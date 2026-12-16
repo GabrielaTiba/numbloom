@@ -256,5 +256,12 @@
   "whatsNewProfile": "پروفائل: اک ناں چنو تے اپنا کردار بناؤ۔ اسکرین دے اتے اوہنوں ٹیپ کرو۔",
   "whatsNewLanguages": "سیٹنگاں وچ چنن لئی 23 بولیاں۔",
   "whatsNewAbout": "ڈیویلپر بارے: مدد وچ گیم بناون والی نوں ملو۔",
-  "whatsNewButton": "آؤ کھیڈیے!"
+  "whatsNewButton": "آؤ کھیڈیے!",
+  "authWelcomeTitle": "جی آیاں نوں!",
+  "authWelcomeSubtitle": "اپنا سفر جاری رکھن لئی اندر آؤ",
+  "authContinueGoogle": "Google نال اگے ودھو",
+  "authSignInEmail": "ای میل نال اندر آؤ",
+  "authOr": "یا",
+  "authNoAccount": "کھاتہ نئیں اے؟",
+  "authSignUpLink": "کھاتہ بناؤ"
 }
